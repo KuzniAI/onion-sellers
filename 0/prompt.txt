@@ -1,0 +1,9 @@
+Daily run is failing https://github.com/KuzniAI/onion-sellers/actions/runs/46467792394/job/142021121899 but do not fix it yet. Help me create a loop that rewrite this failing parser
+
+---
+
+but how do we force this to run at the right moment?
+
+---
+
+repair job sounds ok
