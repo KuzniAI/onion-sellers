@@ -19,7 +19,7 @@ Pricing comes from machine-readable sources, in this order:
 - Entries with `aaSlug: null` are retried each run, and entries whose slug disappeared from AA data are re-matched.
 - Entries whose `aaSlug` still exists in AA data are never touched, so you can override a match by editing `aaSlug` by hand.
 
-## Parser repair (local only)
+## Parser repair
 
 Pricing parsers (`src/<provider>/parser.ts`) are written and repaired by a [Pi](https://github.com/badlogic/pi-mono) coding agent through the Pi SDK (`@earendil-works/pi-coding-agent`), not by hand. When a parser throws, `src/pricing/repair-parser.ts` hands the downloaded page to Pi:
 
@@ -27,9 +27,10 @@ Pricing parsers (`src/<provider>/parser.ts`) are written and repaired by a [Pi](
 2. The pipeline re-imports the rewritten parser and validates the rows itself: at least one row, and every row has a model name plus numeric input/output prices. If validation fails, the error goes back to Pi, for up to 3 attempts.
 3. On success the pricing file is written as usual. Review the parser change (`git diff src/`) and commit it.
 
-Repair is off by default and never runs in CI:
+Repair is off by default and never runs in the daily workflow:
 
-- `PARSER_REPAIR=1` in `.env` turns it on. It is ignored whenever `CI` or `GITHUB_ACTIONS` is set, so in the daily workflow a broken parser just fails the run.
+- `PARSER_REPAIR=1` in `.env` turns it on. It is ignored whenever `CI` or `GITHUB_ACTIONS` is set (unless `PARSER_REPAIR_ALLOW_CI=1`, which only `repair.yml` sets), so in the daily workflow a broken parser just fails the run.
+- `npm run repair -- <source-id> [--attempts N] [--force]` refreshes one source and runs this repair loop on it alone, without the rest of the pipeline (and turns repair on if `PARSER_REPAIR` is unset). `--attempts` overrides the default of 3; `--force` hands the parser to Pi even when it does not throw.
 - Repair output is one line per Pi tool call plus a trimmed line per assistant message; set `PARSER_REPAIR_VERBOSE=1` to stream Pi's full text instead.
 - `PI_REPAIR_PROVIDER` and `PI_REPAIR_MODEL` pick the Pi model (`opencode-go` / `glm-5.3-flash` in `.env.example`).
 - Credentials come from Pi, not this project: run `npx pi` and `/login`, or set the provider's API key env var (`OPENCODE_API_KEY` for `opencode-go`).
@@ -43,7 +44,9 @@ The parsers for all six sources need to be (re)written after the source switch t
 - Mapping changes to `config/model-mapping.json` are committed straight to `main`.
 - Results go to the orphan `data` branch: `latest/` holds the current `recommendations.json`, provider pricing, and the raw Artificial Analysis data; `history/YYYY-MM-DD/` keeps one snapshot per day.
 - `site/index.html` is published with the latest data to https://kuzniai.github.io/onion-sellers/, including the Artificial Analysis data's fetch date so a rate-limited run is visible.
-- If a pricing parser fails or a source download errors, the run fails before anything is committed or published, so the site keeps showing the last successful run untouched. Parser repair never runs in the workflow; fix parsers locally (see above). A 429 from Artificial Analysis is not fatal: the pipeline keeps the previous day's benchmark data and continues.
+- If a pricing parser fails or a source download errors, the run fails before anything is committed or published, so the site keeps showing the last successful run untouched. Parser repair never runs in this workflow.
+
+`.github/workflows/repair.yml` starts when the daily run fails. It finds the `[<id>] parser failed` lines in the failed run's log, runs `npm run repair -- <id>` for each source (skipping any with an open `parser-repair/<id>` PR), and opens a PR per repaired parser. Pi runs in a job with a read-only token that is never saved to disk; a separate job pushes the branch and opens the PR. It can also be run by hand from the Actions tab for one source, optionally with `force`. It needs the `OPENCODE_API_KEY` secret (or the key for the provider set in the `PI_REPAIR_PROVIDER` / `PI_REPAIR_MODEL` repository variables) and **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**. A 429 from Artificial Analysis is not fatal: the pipeline keeps the previous day's benchmark data and continues.
 
 One-time setup:
 

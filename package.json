@@ -10,6 +10,7 @@
   "type": "module",
   "scripts": {
     "start": "node --env-file-if-exists=.env src/index.ts",
+    "repair": "node --env-file-if-exists=.env src/repair.ts",
     "lint": "oxlint",
     "format": "oxfmt src",
     "typecheck": "tsc --noEmit"
