@@ -1,6 +1,6 @@
-// Local-only parser repair: when a pricing parser throws, a Pi agent (via the Pi SDK)
-// rewrites `source.parserPath` against the downloaded HTML, and the pipeline re-imports
-// and validates the result itself. See README "Parser repair (local only)".
+// Parser repair: when a pricing parser throws, a Pi agent (via the Pi SDK) rewrites
+// `source.parserPath` against the downloaded source, and the pipeline re-imports and
+// validates the result itself. Runs locally, or in repair.yml. See README "Parser repair".
 
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -11,9 +11,11 @@ export type ParserFailure<Row> = {
   source: PricingSource<Row>;
   text: string;
   error: unknown;
+  // Rewrite-and-validate rounds before giving up.
+  maxAttempts?: number;
 };
 
-const MAX_ATTEMPTS = 3;
+const DEFAULT_MAX_ATTEMPTS = 3;
 
 function truncate(text: string, max: number): string {
   return text.length > max ? `${text.slice(0, max - 1)}…` : text;
@@ -41,10 +43,14 @@ function relative(file: string): string {
 const REPAIR_SESSION_ENV = "PARSER_REPAIR_SESSION";
 const insideRepairSession = Boolean(process.env[REPAIR_SESSION_ENV]);
 
-// The CI check wins over PARSER_REPAIR: the daily workflow must never rewrite code.
+// The CI check wins over PARSER_REPAIR: the daily workflow must never rewrite code. Only
+// repair.yml sets PARSER_REPAIR_ALLOW_CI, and it opens a PR instead of committing.
 function repairBlockedReason(): string | null {
-  if (process.env.CI || process.env.GITHUB_ACTIONS) {
-    return "running in CI; parser repair is local-only";
+  if (
+    (process.env.CI || process.env.GITHUB_ACTIONS) &&
+    process.env.PARSER_REPAIR_ALLOW_CI !== "1"
+  ) {
+    return "running in CI; parser repair only runs locally or in the repair workflow";
   }
   if (insideRepairSession) {
     return "already running inside a Pi repair session";
@@ -64,6 +70,7 @@ export async function repairParser<Row>({
   source,
   text,
   error,
+  maxAttempts = DEFAULT_MAX_ATTEMPTS,
 }: ParserFailure<Row>): Promise<Row[] | null> {
   console.error(
     `[${source.id}] parser failed for ${source.sourceUrl}: ${errorMessage(error)}\n` +
@@ -82,7 +89,7 @@ export async function repairParser<Row>({
   await writeFile(sourcePath, text);
 
   try {
-    return await runPiRepair(source, text, sourcePath, errorMessage(error));
+    return await runPiRepair(source, text, sourcePath, errorMessage(error), maxAttempts);
   } catch (err) {
     console.error(`[${source.id}] Pi repair crashed: ${errorMessage(err)}`);
     return null;
@@ -94,6 +101,7 @@ async function runPiRepair<Row>(
   text: string,
   sourcePath: string,
   firstError: string,
+  maxAttempts: number,
 ): Promise<Row[] | null> {
   // Imported lazily so runs without the flag (including CI) never load the Pi SDK.
   const { createAgentSession, ModelRuntime, SessionManager } =
@@ -148,9 +156,9 @@ async function runPiRepair<Row>(
 
   try {
     let lastError = firstError;
-    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
       console.log(
-        `\n[${source.id}] Pi repair attempt ${attempt}/${MAX_ATTEMPTS} with ${provider}/${modelId}`,
+        `\n[${source.id}] Pi repair attempt ${attempt}/${maxAttempts} with ${provider}/${modelId}`,
       );
       await session.prompt(
         attempt === 1
@@ -171,7 +179,7 @@ async function runPiRepair<Row>(
     }
 
     console.error(
-      `[${source.id}] Pi repair gave up after ${MAX_ATTEMPTS} attempts; keeping existing ${source.outFile}. ` +
+      `[${source.id}] Pi repair gave up after ${maxAttempts} attempts; keeping existing ${source.outFile}. ` +
         `Pi's last attempt is left in ${relative(source.parserPath)} (see git diff).`,
     );
     return null;

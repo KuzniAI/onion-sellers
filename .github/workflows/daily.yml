@@ -67,8 +67,8 @@ jobs:
 
       # A nonzero exit (parser mismatch or network failure) fails this step immediately,
       # so the commit/build/deploy steps below are skipped and the published page is
-      # left unchanged. Pi parser repair is local-only and refuses to run in Actions
-      # (CI/GITHUB_ACTIONS are set), so a broken parser here is fixed locally and committed.
+      # left unchanged. Pi parser repair refuses to run here (CI/GITHUB_ACTIONS are set);
+      # a parser failure instead triggers repair.yml, which opens a PR with a rewrite.
       - name: Run pipeline
         env:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}

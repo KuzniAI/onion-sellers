@@ -1,0 +1,149 @@
+# When the daily pipeline fails on a pricing parser, has a Pi agent rewrite that parser and
+# opens a PR with the result. Nothing is merged automatically.
+#
+# The Pi agent reads untrusted downloaded content and has a shell, so the job it runs in
+# gets a read-only token that is never written to disk; only the separate `pr` job can push.
+
+name: Parser repair
+
+on:
+  workflow_run:
+    workflows: ["Daily pipeline"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Source id to repair (opencode-go, opencode-zen, cursor, copilot, clinepass, openrouter)"
+        required: true
+      force:
+        description: "Rewrite even if the parser does not throw"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  # Lists the sources whose parser failed in the daily run, skipping any that already
+  # have an open repair PR so a parser broken for days is not rewritten every day.
+  detect:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pull-requests: read
+    outputs:
+      sources: ${{ steps.find.outputs.sources }}
+    steps:
+      - id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          INPUT_SOURCE: ${{ inputs.source }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            failed="$INPUT_SOURCE"
+          else
+            failed=$(
+              for job in $(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/jobs" --jq '.jobs[].id'); do
+                gh api "repos/$GH_REPO/actions/jobs/$job/logs" || true
+              done | grep -oE '\[[a-z0-9-]+\] parser failed' | sed -E 's/^\[([a-z0-9-]+)\].*/\1/' | sort -u
+            )
+          fi
+
+          sources=()
+          for id in $failed; do
+            if [ -n "$(gh pr list --head "parser-repair/$id" --state open --json number --jq '.[].number')" ]; then
+              echo "Skipping $id: a repair PR is already open."
+            else
+              sources+=("$id")
+            fi
+          done
+          echo "Sources to repair: ${sources[*]:-none}"
+          echo "sources=$(printf '%s\n' "${sources[@]}" | jq -Rnc '[inputs | select(length > 0)]')" >> "$GITHUB_OUTPUT"
+
+  repair:
+    needs: detect
+    if: needs.detect.outputs.sources != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        source: ${{ fromJSON(needs.detect.outputs.sources) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - run: npm ci
+
+      - name: Rewrite parser with Pi
+        env:
+          PARSER_REPAIR: "1"
+          PARSER_REPAIR_ALLOW_CI: "1"
+          PI_REPAIR_PROVIDER: ${{ vars.PI_REPAIR_PROVIDER || 'opencode-go' }}
+          PI_REPAIR_MODEL: ${{ vars.PI_REPAIR_MODEL || 'glm-5.3-flash' }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          SOURCE: ${{ matrix.source }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: npm run repair -- "$SOURCE" $FORCE
+
+      # Pi only runs lint and format; make sure the rewrite also type-checks.
+      - run: npm run typecheck
+      - run: npm run lint
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: parser-${{ matrix.source }}
+          path: src/${{ matrix.source }}/parser.ts
+          if-no-files-found: error
+
+  pr:
+    needs: repair
+    # Still opens PRs for the sources that were repaired when another one failed.
+    if: ${{ !cancelled() && needs.repair.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: parser-*
+          path: repaired
+
+      - name: Open PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAILED_RUN: ${{ github.event.workflow_run.html_url }}
+          THIS_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          shopt -s nullglob
+          for dir in repaired/parser-*; do
+            id="${dir#repaired/parser-}"
+            branch="parser-repair/$id"
+            git checkout -B "$branch" origin/main
+            cp "$dir/parser.ts" "src/$id/parser.ts"
+            if git diff --quiet; then
+              echo "$id: parser unchanged, no PR."
+              continue
+            fi
+            git commit -am "Repair $id pricing parser"
+            git push --force origin "$branch"
+            body="The daily pipeline's $id parser failed${FAILED_RUN:+ ($FAILED_RUN)}. A Pi agent rewrote src/$id/parser.ts in $THIS_RUN; the rewrite parses the current source, type-checks and lints.
+
+          Review the diff before merging: it is agent-written and was not run through the full pipeline."
+            gh pr create --base main --head "$branch" --title "Repair $id pricing parser" --body "$body"
+          done
