@@ -1,0 +1,48 @@
+{
+  "cli_version": "0.13.6",
+  "checkpoint_id": "01M8W5ZRAN658J0Z3R4ERT78NH",
+  "session_id": "5a45cf43-b3fe-491b-9c9a-f4777c8f7d07",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-02T20:08:57.878204273Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "save_step_count": 1,
+  "files_touched": [
+    ".github/workflows/repair.yml"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-opus-5-5",
+  "turn_id": "0387a920018b",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 10,
+    "cache_creation_tokens": 37128,
+    "cache_read_tokens": 245072,
+    "output_tokens": 2859,
+    "api_call_count": 5
+  },
+  "session_token_usage": {
+    "input_tokens": 10,
+    "cache_creation_tokens": 37128,
+    "cache_read_tokens": 245072,
+    "output_tokens": 2859,
+    "api_call_count": 5
+  },
+  "redaction": {
+    "replacements": 1,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 0,
+      "key_context": 1,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  },
+  "session_metrics": {
+    "turn_count": 1
+  }
+}
