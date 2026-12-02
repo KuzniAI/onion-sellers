@@ -243,17 +243,34 @@ function parseMultiplierNotes(value: unknown, where: string): string[] {
     assertOnlyKeys(item, ["when", "factor"], at);
     const factor = describeFactor(item.factor, `${at}.factor`);
     if (!isRecord(item.when)) throw new Error(`${FN}: ${at}.when is not an object`);
-    assertOnlyKeys(item.when, ["date", "service_tier"], `${at}.when`);
-    if (item.when.date === undefined && item.when.service_tier === undefined) {
+    assertOnlyKeys(item.when, ["date", "service_tier", "batch"], `${at}.when`);
+    if (
+      item.when.date === undefined &&
+      item.when.service_tier === undefined &&
+      item.when.batch === undefined
+    ) {
       throw new Error(`${FN}: ${at}.when has no conditions`);
     }
     const date = item.when.date === undefined ? null : describeDate(item.when.date, `${at}.when`);
-    if (item.when.service_tier === undefined) {
-      return `Prices are ${factor} from ${date!}`;
+    const conditions: string[] = [];
+    if (item.when.service_tier !== undefined) {
+      conditions.push(`"${readServiceTier(item.when.service_tier, `${at}.when`)}" service tier`);
     }
-    const tier = readServiceTier(item.when.service_tier, `${at}.when`);
-    return `"${tier}" service tier: ${factor}${date === null ? "" : ` ${date}`}`;
+    if (item.when.batch !== undefined) {
+      conditions.push(`batch ${readBatch(item.when.batch, `${at}.when`) ? "enabled" : "disabled"}`);
+    }
+    if (date !== null) conditions.push(date);
+    return `${conditions.join(", ")}: ${factor}`;
   });
+}
+
+function readBatch(value: unknown, where: string): boolean {
+  if (!isRecord(value)) throw new Error(`${FN}: ${where}.batch is not an object`);
+  assertOnlyKeys(value, ["equals"], `${where}.batch`);
+  if (typeof value.equals !== "boolean") {
+    throw new Error(`${FN}: ${where}.batch.equals is not a boolean`);
+  }
+  return value.equals;
 }
 
 // A factor is either a plain multiplier for all prices, or a map from
@@ -261,12 +278,46 @@ function parseMultiplierNotes(value: unknown, where: string): string[] {
 function describeFactor(value: unknown, where: string): string {
   if (typeof value === "number") return `${formatUsd(expectFactor(value, where))}x`;
   if (!isRecord(value)) throw new Error(`${FN}: ${where} is not a number or modality map`);
-  assertOnlyKeys(value, ["text", "audio"], where);
   const entries = Object.entries(value);
   if (entries.length === 0) throw new Error(`${FN}: ${where} has no modalities`);
   return entries
-    .map(([modality, f]) => `${formatUsd(expectFactor(f, `${where}.${modality}`))}x ${modality}`)
+    .map(([modality, f]) => describeModalityFactor(f, `${where}.${modality}`, modality))
     .join(", ");
+}
+
+// A per-modality factor is either a plain multiplier or a price map
+// (input with optional cache, plus optional output) giving the discounted
+// prices relative to the base cost.text prices.
+function describeModalityFactor(value: unknown, where: string, modality: string): string {
+  if (typeof value === "number") return `${formatUsd(expectFactor(value, where))}x ${modality}`;
+  if (!isRecord(value)) throw new Error(`${FN}: ${where} is not a number or price map`);
+  assertOnlyKeys(value, ["input", "output"], where);
+  if (value.input === undefined && value.output === undefined) {
+    throw new Error(`${FN}: ${where} has no input or output prices`);
+  }
+  const parts: string[] = [];
+  if (value.input !== undefined) {
+    if (!isRecord(value.input)) throw new Error(`${FN}: ${where}.input is not an object`);
+    assertOnlyKeys(value.input, ["price", "cache"], `${where}.input`);
+    const input = expectPrice(value.input.price, `${where}.input.price`);
+    const cache = parseCache(value.input.cache, `${where}.input.cache`);
+    parts.push(`input $${formatUsd(input)}`);
+    if (cache.read !== null) parts.push(`cached read $${formatUsd(cache.read)}`);
+    if (cache.write !== null) parts.push(`cached write $${formatUsd(cache.write)}`);
+  }
+  if (value.output !== undefined) {
+    let output: number;
+    if (typeof value.output === "number") {
+      output = expectPrice(value.output, `${where}.output`);
+    } else {
+      if (!isRecord(value.output))
+        throw new Error(`${FN}: ${where}.output is not a number or object`);
+      assertOnlyKeys(value.output, ["price"], `${where}.output`);
+      output = expectPrice(value.output.price, `${where}.output.price`);
+    }
+    parts.push(`output $${formatUsd(output)}`);
+  }
+  return `${modality} (${parts.join(", ")})`;
 }
 
 function expectFactor(value: unknown, where: string): number {
