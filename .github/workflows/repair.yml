@@ -124,9 +124,12 @@ jobs:
           pattern: parser-*
           path: repaired
 
+      # GITHUB_TOKEN can only open PRs when the repo setting "Allow GitHub Actions to create
+      # and approve pull requests" is on. Alternatively set a REPAIR_PR_TOKEN secret (fine-grained
+      # PAT or app token with pull-requests: write); PRs it opens also trigger CI workflows.
       - name: Open PRs
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.REPAIR_PR_TOKEN || github.token }}
           FAILED_RUN: ${{ github.event.workflow_run.html_url }}
           THIS_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
@@ -147,5 +150,11 @@ jobs:
             body="The daily pipeline's $id parser failed${FAILED_RUN:+ ($FAILED_RUN)}. A Pi agent rewrote src/$id/parser.ts in $THIS_RUN; the rewrite parses the current source, type-checks and lints.
 
           Review the diff before merging: it is agent-written and was not run through the full pipeline."
-            gh pr create --base main --head "$branch" --title "Repair $id pricing parser" --body "$body"
+            if [ -n "$(gh pr list --head "$branch" --state open --json number --jq '.[].number')" ]; then
+              echo "$id: PR already open, updated by the push."
+            elif ! gh pr create --base main --head "$branch" --title "Repair $id pricing parser" --body "$body"; then
+              echo "::error::Could not open a PR for $id. Enable Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests' or set the REPAIR_PR_TOKEN secret. Branch pushed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch"
+              failed=1
+            fi
           done
+          exit "${failed:-0}"
