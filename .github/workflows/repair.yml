@@ -48,9 +48,11 @@ jobs:
             failed="$INPUT_SOURCE"
           else
             failed=$(
-              for job in $(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/jobs" --jq '.jobs[].id'); do
-                gh api "repos/$GH_REPO/actions/jobs/$job/logs" || true
-              done | grep -oE '\[[a-z0-9-]+\] parser failed' | sed -E 's/^\[([a-z0-9-]+)\].*/\1/' | sort -u
+              # Only failed jobs have useful logs (skipped jobs 404). Logs contain ANSI colour
+              # codes, which newer gh refuses to print without --allow-escape-sequences.
+              for job in $(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/jobs" --jq '.jobs[] | select(.conclusion == "failure") | .id'); do
+                gh api --allow-escape-sequences "repos/$GH_REPO/actions/jobs/$job/logs"
+              done | sed -E 's/\x1b\[[0-9;]*m//g' | grep -oE '\[[a-z0-9-]+\] parser failed' | sed -E 's/^\[([a-z0-9-]+)\].*/\1/' | sort -u || true
             )
           fi
 
