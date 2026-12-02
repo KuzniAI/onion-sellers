@@ -25,6 +25,8 @@ const API_KINDS = [
   "messages",
   "generate-content",
   "interactions",
+  "systemone",
+  "embeddings",
 ] as const;
 const WEEKDAYS = ["mon", "tue", "wed", "thu", "fri"];
 
@@ -191,17 +193,25 @@ function parseTiers(text: Record<string, unknown>, where: string): Tier[] {
     return [{ suffix: "", priceInput: baseInput, priceOutput: baseOutput, cache: baseCache }];
   }
 
-  const thresholds = inputOverrides.map((override) => override.threshold);
-  if (
-    thresholds.length !== outputOverrides.length ||
-    thresholds.some((threshold, i) => outputOverrides[i]?.threshold !== threshold)
-  ) {
-    throw new Error(
-      `${FN}: ${where} input and output context tiers do not match -- page structure may have changed`,
-    );
+  // Both sides list overrides: they must define exactly the same context tiers.
+  // A side with no overrides at all (e.g. a flat $0 output price) keeps its base
+  // price across every tier.
+  if (inputOverrides.length > 0 && outputOverrides.length > 0) {
+    const inputThresholds = inputOverrides.map((override) => override.threshold);
+    const outputThresholds = outputOverrides.map((override) => override.threshold);
+    const same =
+      inputThresholds.length === outputThresholds.length &&
+      inputThresholds.every((threshold, i) => outputThresholds[i] === threshold);
+    if (!same) {
+      throw new Error(
+        `${FN}: ${where} input and output context tiers do not match -- page structure may have changed`,
+      );
+    }
   }
-  const unique = new Set(thresholds);
-  if (unique.size !== thresholds.length) {
+  const thresholds = [
+    ...new Set([...inputOverrides, ...outputOverrides].map((override) => override.threshold)),
+  ];
+  if (thresholds.length !== new Set(thresholds).size) {
     throw new Error(`${FN}: ${where} has duplicate context tiers`);
   }
 
@@ -218,7 +228,7 @@ function parseTiers(text: Record<string, unknown>, where: string): Tier[] {
     const threshold = sorted[i]!;
     const input = inputOverrides.find((override) => override.threshold === threshold);
     const output = outputOverrides.find((override) => override.threshold === threshold);
-    if (!input || !output) {
+    if (!input && !output) {
       throw new Error(`${FN}: ${where} context tier ${threshold} is missing a price`);
     }
     const next = sorted[i + 1];
@@ -227,9 +237,9 @@ function parseTiers(text: Record<string, unknown>, where: string): Tier[] {
       next === undefined ? ` (${above} tokens)` : ` (${above} and ≤ ${formatTokens(next)} tokens)`;
     tiers.push({
       suffix,
-      priceInput: input.price,
-      priceOutput: output.price,
-      cache: input.cache ?? baseCache,
+      priceInput: input?.price ?? baseInput,
+      priceOutput: output?.price ?? baseOutput,
+      cache: input?.cache ?? baseCache,
     });
   }
   return tiers;
@@ -555,6 +565,10 @@ function endpointFor(kind: (typeof API_KINDS)[number], baseUrl: string, modelId:
       return `${baseUrl}/models/${modelId}`;
     case "interactions":
       return `${baseUrl}/interactions`;
+    case "embeddings":
+      return `${baseUrl}/embeddings`;
+    case "systemone":
+      return baseUrl;
   }
 }
 
