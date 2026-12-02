@@ -1,0 +1,5 @@
+fix the pr publishing part https://github.com/KuzniAI/onion-sellers/actions/runs/46960952904/job/143750441613
+
+---
+
+Why is this option disabled?
