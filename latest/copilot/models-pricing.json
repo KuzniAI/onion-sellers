@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
-  "fetchedAt": "2026-12-02T20:25:48.353Z",
+  "fetchedAt": "2026-12-03T05:04:39.685Z",
   "notes": "Auto-generated from GitHub docs' models-and-pricing.yml (a YAML list of models). All prices are per 1M tokens. Models with a \"Long context\" tier bill at a higher rate once input exceeds thresholdInputTokens; the same model may appear twice (Default and Long context rows) -- this is expected, not a duplicate.",
   "models": [
     {
@@ -406,10 +406,10 @@
       "category": "Powerful",
       "tier": "Default",
       "thresholdInputTokens": null,
-      "price1mInput": 2,
-      "price1mCachedInput": 0.1,
+      "price1mInput": 4,
+      "price1mCachedInput": 0.2,
       "price1mCacheWrite": null,
-      "price1mOutput": 10
+      "price1mOutput": 20
     },
     {
       "creator": "Google",
@@ -418,10 +418,10 @@
       "category": "Powerful",
       "tier": "Default",
       "thresholdInputTokens": null,
-      "price1mInput": 2,
-      "price1mCachedInput": 0.1,
+      "price1mInput": 4,
+      "price1mCachedInput": 0.2,
       "price1mCacheWrite": null,
-      "price1mOutput": 10
+      "price1mOutput": 20
     },
     {
       "creator": "Google",

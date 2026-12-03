@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://cursor.com/docs/models-and-pricing.md",
-  "fetchedAt": "2026-12-02T20:25:48.099Z",
+  "fetchedAt": "2026-12-03T05:04:39.647Z",
   "notes": "Auto-generated from the Cursor models-and-pricing docs page (markdown). Cursor is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Cursor, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
   "models": [
     {
@@ -134,18 +134,18 @@
     {
       "model": "Gemini 4 Argon",
       "provider": "Google",
-      "priceInput": 2,
+      "priceInput": 4,
       "priceCacheWrite": null,
-      "priceCacheRead": 0.1,
-      "priceOutput": 10
+      "priceCacheRead": 0.2,
+      "priceOutput": 20
     },
     {
       "model": "Gemini 4 Carbon",
       "provider": "Google",
-      "priceInput": 2,
+      "priceInput": 4,
       "priceCacheWrite": null,
-      "priceCacheRead": 0.1,
-      "priceOutput": 10
+      "priceCacheRead": 0.2,
+      "priceOutput": 20
     },
     {
       "model": "Gemini 4 Hydrogen",
@@ -162,6 +162,62 @@
       "priceCacheWrite": null,
       "priceCacheRead": 0.15,
       "priceOutput": 15
+    },
+    {
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "priceInput": 10,
+      "priceCacheWrite": 12.5,
+      "priceCacheRead": 1,
+      "priceOutput": 50
+    },
+    {
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "priceInput": 0.1,
+      "priceCacheWrite": 0.125,
+      "priceCacheRead": 0.01,
+      "priceOutput": 0.5
+    },
+    {
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.2,
+      "priceOutput": 10
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.1,
+      "priceOutput": 10
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "priceInput": 1,
+      "priceCacheWrite": 1.25,
+      "priceCacheRead": 0.05,
+      "priceOutput": 5
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "priceInput": 8,
+      "priceCacheWrite": 10,
+      "priceCacheRead": 0.4,
+      "priceOutput": 40
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.1,
+      "priceOutput": 10
     },
     {
       "model": "Muse Wonder",
