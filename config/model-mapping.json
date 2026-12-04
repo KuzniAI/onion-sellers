@@ -113,6 +113,8 @@
   { "provider": "opencode-go", "providerModel": "Gemini Embedding 2", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-go", "providerModel": "Hy4 flash", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-go", "providerModel": "Beam Contributor", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-go", "providerModel": "GLM-5.4", "aaSlug": null, "note": "Auto: several Artificial Analysis variants match this name; set aaSlug by hand." },
+  { "provider": "opencode-go", "providerModel": "MiniMax M4", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
 
   { "provider": "opencode-zen", "providerModel": "Big Pickle", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "MiMo-V2.5 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
@@ -362,7 +364,7 @@
   { "provider": "cursor", "providerModel": "GPT-6.2 Astra", "aaSlug": "gpt-6-2-astra" },
   { "provider": "cursor", "providerModel": "GPT-6.2 Sol", "aaSlug": "gpt-6-2-sol" },
 
-  { "provider": "openrouter", "providerModel": "Tencent: Hy4 flash", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "Tencent: Hy4 flash", "aaSlug": "tencent-hy4-flash" },
   { "provider": "openrouter", "providerModel": "Qwen: Qwen4 Max", "aaSlug": "qwen4-max" },
   { "provider": "openrouter", "providerModel": "inclusionAI: Ling 3.2 Flash", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Google: Gemini 4 Hydrogen", "aaSlug": "gemini-4-hydrogen" },
@@ -756,5 +758,6 @@
   { "provider": "openrouter", "providerModel": "Xiaomi: MiMo-V2.6-Flash-MOPD", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "TNG: DeepSeek R1T2 Chimera", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Recursive: Flint Latest", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
-  { "provider": "openrouter", "providerModel": "Recursive: Flint 1.1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
+  { "provider": "openrouter", "providerModel": "Recursive: Flint 1.1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "MiniMax: MiniMax M4", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
 ]
