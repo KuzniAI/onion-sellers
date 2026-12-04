@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/inference/go/v1/models",
-  "fetchedAt": "2026-12-03T05:04:39.392Z",
+  "fetchedAt": "2026-12-04T05:58:43.356Z",
   "notes": "Auto-generated from the OpenCode Go /v1/models JSON endpoint. OpenCode Go is a flat $10/mo subscription; monthlyLimitUsd is each model's per-month usage cap under that subscription, not a separate charge. Reference a model in config as \"opencode-go/<modelId>\". Peak/off-peak and context-threshold variants of the same model share one modelId and appear as separate rows, matching the source page. Prices are USD per 1M tokens.",
   "models": [
     {
@@ -747,6 +747,40 @@
       "training": true,
       "zdr": false,
       "limitedRegions": true,
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "aiSdkPackage": "@ai-sdk/openai-compatible",
+      "notes": "Additional go fields: featured=true"
+    },
+    {
+      "model": "GLM-5.4",
+      "modelId": "glm-5.4",
+      "priceInput": 1.4,
+      "priceOutput": 4.4,
+      "priceCachedRead": 0.26,
+      "priceCachedWrite": null,
+      "monthlyLimitUsd": 15,
+      "monthlyLimitGoPlusUsd": 60,
+      "monthlyLimitGoTeamsUsd": 20,
+      "training": false,
+      "zdr": true,
+      "limitedRegions": false,
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "aiSdkPackage": "@ai-sdk/openai-compatible",
+      "notes": "Additional go fields: featured=true"
+    },
+    {
+      "model": "MiniMax M4",
+      "modelId": "minimax-m4",
+      "priceInput": 0.8,
+      "priceOutput": 3.1,
+      "priceCachedRead": 0.05,
+      "priceCachedWrite": null,
+      "monthlyLimitUsd": 15,
+      "monthlyLimitGoPlusUsd": 60,
+      "monthlyLimitGoTeamsUsd": 20,
+      "training": false,
+      "zdr": true,
+      "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
       "notes": "Additional go fields: featured=true"

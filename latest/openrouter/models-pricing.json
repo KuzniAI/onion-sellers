@@ -1,8 +1,16 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-03T05:04:39.903Z",
+  "fetchedAt": "2026-12-04T05:58:44.359Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
+    {
+      "modelId": "minimax/minimax-m4",
+      "model": "MiniMax: MiniMax M4",
+      "priceInput": 0.8,
+      "priceOutput": 3.1,
+      "priceCachedRead": 0.05,
+      "priceCachedWrite": null
+    },
     {
       "modelId": "~recursive/flint-latest:free",
       "model": "Recursive: Flint Latest (free)",
@@ -101,7 +109,7 @@
     },
     {
       "modelId": "upstage/solar-mini-4-5",
-      "model": "Upstage: Solar Mini 4.5 (Preview)",
+      "model": "Upstage: Solar Mini 4.5",
       "priceInput": 0.01,
       "priceOutput": 0.04,
       "priceCachedRead": 0.001,
@@ -368,9 +376,9 @@
     {
       "modelId": "ricursiveai/ripple-65b-preview",
       "model": "Ricursive: Ripple 65B Preview",
-      "priceInput": 0.1,
-      "priceOutput": 0.3,
-      "priceCachedRead": 0.025,
+      "priceInput": 0.2,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {
@@ -504,9 +512,9 @@
     {
       "modelId": "reflection/beam-1.0-501b-a23b",
       "model": "Reflection: Beam 1.0 501B A23B",
-      "priceInput": 0.25,
+      "priceInput": 0.3,
       "priceOutput": 1,
-      "priceCachedRead": 0.05,
+      "priceCachedRead": 0.04,
       "priceCachedWrite": null
     },
     {
@@ -626,9 +634,9 @@
     {
       "modelId": "inclusionai/ling-3.1-flash",
       "model": "inclusionAI: Ling 3.1 Flash",
-      "priceInput": 0.075,
-      "priceOutput": 0.225,
-      "priceCachedRead": 0.015,
+      "priceInput": 0.3,
+      "priceOutput": 0.9,
+      "priceCachedRead": 0.06,
       "priceCachedWrite": null
     },
     {
@@ -886,9 +894,9 @@
     {
       "modelId": "~deepseek/deepseek-pro-latest",
       "model": "DeepSeek: DeepSeek Pro Latest",
-      "priceInput": 0.2475,
+      "priceInput": 0.2948,
       "priceOutput": 4.4,
-      "priceCachedRead": 0.25,
+      "priceCachedRead": 0.29,
       "priceCachedWrite": null
     },
     {
@@ -982,7 +990,7 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash",
       "model": "DeepSeek: DeepSeek V4.1 Flash",
-      "priceInput": 0.051,
+      "priceInput": 0.0505,
       "priceOutput": 0.48,
       "priceCachedRead": 0.018,
       "priceCachedWrite": null
@@ -1194,7 +1202,7 @@
       "model": "Z.ai: GLM Latest",
       "priceInput": 1.2,
       "priceOutput": 4,
-      "priceCachedRead": 0.1,
+      "priceCachedRead": 0.22,
       "priceCachedWrite": null
     },
     {
@@ -1272,9 +1280,9 @@
     {
       "modelId": "deepseek/deepseek-v4-pro-0813",
       "model": "DeepSeek: DeepSeek V4 Pro 0813",
-      "priceInput": 0.2475,
+      "priceInput": 0.2948,
       "priceOutput": 4.4,
-      "priceCachedRead": 0.25,
+      "priceCachedRead": 0.29,
       "priceCachedWrite": null
     },
     {
@@ -1296,9 +1304,9 @@
     {
       "modelId": "nvidia/nemotron-3.5-lightning",
       "model": "NVIDIA: Nemotron 3.5 Lightning",
-      "priceInput": 0.05,
+      "priceInput": 0.06,
       "priceOutput": 0.16,
-      "priceCachedRead": 0.01,
+      "priceCachedRead": 0.03,
       "priceCachedWrite": null
     },
     {
@@ -1312,9 +1320,9 @@
     {
       "modelId": "sakana/sakana-namazu",
       "model": "Sakana: Sakana Namazu",
-      "priceInput": 0.95,
-      "priceOutput": 4,
-      "priceCachedRead": 0.15,
+      "priceInput": 1.9,
+      "priceOutput": 6,
+      "priceCachedRead": 0.3,
       "priceCachedWrite": null
     },
     {
@@ -1328,9 +1336,9 @@
     {
       "modelId": "meta/muse-glimmer-30b",
       "model": "Meta: Muse Glimmer 30B",
-      "priceInput": 0.25,
-      "priceOutput": 1.1,
-      "priceCachedRead": 0.03,
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.04,
       "priceCachedWrite": null
     },
     {
@@ -1360,9 +1368,9 @@
     {
       "modelId": "deepseek/deepseek-v4-flash-0731",
       "model": "DeepSeek: DeepSeek V4 Flash 0731",
-      "priceInput": 0.13,
-      "priceOutput": 0.23,
-      "priceCachedRead": 0.125,
+      "priceInput": 0.0458,
+      "priceOutput": 0.27,
+      "priceCachedRead": 0.035,
       "priceCachedWrite": null
     },
     {
@@ -1955,9 +1963,9 @@
     {
       "modelId": "qwen/qwen3.6-35b-a3b",
       "model": "Qwen: Qwen3.6 35B A3B",
-      "priceInput": 0.12,
-      "priceOutput": 0.9,
-      "priceCachedRead": 0.108,
+      "priceInput": 0.116,
+      "priceOutput": 0.867,
+      "priceCachedRead": 0.104,
       "priceCachedWrite": null
     },
     {
@@ -2003,8 +2011,8 @@
     {
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
-      "priceInput": 0.888188,
-      "priceOutput": 1.5082,
+      "priceInput": 0.89,
+      "priceOutput": 1.5069,
       "priceCachedRead": 0.2,
       "priceCachedWrite": null
     },
@@ -3100,14 +3108,6 @@
       "priceInput": 0.2,
       "priceOutput": 0.9,
       "priceCachedRead": null,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "tngtech/deepseek-r1t2-chimera",
-      "model": "TNG: DeepSeek R1T2 Chimera",
-      "priceInput": 1,
-      "priceOutput": 2.625,
-      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {

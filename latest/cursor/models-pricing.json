@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://cursor.com/docs/models-and-pricing.md",
-  "fetchedAt": "2026-12-03T05:04:39.647Z",
+  "fetchedAt": "2026-12-04T05:58:43.782Z",
   "notes": "Auto-generated from the Cursor models-and-pricing docs page (markdown). Cursor is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Cursor, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
   "models": [
     {
