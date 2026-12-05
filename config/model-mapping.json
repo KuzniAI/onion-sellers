@@ -114,7 +114,7 @@
   { "provider": "opencode-go", "providerModel": "Hy4 flash", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-go", "providerModel": "Beam Contributor", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-go", "providerModel": "GLM-5.4", "aaSlug": null, "note": "Auto: several Artificial Analysis variants match this name; set aaSlug by hand." },
-  { "provider": "opencode-go", "providerModel": "MiniMax M4", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-go", "providerModel": "MiniMax M4", "aaSlug": "minimax-m4" },
 
   { "provider": "opencode-zen", "providerModel": "Big Pickle", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "MiMo-V2.5 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
@@ -269,6 +269,8 @@
   { "provider": "opencode-zen", "providerModel": "Qwen4 Max Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "Kimi K3.1 Pro", "aaSlug": "kimi-k3-1-pro" },
   { "provider": "opencode-zen", "providerModel": "Seaglass Alpha Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-zen", "providerModel": "SubQ Savant 1.4 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-zen", "providerModel": "Tinsel Alpha Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
 
   { "provider": "clinepass", "providerModel": "GLM-5.3", "aaSlug": "glm-5-3" },
   { "provider": "clinepass", "providerModel": "GLM-5.2", "aaSlug": "glm-5-2" },
@@ -759,5 +761,11 @@
   { "provider": "openrouter", "providerModel": "TNG: DeepSeek R1T2 Chimera", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Recursive: Flint Latest", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Recursive: Flint 1.1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
-  { "provider": "openrouter", "providerModel": "MiniMax: MiniMax M4", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
+  { "provider": "openrouter", "providerModel": "MiniMax: MiniMax M4", "aaSlug": "minimax-m4" },
+  { "provider": "openrouter", "providerModel": "Tinsel Alpha", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "Qwen: Qwen4 35B A3B", "aaSlug": "qwen4-35b-a3b" },
+  { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5.2", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "OpenAI: GPT-5.6 Cyber", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5.1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
 ]
