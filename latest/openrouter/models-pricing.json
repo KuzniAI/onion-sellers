@@ -1,8 +1,24 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-04T05:58:44.359Z",
+  "fetchedAt": "2026-12-05T14:24:32.210Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
+    {
+      "modelId": "stealth/tinsel-alpha",
+      "model": "Tinsel Alpha",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": null,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "qwen/qwen4-35b-a3b",
+      "model": "Qwen: Qwen4 35B A3B",
+      "priceInput": 0.06,
+      "priceOutput": 0.36,
+      "priceCachedRead": 0.003,
+      "priceCachedWrite": null
+    },
     {
       "modelId": "minimax/minimax-m4",
       "model": "MiniMax: MiniMax M4",
@@ -334,6 +350,15 @@
       "priceCachedWrite": null
     },
     {
+      "modelId": "anthropic/claude-mythos-5.2",
+      "model": "Anthropic: Claude Mythos 5.2",
+      "priceInput": 8,
+      "priceOutput": 40,
+      "priceCachedRead": 0.2,
+      "priceCachedWrite": 10,
+      "notes": "1h cache write $16 per 1M tokens"
+    },
+    {
       "modelId": "liquid/lfm-3-1.7b",
       "model": "LiquidAI: LFM3-1.7B",
       "priceInput": 0.08,
@@ -384,9 +409,9 @@
     {
       "modelId": "tencent/hy4",
       "model": "Tencent: Hy4",
-      "priceInput": 0.417,
-      "priceOutput": 1.2505,
-      "priceCachedRead": 0.021,
+      "priceInput": 0.834,
+      "priceOutput": 2.501,
+      "priceCachedRead": 0.042,
       "priceCachedWrite": null
     },
     {
@@ -404,6 +429,32 @@
       "priceOutput": 1.25,
       "priceCachedRead": 0.075,
       "priceCachedWrite": null
+    },
+    {
+      "modelId": "openai/gpt-5.6-cyber",
+      "model": "OpenAI: GPT-5.6 Cyber",
+      "priceInput": 12.5,
+      "priceOutput": 75,
+      "priceCachedRead": 1.25,
+      "priceCachedWrite": 15.625
+    },
+    {
+      "modelId": "anthropic/claude-mythos-5",
+      "model": "Anthropic: Claude Mythos 5",
+      "priceInput": 10,
+      "priceOutput": 50,
+      "priceCachedRead": 1,
+      "priceCachedWrite": 12.5,
+      "notes": "1h cache write $20 per 1M tokens"
+    },
+    {
+      "modelId": "anthropic/claude-mythos-5.1",
+      "model": "Anthropic: Claude Mythos 5.1",
+      "priceInput": 10,
+      "priceOutput": 50,
+      "priceCachedRead": 0.25,
+      "priceCachedWrite": 12.5,
+      "notes": "1h cache write $20 per 1M tokens"
     },
     {
       "modelId": "particle-ai/particle-1",
@@ -894,9 +945,9 @@
     {
       "modelId": "~deepseek/deepseek-pro-latest",
       "model": "DeepSeek: DeepSeek Pro Latest",
-      "priceInput": 0.2948,
+      "priceInput": 0.1307,
       "priceOutput": 4.4,
-      "priceCachedRead": 0.29,
+      "priceCachedRead": 0.13,
       "priceCachedWrite": null
     },
     {
@@ -990,7 +1041,7 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash",
       "model": "DeepSeek: DeepSeek V4.1 Flash",
-      "priceInput": 0.0505,
+      "priceInput": 0.0503,
       "priceOutput": 0.48,
       "priceCachedRead": 0.018,
       "priceCachedWrite": null
@@ -1280,9 +1331,9 @@
     {
       "modelId": "deepseek/deepseek-v4-pro-0813",
       "model": "DeepSeek: DeepSeek V4 Pro 0813",
-      "priceInput": 0.2948,
+      "priceInput": 0.1307,
       "priceOutput": 4.4,
-      "priceCachedRead": 0.29,
+      "priceCachedRead": 0.13,
       "priceCachedWrite": null
     },
     {
@@ -1360,7 +1411,7 @@
     {
       "modelId": "~deepseek/deepseek-v4-flash-latest",
       "model": "DeepSeek: DeepSeek V4 Flash Latest",
-      "priceInput": 0.0456,
+      "priceInput": 0.0458,
       "priceOutput": 0.27,
       "priceCachedRead": 0.035,
       "priceCachedWrite": null
@@ -1475,7 +1526,7 @@
       "modelId": "moonshotai/kimi-k3",
       "model": "MoonshotAI: Kimi K3",
       "priceInput": 0.192,
-      "priceOutput": 16,
+      "priceOutput": 15.9,
       "priceCachedRead": 0.182,
       "priceCachedWrite": null
     },
@@ -1963,9 +2014,9 @@
     {
       "modelId": "qwen/qwen3.6-35b-a3b",
       "model": "Qwen: Qwen3.6 35B A3B",
-      "priceInput": 0.116,
-      "priceOutput": 0.867,
-      "priceCachedRead": 0.104,
+      "priceInput": 0.095,
+      "priceOutput": 0.71,
+      "priceCachedRead": 0.085,
       "priceCachedWrite": null
     },
     {
@@ -2012,7 +2063,7 @@
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
       "priceInput": 0.89,
-      "priceOutput": 1.5069,
+      "priceOutput": 1.585,
       "priceCachedRead": 0.2,
       "priceCachedWrite": null
     },
@@ -2044,9 +2095,9 @@
     {
       "modelId": "moonshotai/kimi-k2.6",
       "model": "MoonshotAI: Kimi K2.6",
-      "priceInput": 0.65,
-      "priceOutput": 3.41,
-      "priceCachedRead": 0.15,
+      "priceInput": 0.95,
+      "priceOutput": 4,
+      "priceCachedRead": 0.16,
       "priceCachedWrite": null
     },
     {
@@ -2078,9 +2129,9 @@
     {
       "modelId": "google/gemma-4-26b-a4b-it",
       "model": "Google: Gemma 4 26B A4B ",
-      "priceInput": 0.0765,
-      "priceOutput": 0.255,
-      "priceCachedRead": 0.0425,
+      "priceInput": 0.0675,
+      "priceOutput": 0.225,
+      "priceCachedRead": 0.0375,
       "priceCachedWrite": null
     },
     {
@@ -2610,8 +2661,8 @@
     {
       "modelId": "amazon/nova-2-lite-v1",
       "model": "Amazon: Nova 2 Lite",
-      "priceInput": 0.3,
-      "priceOutput": 2.5,
+      "priceInput": 0.33,
+      "priceOutput": 2.75,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },
@@ -2666,9 +2717,9 @@
     {
       "modelId": "deepseek/deepseek-v3.2",
       "model": "DeepSeek: DeepSeek V3.2",
-      "priceInput": 0.26,
-      "priceOutput": 0.38,
-      "priceCachedRead": 0.13,
+      "priceInput": 0.28,
+      "priceOutput": 0.42,
+      "priceCachedRead": 0.028,
       "priceCachedWrite": null
     },
     {
@@ -2975,9 +3026,9 @@
     {
       "modelId": "openai/gpt-oss-120b",
       "model": "OpenAI: gpt-oss-120b",
-      "priceInput": 0.03,
-      "priceOutput": 0.187,
-      "priceCachedRead": 0.03,
+      "priceInput": 0.09,
+      "priceOutput": 0.36,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {
@@ -3108,6 +3159,14 @@
       "priceInput": 0.2,
       "priceOutput": 0.9,
       "priceCachedRead": null,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "tngtech/deepseek-r1t2-chimera",
+      "model": "TNG: DeepSeek R1T2 Chimera",
+      "priceInput": 1,
+      "priceOutput": 2.625,
+      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {
@@ -3503,14 +3562,6 @@
       "priceCachedWrite": null
     },
     {
-      "modelId": "anthracite-org/magnum-v4-72b",
-      "model": "Magnum v4 72B",
-      "priceInput": 2.5,
-      "priceOutput": 5,
-      "priceCachedRead": 2.5,
-      "priceCachedWrite": null
-    },
-    {
       "modelId": "meta-llama/llama-3.2-3b-instruct",
       "model": "Meta: Llama 3.2 3B Instruct",
       "priceInput": 0.05,
@@ -3671,27 +3722,11 @@
       "priceCachedWrite": null
     },
     {
-      "modelId": "mancer/weaver",
-      "model": "Mancer: Weaver (alpha)",
-      "priceInput": 0.3,
-      "priceOutput": 0.5,
-      "priceCachedRead": 0.3,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "undi95/remm-slerp-l2-13b",
-      "model": "ReMM SLERP 13B",
-      "priceInput": 0.3,
-      "priceOutput": 0.5,
-      "priceCachedRead": 0.2,
-      "priceCachedWrite": null
-    },
-    {
       "modelId": "gryphe/mythomax-l2-13b",
       "model": "MythoMax 13B",
-      "priceInput": 0.3,
-      "priceOutput": 0.5,
-      "priceCachedRead": 0.2,
+      "priceInput": 0.08,
+      "priceOutput": 0.11,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {
