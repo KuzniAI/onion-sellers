@@ -115,6 +115,7 @@
   { "provider": "opencode-go", "providerModel": "Beam Contributor", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-go", "providerModel": "GLM-5.4", "aaSlug": null, "note": "Auto: several Artificial Analysis variants match this name; set aaSlug by hand." },
   { "provider": "opencode-go", "providerModel": "MiniMax M4", "aaSlug": "minimax-m4" },
+  { "provider": "opencode-go", "providerModel": "SubQ Savant 1.4 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
 
   { "provider": "opencode-zen", "providerModel": "Big Pickle", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "MiMo-V2.5 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
