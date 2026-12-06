@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/inference/go/v1/models",
-  "fetchedAt": "2026-12-05T14:24:30.820Z",
+  "fetchedAt": "2026-12-06T14:27:15.784Z",
   "notes": "Auto-generated from the OpenCode Go /v1/models JSON endpoint. OpenCode Go is a flat $10/mo subscription; monthlyLimitUsd is each model's per-month usage cap under that subscription, not a separate charge. Reference a model in config as \"opencode-go/<modelId>\". Peak/off-peak and context-threshold variants of the same model share one modelId and appear as separate rows, matching the source page. Prices are USD per 1M tokens.",
   "models": [
     {
@@ -783,6 +783,23 @@
       "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
+      "notes": "Additional go fields: featured=true"
+    },
+    {
+      "model": "SubQ Savant 1.4 Free",
+      "modelId": "subq-savant-1.4-free",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0,
+      "priceCachedWrite": null,
+      "monthlyLimitUsd": null,
+      "monthlyLimitGoPlusUsd": null,
+      "monthlyLimitGoTeamsUsd": null,
+      "training": false,
+      "zdr": false,
+      "limitedRegions": false,
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
+      "aiSdkPackage": "@ai-sdk/openai",
       "notes": "Additional go fields: featured=true"
     }
   ]

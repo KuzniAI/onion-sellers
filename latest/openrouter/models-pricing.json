@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-05T14:24:32.210Z",
+  "fetchedAt": "2026-12-06T14:27:17.829Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -508,7 +508,7 @@
       "modelId": "moonshotai/kimi-k3.1-pro",
       "model": "MoonshotAI: Kimi K3.1 Pro",
       "priceInput": 0.253,
-      "priceOutput": 8.8,
+      "priceOutput": 8.1,
       "priceCachedRead": 0.18,
       "priceCachedWrite": null
     },
@@ -1419,9 +1419,9 @@
     {
       "modelId": "deepseek/deepseek-v4-flash-0731",
       "model": "DeepSeek: DeepSeek V4 Flash 0731",
-      "priceInput": 0.0458,
-      "priceOutput": 0.27,
-      "priceCachedRead": 0.035,
+      "priceInput": 0.06,
+      "priceOutput": 0.18,
+      "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
     {
@@ -2014,9 +2014,9 @@
     {
       "modelId": "qwen/qwen3.6-35b-a3b",
       "model": "Qwen: Qwen3.6 35B A3B",
-      "priceInput": 0.095,
-      "priceOutput": 0.71,
-      "priceCachedRead": 0.085,
+      "priceInput": 0.119,
+      "priceOutput": 0.895,
+      "priceCachedRead": 0.107,
       "priceCachedWrite": null
     },
     {
@@ -2063,7 +2063,7 @@
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
       "priceInput": 0.89,
-      "priceOutput": 1.585,
+      "priceOutput": 1.5069,
       "priceCachedRead": 0.2,
       "priceCachedWrite": null
     },
@@ -2627,14 +2627,6 @@
       "priceCachedWrite": null
     },
     {
-      "modelId": "mistralai/devstral-2512",
-      "model": "Mistral: Devstral 2 2512",
-      "priceInput": 0.4,
-      "priceOutput": 2,
-      "priceCachedRead": 0.04,
-      "priceCachedWrite": null
-    },
-    {
       "modelId": "relace/relace-search",
       "model": "Relace: Relace Search",
       "priceInput": 1,
@@ -3042,9 +3034,9 @@
     {
       "modelId": "openai/gpt-oss-20b",
       "model": "OpenAI: gpt-oss-20b",
-      "priceInput": 0.17,
-      "priceOutput": 0.36,
-      "priceCachedRead": 0.09,
+      "priceInput": 0.03,
+      "priceOutput": 0.13,
+      "priceCachedRead": 0.03,
       "priceCachedWrite": null
     },
     {
@@ -3426,14 +3418,6 @@
       "priceCachedWrite": null
     },
     {
-      "modelId": "mistralai/mistral-saba",
-      "model": "Mistral: Saba",
-      "priceInput": 0.2,
-      "priceOutput": 0.6,
-      "priceCachedRead": 0.02,
-      "priceCachedWrite": null
-    },
-    {
       "modelId": "aion-labs/aion-rp-llama-3.1-8b",
       "model": "AionLabs: Aion-RP 1.0 (8B)",
       "priceInput": 0.8,
@@ -3484,8 +3468,8 @@
     {
       "modelId": "deepseek/deepseek-chat",
       "model": "DeepSeek: DeepSeek V3",
-      "priceInput": 0.2574,
-      "priceOutput": 1.0287,
+      "priceInput": 0.32,
+      "priceOutput": 0.89,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },
@@ -3535,14 +3519,6 @@
       "priceInput": 2.5,
       "priceOutput": 10,
       "priceCachedRead": 1.25,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "mistralai/mistral-large-2407",
-      "model": "Mistral Large 2407",
-      "priceInput": 2,
-      "priceOutput": 6,
-      "priceCachedRead": 0.2,
       "priceCachedWrite": null
     },
     {
@@ -3690,50 +3666,10 @@
       "priceCachedWrite": null
     },
     {
-      "modelId": "mistralai/mixtral-8x22b-instruct",
-      "model": "Mistral: Mixtral 8x22B Instruct",
-      "priceInput": 2,
-      "priceOutput": 6,
-      "priceCachedRead": 0.2,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "mistralai/mistral-large",
-      "model": "Mistral Large",
-      "priceInput": 2,
-      "priceOutput": 6,
-      "priceCachedRead": 0.2,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "openai/gpt-3.5-turbo-0613",
-      "model": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "priceInput": 1,
-      "priceOutput": 2,
-      "priceCachedRead": null,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "openai/gpt-3.5-turbo-16k",
-      "model": "OpenAI: GPT-3.5 Turbo 16k",
-      "priceInput": 3,
-      "priceOutput": 4,
-      "priceCachedRead": null,
-      "priceCachedWrite": null
-    },
-    {
       "modelId": "gryphe/mythomax-l2-13b",
       "model": "MythoMax 13B",
       "priceInput": 0.08,
       "priceOutput": 0.11,
-      "priceCachedRead": null,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "openai/gpt-4",
-      "model": "OpenAI: GPT-4",
-      "priceInput": 30,
-      "priceOutput": 60,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },
