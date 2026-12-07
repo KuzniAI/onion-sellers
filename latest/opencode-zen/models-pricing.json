@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-06T14:27:15.904Z",
+  "fetchedAt": "2026-12-07T17:03:20.309Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -761,6 +761,13 @@
       "priceInput": 0,
       "priceOutput": 0,
       "priceCachedRead": 0,
+      "priceCachedWrite": null
+    },
+    {
+      "model": "DeepSeek V4.1 Flash Ultra Fast",
+      "priceInput": 1.2,
+      "priceOutput": 4.8,
+      "priceCachedRead": 0.024,
       "priceCachedWrite": null
     }
   ]

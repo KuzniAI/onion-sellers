@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/inference/go/v1/models",
-  "fetchedAt": "2026-12-06T14:27:15.784Z",
+  "fetchedAt": "2026-12-07T17:03:20.190Z",
   "notes": "Auto-generated from the OpenCode Go /v1/models JSON endpoint. OpenCode Go is a flat $10/mo subscription; monthlyLimitUsd is each model's per-month usage cap under that subscription, not a separate charge. Reference a model in config as \"opencode-go/<modelId>\". Peak/off-peak and context-threshold variants of the same model share one modelId and appear as separate rows, matching the source page. Prices are USD per 1M tokens.",
   "models": [
     {
@@ -274,40 +274,6 @@
       "endpoint": "https://opencode.ai/inference/go/anthropic/v1/messages",
       "aiSdkPackage": "@ai-sdk/anthropic",
       "notes": "Additional go fields: featured=true"
-    },
-    {
-      "model": "Hy3",
-      "modelId": "hy3",
-      "priceInput": 0.14,
-      "priceOutput": 0.58,
-      "priceCachedRead": 0.035,
-      "priceCachedWrite": null,
-      "monthlyLimitUsd": 60,
-      "monthlyLimitGoPlusUsd": 240,
-      "monthlyLimitGoTeamsUsd": 65,
-      "training": false,
-      "zdr": true,
-      "limitedRegions": false,
-      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
-      "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=false"
-    },
-    {
-      "model": "Hy4 preview",
-      "modelId": "hy4-preview",
-      "priceInput": 0.834,
-      "priceOutput": 2.501,
-      "priceCachedRead": 0.042,
-      "priceCachedWrite": null,
-      "monthlyLimitUsd": 30,
-      "monthlyLimitGoPlusUsd": 120,
-      "monthlyLimitGoTeamsUsd": 35,
-      "training": false,
-      "zdr": true,
-      "limitedRegions": false,
-      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
-      "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "Kimi K3",
@@ -588,9 +554,9 @@
       "priceOutput": 2.7,
       "priceCachedRead": 0.1,
       "priceCachedWrite": null,
-      "monthlyLimitUsd": 15,
-      "monthlyLimitGoPlusUsd": 60,
-      "monthlyLimitGoTeamsUsd": 20,
+      "monthlyLimitUsd": 60,
+      "monthlyLimitGoPlusUsd": 180,
+      "monthlyLimitGoTeamsUsd": 65,
       "training": false,
       "zdr": true,
       "limitedRegions": false,
