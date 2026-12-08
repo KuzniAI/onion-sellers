@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/inference/go/v1/models",
-  "fetchedAt": "2026-12-07T17:03:20.190Z",
+  "fetchedAt": "2026-12-08T16:45:36.545Z",
   "notes": "Auto-generated from the OpenCode Go /v1/models JSON endpoint. OpenCode Go is a flat $10/mo subscription; monthlyLimitUsd is each model's per-month usage cap under that subscription, not a separate charge. Reference a model in config as \"opencode-go/<modelId>\". Peak/off-peak and context-threshold variants of the same model share one modelId and appear as separate rows, matching the source page. Prices are USD per 1M tokens.",
   "models": [
     {
@@ -154,7 +154,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "GLM-5.3-Flash",
@@ -171,7 +171,7 @@
       "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "GPT-5.6 Luna (≤ 272K tokens)",
@@ -307,7 +307,7 @@
       "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "MiMo-V2.6-Pro",
@@ -409,7 +409,7 @@
       "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/anthropic/v1/messages",
       "aiSdkPackage": "@ai-sdk/anthropic",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "Qwen3.7 Plus (≤ 256K tokens)",
@@ -494,7 +494,7 @@
       "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/google/v1beta/interactions",
       "aiSdkPackage": "@ai-sdk/google",
-      "notes": "Audio input $4/1M tokens; Additional go fields: featured=true"
+      "notes": "Audio input $4/1M tokens; Additional go fields: featured=false"
     },
     {
       "model": "Hy4",
@@ -715,7 +715,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "GLM-5.4",
@@ -732,7 +732,7 @@
       "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "MiniMax M4",
@@ -749,7 +749,7 @@
       "limitedRegions": false,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: featured=false"
     },
     {
       "model": "SubQ Savant 1.4 Free",

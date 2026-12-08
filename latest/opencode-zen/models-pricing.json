@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-07T17:03:20.309Z",
+  "fetchedAt": "2026-12-08T16:45:36.611Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -111,20 +111,6 @@
       "priceCachedRead": 0.2,
       "priceCachedWrite": 5,
       "notes": "\"fast\" service tier: 2x text; batch enabled: 0.5x text"
-    },
-    {
-      "model": "Claude Sonnet 4.5 (≤ 200K tokens)",
-      "priceInput": 3,
-      "priceOutput": 15,
-      "priceCachedRead": 0.3,
-      "priceCachedWrite": 3.75
-    },
-    {
-      "model": "Claude Sonnet 4.5 (> 200K tokens)",
-      "priceInput": 6,
-      "priceOutput": 22.5,
-      "priceCachedRead": 0.6,
-      "priceCachedWrite": 7.5
     },
     {
       "model": "Claude Sonnet 4.6",
@@ -757,18 +743,18 @@
       "priceCachedWrite": null
     },
     {
-      "model": "Tinsel Alpha Free",
-      "priceInput": 0,
-      "priceOutput": 0,
-      "priceCachedRead": 0,
-      "priceCachedWrite": null
-    },
-    {
       "model": "DeepSeek V4.1 Flash Ultra Fast",
       "priceInput": 1.2,
       "priceOutput": 4.8,
       "priceCachedRead": 0.024,
       "priceCachedWrite": null
+    },
+    {
+      "model": "Amazon Ergo 1.0",
+      "priceInput": 1.1,
+      "priceOutput": 3.3,
+      "priceCachedRead": 0.033,
+      "priceCachedWrite": 1.375
     }
   ]
 }
