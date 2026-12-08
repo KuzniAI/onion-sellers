@@ -273,6 +273,7 @@
   { "provider": "opencode-zen", "providerModel": "SubQ Savant 1.4 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "Tinsel Alpha Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "DeepSeek V4.1 Flash Ultra Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-zen", "providerModel": "Amazon Ergo 1.0", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
 
   { "provider": "clinepass", "providerModel": "GLM-5.3", "aaSlug": "glm-5-3" },
   { "provider": "clinepass", "providerModel": "GLM-5.2", "aaSlug": "glm-5-2" },
@@ -370,7 +371,7 @@
 
   { "provider": "openrouter", "providerModel": "Tencent: Hy4 flash", "aaSlug": "tencent-hy4-flash" },
   { "provider": "openrouter", "providerModel": "Qwen: Qwen4 Max", "aaSlug": "qwen4-max" },
-  { "provider": "openrouter", "providerModel": "inclusionAI: Ling 3.2 Flash", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "inclusionAI: Ling 3.2 Flash", "aaSlug": "ling-3-2-flash" },
   { "provider": "openrouter", "providerModel": "Google: Gemini 4 Hydrogen", "aaSlug": "gemini-4-hydrogen" },
   { "provider": "openrouter", "providerModel": "Baidu: ERNIE-5.5-Flash-Preview", "aaSlug": "ernie-5-5-flash" },
   { "provider": "openrouter", "providerModel": "Baidu: ERNIE-Light-DT-1.0", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
@@ -769,5 +770,6 @@
   { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5.2", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "OpenAI: GPT-5.6 Cyber", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
-  { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5.1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
+  { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5.1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "Meta: Muse Ember 1.1", "aaSlug": "muse-ember-1-1" }
 ]
