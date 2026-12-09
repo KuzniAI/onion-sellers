@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-08T16:45:36.611Z",
+  "fetchedAt": "2026-12-09T18:59:16.628Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -755,6 +755,20 @@
       "priceOutput": 3.3,
       "priceCachedRead": 0.033,
       "priceCachedWrite": 1.375
+    },
+    {
+      "model": "Qwen3.8 Omni Flash",
+      "priceInput": 0.113,
+      "priceOutput": 0.382,
+      "priceCachedRead": 0.014,
+      "priceCachedWrite": 0.113
+    },
+    {
+      "model": "Muse Ember 1.1 Free",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0,
+      "priceCachedWrite": null
     }
   ]
 }

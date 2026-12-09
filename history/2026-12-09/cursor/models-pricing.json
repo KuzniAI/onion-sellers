@@ -1,0 +1,463 @@
+{
+  "sourceUrl": "https://cursor.com/docs/models-and-pricing.md",
+  "fetchedAt": "2026-12-09T18:59:16.906Z",
+  "notes": "Auto-generated from the Cursor models-and-pricing docs page (markdown). Cursor is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Cursor, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
+  "models": [
+    {
+      "model": "Composer 2.5",
+      "provider": "SpaceXSI",
+      "priceInput": 0.5,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 2.5
+    },
+    {
+      "model": "Composer 2.5 (Fast)",
+      "provider": "SpaceXSI",
+      "priceInput": 3,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.5,
+      "priceOutput": 15
+    },
+    {
+      "model": "Grok 4.5",
+      "provider": "SpaceXSI",
+      "priceInput": 2,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.5,
+      "priceOutput": 6
+    },
+    {
+      "model": "Grok 4.5 (Fast)",
+      "provider": "SpaceXSI",
+      "priceInput": 4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 1,
+      "priceOutput": 18
+    },
+    {
+      "model": "Grok 4.6",
+      "provider": "SpaceXSI",
+      "priceInput": 2,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.5,
+      "priceOutput": 6
+    },
+    {
+      "model": "Grok 4.6 (Fast)",
+      "provider": "SpaceXSI",
+      "priceInput": 4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 1,
+      "priceOutput": 12
+    },
+    {
+      "model": "Grok 4.7",
+      "provider": "SpaceXSI",
+      "priceInput": 2,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.5,
+      "priceOutput": 6
+    },
+    {
+      "model": "Grok 4.7 (Fast)",
+      "provider": "SpaceXSI",
+      "priceInput": 4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 1,
+      "priceOutput": 12
+    },
+    {
+      "model": "Grok 4.7 500k",
+      "provider": "SpaceXSI",
+      "priceInput": 4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 1,
+      "priceOutput": 12
+    },
+    {
+      "model": "Grok 4.7 500k (Fast)",
+      "provider": "SpaceXSI",
+      "priceInput": 6,
+      "priceCacheWrite": null,
+      "priceCacheRead": 1.5,
+      "priceOutput": 18
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "priceInput": 8,
+      "priceCacheWrite": 10,
+      "priceCacheRead": 0.2,
+      "priceOutput": 40
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "priceInput": 0.1,
+      "priceCacheWrite": 0.125,
+      "priceCacheRead": 0.01,
+      "priceOutput": 0.5
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "priceInput": 4,
+      "priceCacheWrite": 5,
+      "priceCacheRead": 0.2,
+      "priceOutput": 20
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.1,
+      "priceOutput": 10
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "provider": "Google",
+      "priceInput": 2,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 12
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "priceInput": 0.75,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.075,
+      "priceOutput": 3.75
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "provider": "Google",
+      "priceInput": 4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 20
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "provider": "Google",
+      "priceInput": 4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 20
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "priceInput": 1.5,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.075,
+      "priceOutput": 7.5
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "priceInput": 3,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.15,
+      "priceOutput": 15
+    },
+    {
+      "model": "GPT-6 Astra",
+      "provider": "OpenAI",
+      "priceInput": 10,
+      "priceCacheWrite": 12.5,
+      "priceCacheRead": 1,
+      "priceOutput": 50
+    },
+    {
+      "model": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "priceInput": 0.1,
+      "priceCacheWrite": 0.125,
+      "priceCacheRead": 0.01,
+      "priceOutput": 0.5
+    },
+    {
+      "model": "GPT-6 Sol",
+      "provider": "OpenAI",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.2,
+      "priceOutput": 10
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.1,
+      "priceOutput": 10
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "priceInput": 1,
+      "priceCacheWrite": 1.25,
+      "priceCacheRead": 0.05,
+      "priceOutput": 5
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "priceInput": 8,
+      "priceCacheWrite": 10,
+      "priceCacheRead": 0.4,
+      "priceOutput": 40
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.1,
+      "priceOutput": 10
+    },
+    {
+      "model": "Muse Wonder",
+      "provider": "Meta",
+      "priceInput": 4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 20
+    },
+    {
+      "model": "Claude 4 Sonnet",
+      "provider": "Anthropic",
+      "priceInput": 3,
+      "priceCacheWrite": 3.75,
+      "priceCacheRead": 0.3,
+      "priceOutput": 15
+    },
+    {
+      "model": "Claude 4 Sonnet 1M",
+      "provider": "Anthropic",
+      "priceInput": 6,
+      "priceCacheWrite": 7.5,
+      "priceCacheRead": 0.6,
+      "priceOutput": 22.5
+    },
+    {
+      "model": "Claude 4.5 Haiku",
+      "provider": "Anthropic",
+      "priceInput": 1,
+      "priceCacheWrite": 1.25,
+      "priceCacheRead": 0.1,
+      "priceOutput": 5
+    },
+    {
+      "model": "Claude 4.5 Opus",
+      "provider": "Anthropic",
+      "priceInput": 5,
+      "priceCacheWrite": 6.25,
+      "priceCacheRead": 0.5,
+      "priceOutput": 25
+    },
+    {
+      "model": "Claude 4.5 Sonnet",
+      "provider": "Anthropic",
+      "priceInput": 3,
+      "priceCacheWrite": 3.75,
+      "priceCacheRead": 0.3,
+      "priceOutput": 15
+    },
+    {
+      "model": "Claude 4.6 Opus",
+      "provider": "Anthropic",
+      "priceInput": 5,
+      "priceCacheWrite": 6.25,
+      "priceCacheRead": 0.5,
+      "priceOutput": 25
+    },
+    {
+      "model": "Claude 4.6 Sonnet",
+      "provider": "Anthropic",
+      "priceInput": 3,
+      "priceCacheWrite": 3.75,
+      "priceCacheRead": 0.3,
+      "priceOutput": 15
+    },
+    {
+      "model": "Claude 4.7 Opus",
+      "provider": "Anthropic",
+      "priceInput": 5,
+      "priceCacheWrite": 6.25,
+      "priceCacheRead": 0.5,
+      "priceOutput": 25
+    },
+    {
+      "model": "Claude Fable 5",
+      "provider": "Anthropic",
+      "priceInput": 10,
+      "priceCacheWrite": 12.5,
+      "priceCacheRead": 1,
+      "priceOutput": 50
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "provider": "Anthropic",
+      "priceInput": 10,
+      "priceCacheWrite": 12.5,
+      "priceCacheRead": 0.25,
+      "priceOutput": 50
+    },
+    {
+      "model": "Claude Opus 4.7 (fast mode)",
+      "provider": "Anthropic",
+      "priceInput": 30,
+      "priceCacheWrite": 37.5,
+      "priceCacheRead": 3,
+      "priceOutput": 150
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "provider": "Anthropic",
+      "priceInput": 5,
+      "priceCacheWrite": 6.25,
+      "priceCacheRead": 0.5,
+      "priceOutput": 25
+    },
+    {
+      "model": "Claude Opus 5",
+      "provider": "Anthropic",
+      "priceInput": 5,
+      "priceCacheWrite": 6.25,
+      "priceCacheRead": 0.5,
+      "priceOutput": 25
+    },
+    {
+      "model": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.2,
+      "priceOutput": 10
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "provider": "DeepSeek",
+      "priceInput": 0.3,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.006,
+      "priceOutput": 1.2
+    },
+    {
+      "model": "Gemini 2.5 Flash",
+      "provider": "Google",
+      "priceInput": 0.3,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.03,
+      "priceOutput": 2.5
+    },
+    {
+      "model": "Gemini 3 Flash",
+      "provider": "Google",
+      "priceInput": 0.5,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.05,
+      "priceOutput": 3
+    },
+    {
+      "model": "Gemini 3 Pro",
+      "provider": "Google",
+      "priceInput": 2,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 12
+    },
+    {
+      "model": "Gemini 3 Pro Image Preview",
+      "provider": "Google",
+      "priceInput": 2,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 12
+    },
+    {
+      "model": "Gemini 3.5 Flash",
+      "provider": "Google",
+      "priceInput": 1.5,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.15,
+      "priceOutput": 9
+    },
+    {
+      "model": "Gemini 3.5 Flash Lite",
+      "provider": "Google",
+      "priceInput": 0.3,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.03,
+      "priceOutput": 2.5
+    },
+    {
+      "model": "Gemini 3.6 Flash",
+      "provider": "Google",
+      "priceInput": 1.5,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.15,
+      "priceOutput": 7.5
+    },
+    {
+      "model": "Gemini 3.7 Flash",
+      "provider": "Google",
+      "priceInput": 0.75,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.075,
+      "priceOutput": 3.75
+    },
+    {
+      "model": "GLM 5.2",
+      "provider": "Z.ai",
+      "priceInput": 1.4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.26,
+      "priceOutput": 4.4
+    },
+    {
+      "model": "GLM 5.3",
+      "provider": "Z.ai",
+      "priceInput": 1.4,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.26,
+      "priceOutput": 4.4
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "provider": "Z.ai",
+      "priceInput": 0.15,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.029,
+      "priceOutput": 0.5
+    },
+    {
+      "model": "Kimi K2.7 Code",
+      "provider": "Moonshot",
+      "priceInput": 0.95,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.19,
+      "priceOutput": 4
+    },
+    {
+      "model": "Kimi K3",
+      "provider": "Moonshot",
+      "priceInput": 3,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.3,
+      "priceOutput": 15
+    },
+    {
+      "model": "Muse Spark 1.3",
+      "provider": "Meta",
+      "priceInput": 1.25,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.15,
+      "priceOutput": 4.25
+    }
+  ]
+}
