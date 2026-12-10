@@ -1,0 +1,1609 @@
+{
+  "generatedAt": "2026-12-10T20:55:01.611Z",
+  "topNPerProvider": 3,
+  "candidatesConsidered": 161,
+  "variantsConsidered": 406,
+  "intelligenceIndexVersion": 5,
+  "categories": {
+    "codingHeavy": {
+      "opencode-go": [
+        {
+          "provider": "opencode-go",
+          "model": "Gemini 4 Argon",
+          "effort": "High",
+          "aaSlug": "gemini-4-argon",
+          "score": 51.8,
+          "breakdown": {
+            "quality": 55.8,
+            "costPerTask": 7.06,
+            "responseTimeSeconds": 51.7,
+            "intelligenceIndex": 51,
+            "engineeringIndex": 57,
+            "financeAndAccountingIndex": 56,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 16
+        },
+        {
+          "provider": "opencode-go",
+          "model": "MiniMax M4",
+          "effort": "Max",
+          "aaSlug": "minimax-m4",
+          "score": 49.2,
+          "breakdown": {
+            "quality": 51,
+            "costPerTask": 1.74,
+            "responseTimeSeconds": 93.7,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 2.525
+        },
+        {
+          "provider": "opencode-go",
+          "model": "Step 5",
+          "effort": null,
+          "aaSlug": "step-5",
+          "score": 47.6,
+          "breakdown": {
+            "quality": 47.4,
+            "costPerTask": 1.48,
+            "responseTimeSeconds": 29.3,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 48,
+            "financeAndAccountingIndex": 52,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 2.275
+        }
+      ],
+      "opencode-zen": [
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 61.9,
+          "breakdown": {
+            "quality": 62.8,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 61.5,
+          "breakdown": {
+            "quality": 63.4,
+            "costPerTask": 3.74,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 60.5,
+          "breakdown": {
+            "quality": 58,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        }
+      ],
+      "cursor": [
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 61.9,
+          "breakdown": {
+            "quality": 62.8,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        },
+        {
+          "provider": "cursor",
+          "model": "Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 61.5,
+          "breakdown": {
+            "quality": 63.4,
+            "costPerTask": 3.74,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 60.5,
+          "breakdown": {
+            "quality": 58,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        }
+      ],
+      "copilot": [
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 61.9,
+          "breakdown": {
+            "quality": 62.8,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        },
+        {
+          "provider": "copilot",
+          "model": "Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 61.5,
+          "breakdown": {
+            "quality": 63.4,
+            "costPerTask": 3.74,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 60.5,
+          "breakdown": {
+            "quality": 58,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        }
+      ],
+      "clinepass": [
+        {
+          "provider": "clinepass",
+          "model": "Kimi K3.1 Pro",
+          "effort": null,
+          "aaSlug": "kimi-k3-1-pro",
+          "score": 47.3,
+          "breakdown": {
+            "quality": 51.6,
+            "costPerTask": 3.68,
+            "responseTimeSeconds": 170.1,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "clinepass",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 41.9,
+          "breakdown": {
+            "quality": 38.4,
+            "costPerTask": 0.3,
+            "responseTimeSeconds": 33.3,
+            "intelligenceIndex": 32,
+            "engineeringIndex": 37,
+            "financeAndAccountingIndex": 42,
+            "strategyAndOpsIndex": 49
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 38.9,
+          "breakdown": {
+            "quality": 35.8,
+            "costPerTask": 0.2604,
+            "responseTimeSeconds": 51.7,
+            "intelligenceIndex": 30,
+            "engineeringIndex": 34,
+            "financeAndAccountingIndex": 39,
+            "strategyAndOpsIndex": 47
+          },
+          "priceBlendedPer1M": 0.761
+        }
+      ],
+      "openrouter": [
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 63.4,
+          "breakdown": {
+            "quality": 62.8,
+            "costPerTask": 1.035,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 16
+        },
+        {
+          "provider": "openrouter",
+          "model": "Google: Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 63,
+          "breakdown": {
+            "quality": 63.4,
+            "costPerTask": 1.87,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 6
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 62,
+          "breakdown": {
+            "quality": 58,
+            "costPerTask": 0.28,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 4
+        }
+      ]
+    },
+    "codingLight": {
+      "opencode-go": [
+        {
+          "provider": "opencode-go",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "High",
+          "aaSlug": "deepseek-v4-1-flash-1017-high",
+          "score": 54.9,
+          "breakdown": {
+            "quality": 39.6,
+            "costPerTask": 0.23,
+            "responseTimeSeconds": 17.8,
+            "intelligenceIndex": 29,
+            "engineeringIndex": 34,
+            "financeAndAccountingIndex": 39,
+            "strategyAndOpsIndex": 48
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "opencode-go",
+          "model": "Claude Haiku 5.5",
+          "effort": "High",
+          "aaSlug": "claude-haiku-5-5-high",
+          "score": 51.7,
+          "breakdown": {
+            "quality": 37,
+            "costPerTask": 0.16,
+            "responseTimeSeconds": 20.3,
+            "intelligenceIndex": 30,
+            "engineeringIndex": 37,
+            "financeAndAccountingIndex": 38,
+            "strategyAndOpsIndex": 37
+          },
+          "priceBlendedPer1M": 0.4
+        },
+        {
+          "provider": "opencode-go",
+          "model": "Step 5",
+          "effort": null,
+          "aaSlug": "step-5",
+          "score": 50.3,
+          "breakdown": {
+            "quality": 50,
+            "costPerTask": 1.48,
+            "responseTimeSeconds": 29.3,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 48,
+            "financeAndAccountingIndex": 52,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 2.275
+        }
+      ],
+      "opencode-zen": [
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-2-sol-medium",
+          "score": 68.4,
+          "breakdown": {
+            "quality": 56,
+            "costPerTask": 0.41,
+            "responseTimeSeconds": 12.8,
+            "intelligenceIndex": 52,
+            "engineeringIndex": 56,
+            "financeAndAccountingIndex": 52,
+            "strategyAndOpsIndex": 56
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.1 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-1-sol-medium",
+          "score": 65.5,
+          "breakdown": {
+            "quality": 52.4,
+            "costPerTask": 0.36,
+            "responseTimeSeconds": 16,
+            "intelligenceIndex": 46,
+            "engineeringIndex": 52,
+            "financeAndAccountingIndex": 51,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Astra",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-2-astra-medium",
+          "score": 60.7,
+          "breakdown": {
+            "quality": 58.8,
+            "costPerTask": 1.62,
+            "responseTimeSeconds": 17.5,
+            "intelligenceIndex": 57,
+            "engineeringIndex": 60,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 32
+        }
+      ],
+      "cursor": [
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-2-sol-medium",
+          "score": 68.4,
+          "breakdown": {
+            "quality": 56,
+            "costPerTask": 0.41,
+            "responseTimeSeconds": 12.8,
+            "intelligenceIndex": 52,
+            "engineeringIndex": 56,
+            "financeAndAccountingIndex": 52,
+            "strategyAndOpsIndex": 56
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.1 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-1-sol-medium",
+          "score": 65.5,
+          "breakdown": {
+            "quality": 52.4,
+            "costPerTask": 0.36,
+            "responseTimeSeconds": 16,
+            "intelligenceIndex": 46,
+            "engineeringIndex": 52,
+            "financeAndAccountingIndex": 51,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.1 Terra",
+          "effort": "High",
+          "aaSlug": "gpt-6-1-terra-high",
+          "score": 61.5,
+          "breakdown": {
+            "quality": 47,
+            "costPerTask": 0.26,
+            "responseTimeSeconds": 19.8,
+            "intelligenceIndex": 43,
+            "engineeringIndex": 47,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 47
+          },
+          "priceBlendedPer1M": 4
+        }
+      ],
+      "copilot": [
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-2-sol-medium",
+          "score": 68.4,
+          "breakdown": {
+            "quality": 56,
+            "costPerTask": 0.41,
+            "responseTimeSeconds": 12.8,
+            "intelligenceIndex": 52,
+            "engineeringIndex": 56,
+            "financeAndAccountingIndex": 52,
+            "strategyAndOpsIndex": 56
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.1 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-1-sol-medium",
+          "score": 65.5,
+          "breakdown": {
+            "quality": 52.4,
+            "costPerTask": 0.36,
+            "responseTimeSeconds": 16,
+            "intelligenceIndex": 46,
+            "engineeringIndex": 52,
+            "financeAndAccountingIndex": 51,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.1 Terra",
+          "effort": "High",
+          "aaSlug": "gpt-6-1-terra-high",
+          "score": 61.5,
+          "breakdown": {
+            "quality": 47,
+            "costPerTask": 0.26,
+            "responseTimeSeconds": 19.8,
+            "intelligenceIndex": 43,
+            "engineeringIndex": 47,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 47
+          },
+          "priceBlendedPer1M": 4
+        }
+      ],
+      "clinepass": [
+        {
+          "provider": "clinepass",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "High",
+          "aaSlug": "deepseek-v4-1-flash-1017-high",
+          "score": 54.9,
+          "breakdown": {
+            "quality": 39.6,
+            "costPerTask": 0.23,
+            "responseTimeSeconds": 17.8,
+            "intelligenceIndex": 29,
+            "engineeringIndex": 34,
+            "financeAndAccountingIndex": 39,
+            "strategyAndOpsIndex": 48
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 49.5,
+          "breakdown": {
+            "quality": 39.2,
+            "costPerTask": 0.2604,
+            "responseTimeSeconds": 51.7,
+            "intelligenceIndex": 30,
+            "engineeringIndex": 34,
+            "financeAndAccountingIndex": 39,
+            "strategyAndOpsIndex": 47
+          },
+          "priceBlendedPer1M": 0.761
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Flash",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-flash",
+          "score": 47.8,
+          "breakdown": {
+            "quality": 37,
+            "costPerTask": 0.13,
+            "responseTimeSeconds": 50.4,
+            "intelligenceIndex": 27,
+            "engineeringIndex": 31,
+            "financeAndAccountingIndex": 37,
+            "strategyAndOpsIndex": 46
+          },
+          "priceBlendedPer1M": 0.245
+        }
+      ],
+      "openrouter": [
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-2-sol-medium",
+          "score": 72,
+          "breakdown": {
+            "quality": 56,
+            "costPerTask": 0.205,
+            "responseTimeSeconds": 12.8,
+            "intelligenceIndex": 52,
+            "engineeringIndex": 56,
+            "financeAndAccountingIndex": 52,
+            "strategyAndOpsIndex": 56
+          },
+          "priceBlendedPer1M": 4
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.1 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-1-sol-medium",
+          "score": 68.1,
+          "breakdown": {
+            "quality": 52.4,
+            "costPerTask": 0.18,
+            "responseTimeSeconds": 16,
+            "intelligenceIndex": 46,
+            "engineeringIndex": 52,
+            "financeAndAccountingIndex": 51,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 4
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Astra",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-2-astra-medium",
+          "score": 65.7,
+          "breakdown": {
+            "quality": 58.8,
+            "costPerTask": 0.81,
+            "responseTimeSeconds": 17.5,
+            "intelligenceIndex": 57,
+            "engineeringIndex": 60,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 16
+        }
+      ]
+    },
+    "codeReview": {
+      "opencode-go": [
+        {
+          "provider": "opencode-go",
+          "model": "Gemini 4 Argon",
+          "effort": "High",
+          "aaSlug": "gemini-4-argon",
+          "score": 52.5,
+          "breakdown": {
+            "quality": 55.2,
+            "costPerTask": 7.06,
+            "responseTimeSeconds": 51.7,
+            "intelligenceIndex": 51,
+            "engineeringIndex": 57,
+            "financeAndAccountingIndex": 56,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 16
+        },
+        {
+          "provider": "opencode-go",
+          "model": "MiniMax M4",
+          "effort": "Max",
+          "aaSlug": "minimax-m4",
+          "score": 48.7,
+          "breakdown": {
+            "quality": 49.8,
+            "costPerTask": 1.74,
+            "responseTimeSeconds": 93.7,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 2.525
+        },
+        {
+          "provider": "opencode-go",
+          "model": "Kimi K3.1 Pro",
+          "effort": null,
+          "aaSlug": "kimi-k3-1-pro",
+          "score": 47.2,
+          "breakdown": {
+            "quality": 49.8,
+            "costPerTask": 3.68,
+            "responseTimeSeconds": 170.1,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        }
+      ],
+      "opencode-zen": [
+        {
+          "provider": "opencode-zen",
+          "model": "Gemini 4 Neon",
+          "effort": "Xhigh",
+          "aaSlug": "gemini-4-neon",
+          "score": 62.8,
+          "breakdown": {
+            "quality": 65.5,
+            "costPerTask": 6.44,
+            "responseTimeSeconds": 57.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 67,
+            "financeAndAccountingIndex": 65,
+            "strategyAndOpsIndex": 64
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Astra",
+          "effort": "Xhigh",
+          "aaSlug": "gpt-6-2-astra-xhigh",
+          "score": 62.7,
+          "breakdown": {
+            "quality": 64.1,
+            "costPerTask": 2.52,
+            "responseTimeSeconds": 66.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 60,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "Gemini 4 Carbon",
+          "effort": "High",
+          "aaSlug": "gemini-4-carbon",
+          "score": 60.4,
+          "breakdown": {
+            "quality": 63.5,
+            "costPerTask": 7.76,
+            "responseTimeSeconds": 76.5,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 61
+          },
+          "priceBlendedPer1M": 16
+        }
+      ],
+      "cursor": [
+        {
+          "provider": "cursor",
+          "model": "Gemini 4 Neon",
+          "effort": "Xhigh",
+          "aaSlug": "gemini-4-neon",
+          "score": 62.8,
+          "breakdown": {
+            "quality": 65.5,
+            "costPerTask": 6.44,
+            "responseTimeSeconds": 57.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 67,
+            "financeAndAccountingIndex": 65,
+            "strategyAndOpsIndex": 64
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Astra",
+          "effort": "Xhigh",
+          "aaSlug": "gpt-6-2-astra-xhigh",
+          "score": 62.7,
+          "breakdown": {
+            "quality": 64.1,
+            "costPerTask": 2.52,
+            "responseTimeSeconds": 66.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 60,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        },
+        {
+          "provider": "cursor",
+          "model": "Gemini 4 Carbon",
+          "effort": "High",
+          "aaSlug": "gemini-4-carbon",
+          "score": 60.4,
+          "breakdown": {
+            "quality": 63.5,
+            "costPerTask": 7.76,
+            "responseTimeSeconds": 76.5,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 61
+          },
+          "priceBlendedPer1M": 16
+        }
+      ],
+      "copilot": [
+        {
+          "provider": "copilot",
+          "model": "Gemini 4 Neon",
+          "effort": "Xhigh",
+          "aaSlug": "gemini-4-neon",
+          "score": 62.8,
+          "breakdown": {
+            "quality": 65.5,
+            "costPerTask": 6.44,
+            "responseTimeSeconds": 57.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 67,
+            "financeAndAccountingIndex": 65,
+            "strategyAndOpsIndex": 64
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Astra",
+          "effort": "Xhigh",
+          "aaSlug": "gpt-6-2-astra-xhigh",
+          "score": 62.7,
+          "breakdown": {
+            "quality": 64.1,
+            "costPerTask": 2.52,
+            "responseTimeSeconds": 66.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 60,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        },
+        {
+          "provider": "copilot",
+          "model": "Gemini 4 Carbon",
+          "effort": "High",
+          "aaSlug": "gemini-4-carbon",
+          "score": 60.4,
+          "breakdown": {
+            "quality": 63.5,
+            "costPerTask": 7.76,
+            "responseTimeSeconds": 76.5,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 61
+          },
+          "priceBlendedPer1M": 16
+        }
+      ],
+      "clinepass": [
+        {
+          "provider": "clinepass",
+          "model": "Kimi K3.1 Pro",
+          "effort": null,
+          "aaSlug": "kimi-k3-1-pro",
+          "score": 47.2,
+          "breakdown": {
+            "quality": 49.8,
+            "costPerTask": 3.68,
+            "responseTimeSeconds": 170.1,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "clinepass",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 37.7,
+          "breakdown": {
+            "quality": 35.5,
+            "costPerTask": 0.3,
+            "responseTimeSeconds": 33.3,
+            "intelligenceIndex": 32,
+            "engineeringIndex": 37,
+            "financeAndAccountingIndex": 42,
+            "strategyAndOpsIndex": 49
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 34.8,
+          "breakdown": {
+            "quality": 32.8,
+            "costPerTask": 0.2604,
+            "responseTimeSeconds": 51.7,
+            "intelligenceIndex": 30,
+            "engineeringIndex": 34,
+            "financeAndAccountingIndex": 39,
+            "strategyAndOpsIndex": 47
+          },
+          "priceBlendedPer1M": 0.761
+        }
+      ],
+      "openrouter": [
+        {
+          "provider": "openrouter",
+          "model": "Google: Gemini 4 Neon",
+          "effort": "Xhigh",
+          "aaSlug": "gemini-4-neon",
+          "score": 63.8,
+          "breakdown": {
+            "quality": 65.5,
+            "costPerTask": 3.22,
+            "responseTimeSeconds": 57.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 67,
+            "financeAndAccountingIndex": 65,
+            "strategyAndOpsIndex": 64
+          },
+          "priceBlendedPer1M": 6
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Astra",
+          "effort": "Xhigh",
+          "aaSlug": "gpt-6-2-astra-xhigh",
+          "score": 63.7,
+          "breakdown": {
+            "quality": 64.1,
+            "costPerTask": 1.26,
+            "responseTimeSeconds": 66.5,
+            "intelligenceIndex": 62,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 60,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 16
+        },
+        {
+          "provider": "openrouter",
+          "model": "Google: Gemini 4 Carbon",
+          "effort": "High",
+          "aaSlug": "gemini-4-carbon",
+          "score": 61.4,
+          "breakdown": {
+            "quality": 63.5,
+            "costPerTask": 3.88,
+            "responseTimeSeconds": 76.5,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 61
+          },
+          "priceBlendedPer1M": 8
+        }
+      ]
+    },
+    "llmWiki": {
+      "opencode-go": [
+        {
+          "provider": "opencode-go",
+          "model": "MiniMax M4",
+          "effort": "Max",
+          "aaSlug": "minimax-m4",
+          "score": 46.7,
+          "breakdown": {
+            "quality": 50.5,
+            "costPerTask": 1.74,
+            "responseTimeSeconds": 93.7,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 2.525
+        },
+        {
+          "provider": "opencode-go",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 46.5,
+          "breakdown": {
+            "quality": 38.8,
+            "costPerTask": 0.3,
+            "responseTimeSeconds": 33.3,
+            "intelligenceIndex": 32,
+            "engineeringIndex": 37,
+            "financeAndAccountingIndex": 42,
+            "strategyAndOpsIndex": 49
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "opencode-go",
+          "model": "Claude Haiku 5.5",
+          "effort": "Xhigh",
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 45.9,
+          "breakdown": {
+            "quality": 37.5,
+            "costPerTask": 0.25,
+            "responseTimeSeconds": 44.8,
+            "intelligenceIndex": 35,
+            "engineeringIndex": 41,
+            "financeAndAccountingIndex": 41,
+            "strategyAndOpsIndex": 39
+          },
+          "priceBlendedPer1M": 0.4
+        }
+      ],
+      "opencode-zen": [
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 60.4,
+          "breakdown": {
+            "quality": 55.8,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.1 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-1-sol-medium",
+          "score": 56.8,
+          "breakdown": {
+            "quality": 49,
+            "costPerTask": 0.36,
+            "responseTimeSeconds": 16,
+            "intelligenceIndex": 46,
+            "engineeringIndex": 52,
+            "financeAndAccountingIndex": 51,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 56.7,
+          "breakdown": {
+            "quality": 60.3,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        }
+      ],
+      "cursor": [
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 60.4,
+          "breakdown": {
+            "quality": 55.8,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.1 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-1-sol-medium",
+          "score": 56.8,
+          "breakdown": {
+            "quality": 49,
+            "costPerTask": 0.36,
+            "responseTimeSeconds": 16,
+            "intelligenceIndex": 46,
+            "engineeringIndex": 52,
+            "financeAndAccountingIndex": 51,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 56.7,
+          "breakdown": {
+            "quality": 60.3,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        }
+      ],
+      "copilot": [
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 60.4,
+          "breakdown": {
+            "quality": 55.8,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.1 Sol",
+          "effort": "Medium",
+          "aaSlug": "gpt-6-1-sol-medium",
+          "score": 56.8,
+          "breakdown": {
+            "quality": 49,
+            "costPerTask": 0.36,
+            "responseTimeSeconds": 16,
+            "intelligenceIndex": 46,
+            "engineeringIndex": 52,
+            "financeAndAccountingIndex": 51,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 56.7,
+          "breakdown": {
+            "quality": 60.3,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        }
+      ],
+      "clinepass": [
+        {
+          "provider": "clinepass",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 46.5,
+          "breakdown": {
+            "quality": 38.8,
+            "costPerTask": 0.3,
+            "responseTimeSeconds": 33.3,
+            "intelligenceIndex": 32,
+            "engineeringIndex": 37,
+            "financeAndAccountingIndex": 42,
+            "strategyAndOpsIndex": 49
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 44.5,
+          "breakdown": {
+            "quality": 36.5,
+            "costPerTask": 0.2604,
+            "responseTimeSeconds": 51.7,
+            "intelligenceIndex": 30,
+            "engineeringIndex": 34,
+            "financeAndAccountingIndex": 39,
+            "strategyAndOpsIndex": 47
+          },
+          "priceBlendedPer1M": 0.761
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Flash",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-flash",
+          "score": 42.5,
+          "breakdown": {
+            "quality": 34.3,
+            "costPerTask": 0.13,
+            "responseTimeSeconds": 50.4,
+            "intelligenceIndex": 27,
+            "engineeringIndex": 31,
+            "financeAndAccountingIndex": 37,
+            "strategyAndOpsIndex": 46
+          },
+          "priceBlendedPer1M": 0.245
+        }
+      ],
+      "openrouter": [
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 64.4,
+          "breakdown": {
+            "quality": 55.8,
+            "costPerTask": 0.28,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 4
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 60.7,
+          "breakdown": {
+            "quality": 60.3,
+            "costPerTask": 1.035,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 16
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.1 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-1-sol-high",
+          "score": 59.2,
+          "breakdown": {
+            "quality": 52,
+            "costPerTask": 0.295,
+            "responseTimeSeconds": 53.4,
+            "intelligenceIndex": 50,
+            "engineeringIndex": 55,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 4
+        }
+      ]
+    },
+    "financeWork": {
+      "opencode-go": [
+        {
+          "provider": "opencode-go",
+          "model": "Step 5",
+          "effort": null,
+          "aaSlug": "step-5",
+          "score": 51.7,
+          "breakdown": {
+            "quality": 52.3,
+            "costPerTask": 1.48,
+            "responseTimeSeconds": 29.3,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 48,
+            "financeAndAccountingIndex": 52,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 2.275
+        },
+        {
+          "provider": "opencode-go",
+          "model": "MiniMax M4",
+          "effort": "Max",
+          "aaSlug": "minimax-m4",
+          "score": 51.7,
+          "breakdown": {
+            "quality": 53.6,
+            "costPerTask": 1.74,
+            "responseTimeSeconds": 93.7,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 2.525
+        },
+        {
+          "provider": "opencode-go",
+          "model": "Qwen4 Max",
+          "effort": null,
+          "aaSlug": "qwen4-max",
+          "score": 51.4,
+          "breakdown": {
+            "quality": 54.9,
+            "costPerTask": 3.27,
+            "responseTimeSeconds": 70.3,
+            "intelligenceIndex": 43,
+            "engineeringIndex": 50,
+            "financeAndAccountingIndex": 54,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 3.75
+        }
+      ],
+      "opencode-zen": [
+        {
+          "provider": "opencode-zen",
+          "model": "Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 59.4,
+          "breakdown": {
+            "quality": 62.7,
+            "costPerTask": 3.74,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 58.2,
+          "breakdown": {
+            "quality": 55.9,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 58.1,
+          "breakdown": {
+            "quality": 59.9,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        }
+      ],
+      "cursor": [
+        {
+          "provider": "cursor",
+          "model": "Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 59.4,
+          "breakdown": {
+            "quality": 62.7,
+            "costPerTask": 3.74,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 58.2,
+          "breakdown": {
+            "quality": 55.9,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "cursor",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 58.1,
+          "breakdown": {
+            "quality": 59.9,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        }
+      ],
+      "copilot": [
+        {
+          "provider": "copilot",
+          "model": "Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 59.4,
+          "breakdown": {
+            "quality": 62.7,
+            "costPerTask": 3.74,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 12
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 58.2,
+          "breakdown": {
+            "quality": 55.9,
+            "costPerTask": 0.56,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 58.1,
+          "breakdown": {
+            "quality": 59.9,
+            "costPerTask": 2.07,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 32
+        }
+      ],
+      "clinepass": [
+        {
+          "provider": "clinepass",
+          "model": "Kimi K3.1 Pro",
+          "effort": null,
+          "aaSlug": "kimi-k3-1-pro",
+          "score": 50,
+          "breakdown": {
+            "quality": 54.5,
+            "costPerTask": 3.68,
+            "responseTimeSeconds": 170.1,
+            "intelligenceIndex": 47,
+            "engineeringIndex": 51,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 8
+        },
+        {
+          "provider": "clinepass",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 48,
+          "breakdown": {
+            "quality": 44.1,
+            "costPerTask": 0.3,
+            "responseTimeSeconds": 33.3,
+            "intelligenceIndex": 32,
+            "engineeringIndex": 37,
+            "financeAndAccountingIndex": 42,
+            "strategyAndOpsIndex": 49
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 45.4,
+          "breakdown": {
+            "quality": 41.4,
+            "costPerTask": 0.2604,
+            "responseTimeSeconds": 51.7,
+            "intelligenceIndex": 30,
+            "engineeringIndex": 34,
+            "financeAndAccountingIndex": 39,
+            "strategyAndOpsIndex": 47
+          },
+          "priceBlendedPer1M": 0.761
+        }
+      ],
+      "openrouter": [
+        {
+          "provider": "openrouter",
+          "model": "Google: Gemini 4 Neon",
+          "effort": "High",
+          "aaSlug": "gemini-4-neon-high",
+          "score": 61.4,
+          "breakdown": {
+            "quality": 62.7,
+            "costPerTask": 1.87,
+            "responseTimeSeconds": 30.4,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 65,
+            "financeAndAccountingIndex": 63,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 6
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Sol",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-sol-high",
+          "score": 60.2,
+          "breakdown": {
+            "quality": 55.9,
+            "costPerTask": 0.28,
+            "responseTimeSeconds": 24.8,
+            "intelligenceIndex": 55,
+            "engineeringIndex": 59,
+            "financeAndAccountingIndex": 55,
+            "strategyAndOpsIndex": 58
+          },
+          "priceBlendedPer1M": 4
+        },
+        {
+          "provider": "openrouter",
+          "model": "OpenAI: GPT-6.2 Astra",
+          "effort": "High",
+          "aaSlug": "gpt-6-2-astra-high",
+          "score": 60.1,
+          "breakdown": {
+            "quality": 59.9,
+            "costPerTask": 1.035,
+            "responseTimeSeconds": 38.9,
+            "intelligenceIndex": 60,
+            "engineeringIndex": 64,
+            "financeAndAccountingIndex": 59,
+            "strategyAndOpsIndex": 62
+          },
+          "priceBlendedPer1M": 16
+        }
+      ]
+    }
+  }
+}

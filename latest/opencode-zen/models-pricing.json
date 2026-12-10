@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-09T18:59:16.628Z",
+  "fetchedAt": "2026-12-10T20:55:00.043Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -616,13 +616,6 @@
       "priceCachedWrite": null
     },
     {
-      "model": "Flint 40B Free",
-      "priceInput": 0,
-      "priceOutput": 0,
-      "priceCachedRead": 0,
-      "priceCachedWrite": null
-    },
-    {
       "model": "Nemotron 3.5 Super VL Free",
       "priceInput": 0,
       "priceOutput": 0,
@@ -765,6 +758,13 @@
     },
     {
       "model": "Muse Ember 1.1 Free",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0,
+      "priceCachedWrite": null
+    },
+    {
+      "model": "Flint 1.1 Free",
       "priceInput": 0,
       "priceOutput": 0,
       "priceCachedRead": 0,
