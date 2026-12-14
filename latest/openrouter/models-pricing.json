@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-14T18:38:03.033Z",
+  "fetchedAt": "2026-12-14T22:43:43.506Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -2150,7 +2150,7 @@
     {
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
-      "priceInput": 0.762212,
+      "priceInput": 0.75038,
       "priceOutput": 1.5625,
       "priceCachedRead": 0.29,
       "priceCachedWrite": null
@@ -2225,9 +2225,9 @@
     {
       "modelId": "google/gemma-4-26b-a4b-it",
       "model": "Google: Gemma 4 26B A4B ",
-      "priceInput": 0.09,
-      "priceOutput": 0.27,
-      "priceCachedRead": 0.045,
+      "priceInput": 0.0765,
+      "priceOutput": 0.2295,
+      "priceCachedRead": 0.03825,
       "priceCachedWrite": null
     },
     {
@@ -2409,9 +2409,9 @@
     {
       "modelId": "qwen/qwen3.5-9b",
       "model": "Qwen: Qwen3.5-9B",
-      "priceInput": 0.079,
-      "priceOutput": 0.116,
-      "priceCachedRead": 0.071,
+      "priceInput": 0.085,
+      "priceOutput": 0.125,
+      "priceCachedRead": 0.0765,
       "priceCachedWrite": null
     },
     {
