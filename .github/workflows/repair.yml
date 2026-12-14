@@ -102,10 +102,17 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
 
+      # Keep the source ID inside each archive so extraction has the same layout
+      # for one or many successful matrix jobs.
+      - name: Stage parser artifact
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: install -D "src/$SOURCE/parser.ts" "$RUNNER_TEMP/repair-bundle/parser-$SOURCE/parser.ts"
+
       - uses: actions/upload-artifact@v7
         with:
           name: parser-${{ matrix.source }}
-          path: src/${{ matrix.source }}/parser.ts
+          path: ${{ runner.temp }}/repair-bundle/
           if-no-files-found: error
 
   pr:
@@ -123,6 +130,7 @@ jobs:
         with:
           pattern: parser-*
           path: repaired
+          merge-multiple: true
 
       # GITHUB_TOKEN can only open PRs when the repo setting "Allow GitHub Actions to create
       # and approve pull requests" is on. Alternatively set a REPAIR_PR_TOKEN secret (fine-grained
@@ -133,10 +141,23 @@ jobs:
           FAILED_RUN: ${{ github.event.workflow_run.html_url }}
           THIS_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
+          shopt -s nullglob
+          dirs=(repaired/parser-*)
+          if (( ${#dirs[@]} == 0 )); then
+            echo "::error::No parser repair artifacts were downloaded."
+            exit 1
+          fi
+          for dir in "${dirs[@]}"; do
+            id="${dir#repaired/parser-}"
+            if [[ ! "$id" =~ ^[a-z0-9-]+$ || ! -f "$dir/parser.ts" || ! -f "src/$id/parser.ts" ]]; then
+              echo "::error::Invalid parser repair artifact: $dir"
+              exit 1
+            fi
+          done
+
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          shopt -s nullglob
-          for dir in repaired/parser-*; do
+          for dir in "${dirs[@]}"; do
             id="${dir#repaired/parser-}"
             branch="parser-repair/$id"
             git checkout -B "$branch" origin/main
