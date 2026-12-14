@@ -354,15 +354,38 @@ function parseAudioNotes(value: unknown, where: string): string[] {
   if (!isRecord(value)) throw new Error(`${FN}: ${where} cost.audio is not an object`);
   assertOnlyKeys(value, ["input"], `${where} cost.audio`);
   if (!isRecord(value.input)) throw new Error(`${FN}: ${where} cost.audio.input is not an object`);
-  assertOnlyKeys(value.input, ["price", "cache"], `${where} cost.audio.input`);
-  const price = expectPrice(value.input.price, `${where} cost.audio.input.price`);
-  const cache = parseCache(value.input.cache, `${where} cost.audio.input.cache`);
+  assertOnlyKeys(value.input, ["price", "cache", "overrides"], `${where} cost.audio.input`);
+  const at = `${where} cost.audio.input`;
+  const price = expectPrice(value.input.price, `${at}.price`);
+  const cache = parseCache(value.input.cache, `${at}.cache`);
+  const overrides = parseOverrides(value.input.overrides, at, true).sort(
+    (a, b) => a.threshold - b.threshold,
+  );
+  if (new Set(overrides.map(({ threshold }) => threshold)).size !== overrides.length) {
+    throw new Error(`${FN}: ${at} has duplicate context tiers`);
+  }
+
+  // Audio thresholds are independent from text tiers. Keep them in notes so
+  // they cannot change the text rows used for comparisons.
+  const notes = describeAudioPrice(price, cache);
+  for (const { threshold, price, cache } of overrides) {
+    notes.push(
+      ...describeAudioPrice(price, cache, ` (> ${formatTokens(threshold)} context tokens)`),
+    );
+  }
+  return notes;
+}
+
+function describeAudioPrice(price: number, cache: CachePrices | null, context = ""): string[] {
   const cached = [
-    ...(cache.read === null ? [] : [`cached read $${formatUsd(cache.read)}`]),
-    ...(cache.write === null ? [] : [`cached write $${formatUsd(cache.write)}`]),
+    ...(cache?.read == null ? [] : [`cached read $${formatUsd(cache.read)}`]),
+    ...(cache?.write == null ? [] : [`cached write $${formatUsd(cache.write)}`]),
   ];
   const suffix = cached.length > 0 ? ` (${cached.join(", ")})` : "";
-  return [`Audio input $${formatUsd(price)} per 1M tokens${suffix}`, ...cache.notes];
+  return [
+    `Audio input${context} $${formatUsd(price)} per 1M tokens${suffix}`,
+    ...(cache?.notes.map((note) => (context ? `Audio${context}: ${note}` : note)) ?? []),
+  ];
 }
 
 function formatTokens(tokens: number): string {
