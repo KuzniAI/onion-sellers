@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://cursor.com/docs/models-and-pricing.md",
-  "fetchedAt": "2026-12-10T20:55:00.364Z",
+  "fetchedAt": "2026-12-14T18:38:02.450Z",
   "notes": "Auto-generated from the Cursor models-and-pricing docs page (markdown). Cursor is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Cursor, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
   "models": [
     {
@@ -218,6 +218,14 @@
       "priceCacheWrite": 2.5,
       "priceCacheRead": 0.1,
       "priceOutput": 10
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "priceInput": 8,
+      "priceCacheWrite": 10,
+      "priceCacheRead": 0.4,
+      "priceOutput": 40
     },
     {
       "model": "Muse Wonder",

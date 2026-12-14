@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-10T20:55:00.043Z",
+  "fetchedAt": "2026-12-14T18:38:01.545Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -137,7 +137,7 @@
       "notes": "batch enabled: 0.5x text"
     },
     {
-      "model": "DeepSeek V4.1 Flash 1017",
+      "model": "DeepSeek V4.1 Flash",
       "priceInput": 0.12,
       "priceOutput": 0.48,
       "priceCachedRead": 0.0024,
@@ -226,14 +226,6 @@
       "priceOutput": 8.5,
       "priceCachedRead": 0.107,
       "priceCachedWrite": null
-    },
-    {
-      "model": "GPT-5 Nano",
-      "priceInput": 0.05,
-      "priceOutput": 0.4,
-      "priceCachedRead": 0.005,
-      "priceCachedWrite": null,
-      "notes": "\"flex\" service tier: 0.5x text; batch enabled: 0.5x text"
     },
     {
       "model": "GPT-5.1",
@@ -722,13 +714,6 @@
       "priceCachedWrite": 2
     },
     {
-      "model": "Seaglass Alpha Free",
-      "priceInput": 0,
-      "priceOutput": 0,
-      "priceCachedRead": 0,
-      "priceCachedWrite": null
-    },
-    {
       "model": "SubQ Savant 1.4 Free",
       "priceInput": 0,
       "priceOutput": 0,
@@ -769,6 +754,22 @@
       "priceOutput": 0,
       "priceCachedRead": 0,
       "priceCachedWrite": null
+    },
+    {
+      "model": "GPT-6.3 Astra (≤ 272K tokens)",
+      "priceInput": 8,
+      "priceOutput": 40,
+      "priceCachedRead": 0.4,
+      "priceCachedWrite": 10,
+      "notes": "Cache write by TTL: 30m $10, 12h $20 (priceCachedWrite is the shortest TTL); \"priority\" service tier: 2x text, 2x audio; batch enabled: 0.5x text, 0.5x audio; Audio input $8 per 1M tokens (cached read $0.4, cached write $10); Cache write by TTL: 30m $10, 12h $20 (priceCachedWrite is the shortest TTL); Audio input (> 272K context tokens) $16 per 1M tokens (cached read $0.8, cached write $20); Audio (> 272K context tokens): Cache write by TTL: 30m $20, 12h $40 (priceCachedWrite is the shortest TTL)"
+    },
+    {
+      "model": "GPT-6.3 Astra (> 272K tokens)",
+      "priceInput": 16,
+      "priceOutput": 60,
+      "priceCachedRead": 0.8,
+      "priceCachedWrite": 20,
+      "notes": "Cache write by TTL: 30m $20, 12h $40 (priceCachedWrite is the shortest TTL); \"priority\" service tier: 2x text, 2x audio; batch enabled: 0.5x text, 0.5x audio; Audio input $8 per 1M tokens (cached read $0.4, cached write $10); Cache write by TTL: 30m $10, 12h $20 (priceCachedWrite is the shortest TTL); Audio input (> 272K context tokens) $16 per 1M tokens (cached read $0.8, cached write $20); Audio (> 272K context tokens): Cache write by TTL: 30m $20, 12h $40 (priceCachedWrite is the shortest TTL)"
     }
   ]
 }
