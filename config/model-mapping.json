@@ -45,6 +45,7 @@
   { "provider": "copilot", "providerModel": "MAI Code 2 Flash", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "copilot", "providerModel": "Gemini 4 Neon", "aaSlug": "gemini-4-neon" },
   { "provider": "copilot", "providerModel": "GPT-6.3 Astra", "aaSlug": "gpt-6-3-astra" },
+  { "provider": "copilot", "providerModel": "Kimi K3.1 Pro", "aaSlug": "kimi-k3-1-pro" },
 
   { "provider": "opencode-go", "providerModel": "GLM-5.3-Flash", "aaSlug": "glm-5-3-flash" },
   { "provider": "opencode-go", "providerModel": "GLM-5.3", "aaSlug": "glm-5-3" },
@@ -118,7 +119,8 @@
   { "provider": "opencode-go", "providerModel": "MiniMax M4", "aaSlug": "minimax-m4" },
   { "provider": "opencode-go", "providerModel": "SubQ Savant 1.4 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-go", "providerModel": "Muse Ember 1.1 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
-  { "provider": "opencode-go", "providerModel": "DeepSeek V4.1 Flash 1214", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-go", "providerModel": "DeepSeek V4.1 Flash 1214", "aaSlug": "deepseek-v4-1-flash" },
+  { "provider": "opencode-go", "providerModel": "DeepSeek V4.1 Flash 1214 Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
 
   { "provider": "opencode-zen", "providerModel": "Big Pickle", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "MiMo-V2.5 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
@@ -281,6 +283,10 @@
   { "provider": "opencode-zen", "providerModel": "Muse Ember 1.1 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "Flint 1.1 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "GPT-6.3 Astra", "aaSlug": "gpt-6-3-astra" },
+  { "provider": "opencode-zen", "providerModel": "DeepSeek V4.1 Flash 1214 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-zen", "providerModel": "DeepSeek V4.1 Flash 1214", "aaSlug": "deepseek-v4-1-flash" },
+  { "provider": "opencode-zen", "providerModel": "DeepSeek V4.1 Flash 1214 Ultra Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-zen", "providerModel": "DeepSeek V4.1 Flash 1214 Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
 
   { "provider": "clinepass", "providerModel": "GLM-5.3", "aaSlug": "glm-5-3" },
   { "provider": "clinepass", "providerModel": "GLM-5.2", "aaSlug": "glm-5-2" },
@@ -781,6 +787,10 @@
   { "provider": "openrouter", "providerModel": "Anthropic: Claude Mythos 5.1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Meta: Muse Ember 1.1", "aaSlug": "muse-ember-1-1" },
   { "provider": "openrouter", "providerModel": "Google: Nano Banana 3", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
-  { "provider": "openrouter", "providerModel": "DeepSeek: DeepSeek V4.1 Flash 1214", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
-  { "provider": "openrouter", "providerModel": "OpenAI: GPT-6.3 Astra", "aaSlug": "gpt-6-3-astra" }
+  { "provider": "openrouter", "providerModel": "DeepSeek: DeepSeek V4.1 Flash 1214", "aaSlug": "deepseek-v4-1-flash" },
+  { "provider": "openrouter", "providerModel": "OpenAI: GPT-6.3 Astra", "aaSlug": "gpt-6-3-astra" },
+  { "provider": "openrouter", "providerModel": "Google: Lyria 4", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "MagicPath: Juice 1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "Qwen: Qwen3.8 Flash Next", "aaSlug": "qwen3-8-flash-next" },
+  { "provider": "openrouter", "providerModel": "ScaleDown: Toolcall Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
 ]
