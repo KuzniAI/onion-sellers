@@ -121,6 +121,8 @@
   { "provider": "opencode-go", "providerModel": "Muse Ember 1.1 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-go", "providerModel": "DeepSeek V4.1 Flash 1214", "aaSlug": "deepseek-v4-1-flash" },
   { "provider": "opencode-go", "providerModel": "DeepSeek V4.1 Flash 1214 Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "opencode-go", "providerModel": "Muse Ember 1.1", "aaSlug": "muse-ember-1-1" },
+  { "provider": "opencode-go", "providerModel": "Gemini Decision 2", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
 
   { "provider": "opencode-zen", "providerModel": "Big Pickle", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "opencode-zen", "providerModel": "MiMo-V2.5 Free", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
