@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-16T01:14:29.417Z",
+  "fetchedAt": "2026-12-16T15:59:32.470Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -38,9 +38,9 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1214",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "priceInput": 0.3,
-      "priceOutput": 1.2,
-      "priceCachedRead": 0.006,
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.003,
       "priceCachedWrite": null
     },
     {
@@ -76,11 +76,11 @@
       "priceCachedWrite": null
     },
     {
-      "modelId": "meta/muse-ember-1.1:free",
-      "model": "Meta: Muse Ember 1.1 (free)",
-      "priceInput": 0,
-      "priceOutput": 0,
-      "priceCachedRead": null,
+      "modelId": "meta/muse-ember-1.1",
+      "model": "Meta: Muse Ember 1.1",
+      "priceInput": 0.07,
+      "priceOutput": 0.35,
+      "priceCachedRead": 0.002,
       "priceCachedWrite": null
     },
     {
@@ -619,17 +619,17 @@
     {
       "modelId": "minimax/minimax-m3.1-flash",
       "model": "MiniMax: MiniMax M3.1 Flash",
-      "priceInput": 0.15,
-      "priceOutput": 0.6,
-      "priceCachedRead": 0.015,
+      "priceInput": 0.075,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0.0075,
       "priceCachedWrite": null
     },
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "priceInput": 0.036,
-      "priceOutput": 0.5,
-      "priceCachedRead": 0.01,
+      "priceInput": 0.045,
+      "priceOutput": 0.25,
+      "priceCachedRead": 0.0025,
       "priceCachedWrite": null
     },
     {
@@ -1049,17 +1049,17 @@
     {
       "modelId": "~deepseek/deepseek-pro-latest",
       "model": "DeepSeek: DeepSeek Pro Latest",
-      "priceInput": 1.32,
-      "priceOutput": 3.96,
-      "priceCachedRead": 0.044,
+      "priceInput": 0.66,
+      "priceOutput": 1.98,
+      "priceCachedRead": 0.022,
       "priceCachedWrite": null
     },
     {
       "modelId": "~deepseek/deepseek-flash-latest",
       "model": "DeepSeek: DeepSeek Flash Latest",
-      "priceInput": 0.3,
-      "priceOutput": 1.2,
-      "priceCachedRead": 0.006,
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.003,
       "priceCachedWrite": null
     },
     {
@@ -1443,9 +1443,9 @@
     {
       "modelId": "deepseek/deepseek-v4-pro-0813",
       "model": "DeepSeek: DeepSeek V4 Pro 0813",
-      "priceInput": 1.32,
-      "priceOutput": 3.96,
-      "priceCachedRead": 0.044,
+      "priceInput": 0.66,
+      "priceOutput": 1.98,
+      "priceCachedRead": 0.022,
       "priceCachedWrite": null
     },
     {
@@ -2182,9 +2182,9 @@
     {
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
-      "priceInput": 0.59164,
-      "priceOutput": 1.5239,
-      "priceCachedRead": 0.22,
+      "priceInput": 0.84683,
+      "priceOutput": 1.5228,
+      "priceCachedRead": 0.2,
       "priceCachedWrite": null
     },
     {
@@ -2241,9 +2241,9 @@
     {
       "modelId": "z-ai/glm-5.1",
       "model": "Z.ai: GLM 5.1",
-      "priceInput": 0.9394,
-      "priceOutput": 2.9524,
-      "priceCachedRead": 0.17446,
+      "priceInput": 1.4,
+      "priceOutput": 4.4,
+      "priceCachedRead": 0.26,
       "priceCachedWrite": null
     },
     {
@@ -2257,9 +2257,9 @@
     {
       "modelId": "google/gemma-4-26b-a4b-it",
       "model": "Google: Gemma 4 26B A4B ",
-      "priceInput": 0.0765,
-      "priceOutput": 0.2295,
-      "priceCachedRead": 0.03825,
+      "priceInput": 0.09,
+      "priceOutput": 0.27,
+      "priceCachedRead": 0.045,
       "priceCachedWrite": null
     },
     {
@@ -2441,9 +2441,9 @@
     {
       "modelId": "qwen/qwen3.5-9b",
       "model": "Qwen: Qwen3.5-9B",
-      "priceInput": 0.074,
-      "priceOutput": 0.109,
-      "priceCachedRead": 0.067,
+      "priceInput": 0.085,
+      "priceOutput": 0.125,
+      "priceCachedRead": 0.0765,
       "priceCachedWrite": null
     },
     {
@@ -2505,9 +2505,9 @@
     {
       "modelId": "qwen/qwen3.5-35b-a3b",
       "model": "Qwen: Qwen3.5-35B-A3B",
-      "priceInput": 0.15,
-      "priceOutput": 1,
-      "priceCachedRead": 0.05,
+      "priceInput": 0.065,
+      "priceOutput": 0.75,
+      "priceCachedRead": 0.0325,
       "priceCachedWrite": null
     },
     {

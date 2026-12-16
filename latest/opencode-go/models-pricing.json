@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/inference/go/v1/models",
-  "fetchedAt": "2026-12-16T01:14:28.666Z",
+  "fetchedAt": "2026-12-16T15:59:31.660Z",
   "notes": "Auto-generated from the OpenCode Go /v1/models JSON endpoint. OpenCode Go is a flat $10/mo subscription; monthlyLimitUsd is each model's per-month usage cap under that subscription, not a separate charge. Reference a model in config as \"opencode-go/<modelId>\". Peak/off-peak and context-threshold variants of the same model share one modelId and appear as separate rows, matching the source page. Prices are USD per 1M tokens.",
   "models": [
     {
@@ -769,15 +769,15 @@
       "notes": "Additional go fields: featured=true"
     },
     {
-      "model": "Muse Ember 1.1 Free",
-      "modelId": "muse-ember-1.1-free",
-      "priceInput": 0,
-      "priceOutput": 0,
-      "priceCachedRead": 0,
+      "model": "Muse Ember 1.1",
+      "modelId": "muse-ember-1.1",
+      "priceInput": 0.07,
+      "priceOutput": 0.35,
+      "priceCachedRead": 0.002,
       "priceCachedWrite": null,
-      "monthlyLimitUsd": null,
-      "monthlyLimitGoPlusUsd": null,
-      "monthlyLimitGoTeamsUsd": null,
+      "monthlyLimitUsd": 60,
+      "monthlyLimitGoPlusUsd": 240,
+      "monthlyLimitGoTeamsUsd": 65,
       "training": false,
       "zdr": false,
       "limitedRegions": true,
@@ -818,6 +818,23 @@
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
       "notes": "Peak 2x weekdays 01:00-04:00 and 06:00-10:00 UTC; Additional go fields: featured=false"
+    },
+    {
+      "model": "Gemini Decision 2",
+      "modelId": "gemini-decision-2",
+      "priceInput": 0.1,
+      "priceOutput": 0,
+      "priceCachedRead": null,
+      "priceCachedWrite": null,
+      "monthlyLimitUsd": 10,
+      "monthlyLimitGoPlusUsd": 40,
+      "monthlyLimitGoTeamsUsd": 15,
+      "training": false,
+      "zdr": false,
+      "limitedRegions": false,
+      "endpoint": "https://opencode.ai/inference/go/systemone/v1",
+      "aiSdkPackage": "@ai-sdk/typesafe-ai",
+      "notes": "Additional go fields: featured=false"
     }
   ]
 }
