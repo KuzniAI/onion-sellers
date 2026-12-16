@@ -1,14 +1,54 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-14T22:43:43.506Z",
+  "fetchedAt": "2026-12-16T01:14:29.417Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
+      "modelId": "google/lyria-4",
+      "model": "Google: Lyria 4",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": null,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "juice/juice-1",
+      "model": "MagicPath: Juice 1",
+      "priceInput": 4,
+      "priceOutput": 22,
+      "priceCachedRead": null,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "qwen/qwen3.8-flash-next",
+      "model": "Qwen: Qwen3.8 Flash Next",
+      "priceInput": 0.15,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.03,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "scaledown/toolcall-fast:free",
+      "model": "ScaleDown: Toolcall Fast (free)",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": null,
+      "priceCachedWrite": null
+    },
+    {
       "modelId": "deepseek/deepseek-v4.1-flash-1214",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "priceInput": 0.15,
-      "priceOutput": 0.6,
-      "priceCachedRead": 0.003,
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.006,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "priceInput": 0.05,
+      "priceOutput": 0.2,
+      "priceCachedRead": 0.002,
       "priceCachedWrite": null
     },
     {
@@ -174,9 +214,9 @@
     {
       "modelId": "upstage/solar-mini-4-5",
       "model": "Upstage: Solar Mini 4.5",
-      "priceInput": 0.01,
-      "priceOutput": 0.04,
-      "priceCachedRead": 0.001,
+      "priceInput": 0.03,
+      "priceOutput": 0.12,
+      "priceCachedRead": 0.003,
       "priceCachedWrite": null
     },
     {
@@ -382,8 +422,8 @@
     {
       "modelId": "thinkingmachines/inkling-2-small",
       "model": "Thinking Machines: Inkling 2 Small",
-      "priceInput": 0.3,
-      "priceOutput": 1,
+      "priceInput": 0.15,
+      "priceOutput": 0.5,
       "priceCachedRead": 0.03,
       "priceCachedWrite": null
     },
@@ -411,7 +451,7 @@
       "priceInput": 0.1,
       "priceOutput": 0.5,
       "priceCachedRead": 0.004,
-      "priceCachedWrite": 0.125
+      "priceCachedWrite": null
     },
     {
       "modelId": "anthropic/claude-mythos-5.2",
@@ -579,17 +619,17 @@
     {
       "modelId": "minimax/minimax-m3.1-flash",
       "model": "MiniMax: MiniMax M3.1 Flash",
-      "priceInput": 0.075,
-      "priceOutput": 0.3,
-      "priceCachedRead": 0.0075,
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "priceInput": 0.026,
-      "priceOutput": 0.26,
-      "priceCachedRead": 0.0013,
+      "priceInput": 0.036,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.01,
       "priceCachedWrite": null
     },
     {
@@ -619,9 +659,9 @@
     {
       "modelId": "reflection/beam-1.0-501b-a23b",
       "model": "Reflection: Beam 1.0 501B A23B",
-      "priceInput": 0.25,
+      "priceInput": 0.3,
       "priceOutput": 1,
-      "priceCachedRead": 0.05,
+      "priceCachedRead": 0.04,
       "priceCachedWrite": null
     },
     {
@@ -749,9 +789,9 @@
     {
       "modelId": "inclusionai/ling-3.1-flash",
       "model": "inclusionAI: Ling 3.1 Flash",
-      "priceInput": 0.3,
-      "priceOutput": 0.9,
-      "priceCachedRead": 0.06,
+      "priceInput": 0.075,
+      "priceOutput": 0.225,
+      "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
     {
@@ -1009,17 +1049,17 @@
     {
       "modelId": "~deepseek/deepseek-pro-latest",
       "model": "DeepSeek: DeepSeek Pro Latest",
-      "priceInput": 0.55,
-      "priceOutput": 2,
-      "priceCachedRead": 0.3,
+      "priceInput": 1.32,
+      "priceOutput": 3.96,
+      "priceCachedRead": 0.044,
       "priceCachedWrite": null
     },
     {
       "modelId": "~deepseek/deepseek-flash-latest",
       "model": "DeepSeek: DeepSeek Flash Latest",
-      "priceInput": 0.15,
-      "priceOutput": 0.6,
-      "priceCachedRead": 0.003,
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.006,
       "priceCachedWrite": null
     },
     {
@@ -1092,14 +1132,6 @@
       "priceInput": 2,
       "priceOutput": 6,
       "priceCachedRead": 0.25,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "inclusionai/ling-3.0-flash-vl",
-      "model": "inclusionAI: Ling 3.0 Flash VL",
-      "priceInput": 0.06,
-      "priceOutput": 0.18,
-      "priceCachedRead": 0.012,
       "priceCachedWrite": null
     },
     {
@@ -1227,9 +1259,9 @@
     {
       "modelId": "~z-ai/glm-flash-latest",
       "model": "Z.ai: GLM Flash Latest",
-      "priceInput": 0.042,
-      "priceOutput": 0.184,
-      "priceCachedRead": 0.041,
+      "priceInput": 0.074,
+      "priceOutput": 0.24,
+      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {
@@ -1251,9 +1283,9 @@
     {
       "modelId": "z-ai/glm-5.3-flash",
       "model": "Z.ai: GLM 5.3 Flash",
-      "priceInput": 0.042,
-      "priceOutput": 0.184,
-      "priceCachedRead": 0.041,
+      "priceInput": 0.074,
+      "priceOutput": 0.24,
+      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {
@@ -1411,9 +1443,9 @@
     {
       "modelId": "deepseek/deepseek-v4-pro-0813",
       "model": "DeepSeek: DeepSeek V4 Pro 0813",
-      "priceInput": 0.55,
-      "priceOutput": 2,
-      "priceCachedRead": 0.3,
+      "priceInput": 1.32,
+      "priceOutput": 3.96,
+      "priceCachedRead": 0.044,
       "priceCachedWrite": null
     },
     {
@@ -1858,9 +1890,9 @@
     {
       "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
       "model": "NVIDIA: Nemotron 3 Ultra",
-      "priceInput": 0.3,
-      "priceOutput": 1.2,
-      "priceCachedRead": 0.06,
+      "priceInput": 0.5,
+      "priceOutput": 2.2,
+      "priceCachedRead": 0.1,
       "priceCachedWrite": null
     },
     {
@@ -2150,9 +2182,9 @@
     {
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
-      "priceInput": 0.75038,
-      "priceOutput": 1.5625,
-      "priceCachedRead": 0.29,
+      "priceInput": 0.59164,
+      "priceOutput": 1.5239,
+      "priceCachedRead": 0.22,
       "priceCachedWrite": null
     },
     {
@@ -2209,9 +2241,9 @@
     {
       "modelId": "z-ai/glm-5.1",
       "model": "Z.ai: GLM 5.1",
-      "priceInput": 1.4,
-      "priceOutput": 4.4,
-      "priceCachedRead": 0.26,
+      "priceInput": 0.9394,
+      "priceOutput": 2.9524,
+      "priceCachedRead": 0.17446,
       "priceCachedWrite": null
     },
     {
@@ -2409,9 +2441,9 @@
     {
       "modelId": "qwen/qwen3.5-9b",
       "model": "Qwen: Qwen3.5-9B",
-      "priceInput": 0.085,
-      "priceOutput": 0.125,
-      "priceCachedRead": 0.0765,
+      "priceInput": 0.074,
+      "priceOutput": 0.109,
+      "priceCachedRead": 0.067,
       "priceCachedWrite": null
     },
     {
@@ -2473,7 +2505,7 @@
     {
       "modelId": "qwen/qwen3.5-35b-a3b",
       "model": "Qwen: Qwen3.5-35B-A3B",
-      "priceInput": 0.14,
+      "priceInput": 0.15,
       "priceOutput": 1,
       "priceCachedRead": 0.05,
       "priceCachedWrite": null
@@ -2677,9 +2709,9 @@
     {
       "modelId": "z-ai/glm-4.7",
       "model": "Z.ai: GLM 4.7",
-      "priceInput": 0.6,
-      "priceOutput": 2.2,
-      "priceCachedRead": 0.11,
+      "priceInput": 0.4,
+      "priceOutput": 1.75,
+      "priceCachedRead": 0.08,
       "priceCachedWrite": null
     },
     {
@@ -3508,8 +3540,8 @@
     {
       "modelId": "deepseek/deepseek-chat",
       "model": "DeepSeek: DeepSeek V3",
-      "priceInput": 0.32,
-      "priceOutput": 0.89,
+      "priceInput": 0.2574,
+      "priceOutput": 1.0287,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },

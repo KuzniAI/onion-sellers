@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-14T22:43:42.795Z",
+  "fetchedAt": "2026-12-16T01:14:28.711Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -18,7 +18,7 @@
       "priceCachedWrite": null
     },
     {
-      "model": "DeepSeek V4.1 Flash Free",
+      "model": "DeepSeek V4.1 Flash 1214 Free",
       "priceInput": 0,
       "priceOutput": 0,
       "priceCachedRead": 0,
@@ -137,7 +137,7 @@
       "notes": "batch enabled: 0.5x text"
     },
     {
-      "model": "DeepSeek V4.1 Flash",
+      "model": "DeepSeek V4.1 Flash 1214",
       "priceInput": 0.12,
       "priceOutput": 0.48,
       "priceCachedRead": 0.0024,
@@ -721,7 +721,7 @@
       "priceCachedWrite": null
     },
     {
-      "model": "DeepSeek V4.1 Flash Ultra Fast",
+      "model": "DeepSeek V4.1 Flash 1214 Ultra Fast",
       "priceInput": 1.2,
       "priceOutput": 4.8,
       "priceCachedRead": 0.024,
@@ -770,6 +770,13 @@
       "priceCachedRead": 0.8,
       "priceCachedWrite": 20,
       "notes": "Cache write by TTL: 30m $20, 12h $40 (priceCachedWrite is the shortest TTL); \"priority\" service tier: 2x text, 2x audio; batch enabled: 0.5x text, 0.5x audio; Audio input $8 per 1M tokens (cached read $0.4, cached write $10); Cache write by TTL: 30m $10, 12h $20 (priceCachedWrite is the shortest TTL); Audio input (> 272K context tokens) $16 per 1M tokens (cached read $0.8, cached write $20); Audio (> 272K context tokens): Cache write by TTL: 30m $20, 12h $40 (priceCachedWrite is the shortest TTL)"
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 Fast",
+      "priceInput": 0.6,
+      "priceOutput": 2.4,
+      "priceCachedRead": 0.012,
+      "priceCachedWrite": null
     }
   ]
 }

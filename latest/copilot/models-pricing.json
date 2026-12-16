@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
-  "fetchedAt": "2026-12-14T22:43:43.202Z",
+  "fetchedAt": "2026-12-16T01:14:28.965Z",
   "notes": "Auto-generated from GitHub docs' models-and-pricing.yml (a YAML list of models). All prices are per 1M tokens. Models with a \"Long context\" tier bill at a higher rate once input exceeds thresholdInputTokens; the same model may appear twice (Default and Long context rows) -- this is expected, not a duplicate.",
   "models": [
     {
@@ -377,18 +377,6 @@
     },
     {
       "creator": "Anthropic",
-      "model": "Claude Fable 5",
-      "releaseStatus": "GA",
-      "category": "Powerful",
-      "tier": null,
-      "thresholdInputTokens": null,
-      "price1mInput": 10,
-      "price1mCachedInput": 1,
-      "price1mCacheWrite": 12.5,
-      "price1mOutput": 50
-    },
-    {
-      "creator": "Anthropic",
       "model": "Claude Fable 5.1",
       "releaseStatus": "GA",
       "category": "Powerful",
@@ -410,30 +398,6 @@
       "price1mCachedInput": 0.2,
       "price1mCacheWrite": 10,
       "price1mOutput": 40
-    },
-    {
-      "creator": "Google",
-      "model": "Gemini 3.8 Flash",
-      "releaseStatus": "GA",
-      "category": "Versatile",
-      "tier": "Default",
-      "thresholdInputTokens": null,
-      "price1mInput": 0.75,
-      "price1mCachedInput": 0.075,
-      "price1mCacheWrite": null,
-      "price1mOutput": 3.75
-    },
-    {
-      "creator": "Google",
-      "model": "Gemini 4 Argon",
-      "releaseStatus": "GA",
-      "category": "Powerful",
-      "tier": "Default",
-      "thresholdInputTokens": null,
-      "price1mInput": 4,
-      "price1mCachedInput": 0.2,
-      "price1mCacheWrite": null,
-      "price1mOutput": 20
     },
     {
       "creator": "Google",
@@ -486,30 +450,6 @@
     {
       "creator": "xAI",
       "model": "Grok 4.5",
-      "releaseStatus": "GA",
-      "category": "Versatile",
-      "tier": "Long context",
-      "thresholdInputTokens": 200000,
-      "price1mInput": 4,
-      "price1mCachedInput": 1,
-      "price1mCacheWrite": null,
-      "price1mOutput": 12
-    },
-    {
-      "creator": "xAI",
-      "model": "Grok 4.6",
-      "releaseStatus": "GA",
-      "category": "Versatile",
-      "tier": "Default",
-      "thresholdInputTokens": 200000,
-      "price1mInput": 2,
-      "price1mCachedInput": 0.5,
-      "price1mCacheWrite": null,
-      "price1mOutput": 6
-    },
-    {
-      "creator": "xAI",
-      "model": "Grok 4.6",
       "releaseStatus": "GA",
       "category": "Versatile",
       "tier": "Long context",
@@ -590,6 +530,18 @@
       "price1mCachedInput": 0.3,
       "price1mCacheWrite": null,
       "price1mOutput": 15
+    },
+    {
+      "creator": "Moonshot AI",
+      "model": "Kimi K3.1 Pro",
+      "releaseStatus": "GA",
+      "category": "Powerful",
+      "tier": null,
+      "thresholdInputTokens": null,
+      "price1mInput": 2,
+      "price1mCachedInput": 0.2,
+      "price1mCacheWrite": null,
+      "price1mOutput": 10
     }
   ]
 }
