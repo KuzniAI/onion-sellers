@@ -794,5 +794,7 @@
   { "provider": "openrouter", "providerModel": "Google: Lyria 4", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "MagicPath: Juice 1", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Qwen: Qwen3.8 Flash Next", "aaSlug": "qwen3-8-flash-next" },
-  { "provider": "openrouter", "providerModel": "ScaleDown: Toolcall Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
+  { "provider": "openrouter", "providerModel": "ScaleDown: Toolcall Fast", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "Mistral: Mistral 5 Flash", "aaSlug": "mistral-5-0-flash" },
+  { "provider": "openrouter", "providerModel": "Mistral: Mistral 5 Nano", "aaSlug": "mistral-5-0-nano" }
 ]
