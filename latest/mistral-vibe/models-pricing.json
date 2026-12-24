@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://docs.mistral.ai/inference/pricing.md",
-  "fetchedAt": "2026-12-24T10:49:12.012Z",
+  "fetchedAt": "2026-12-24T12:30:13.066Z",
   "notes": "Auto-generated from Mistral's inference pricing docs page (markdown, linked from https://mistral.ai/pricing/). Mistral Vibe plans (Pro $14.99/mo, Max $74.99/mo, Team $24.99/user/mo) include fair-usage allowances and allow extending usage with pay-as-you-go credits billed at these standard USD per 1M token API rates. Only the \"Generalist models\" table is parsed; OCR, audio, embedding, moderation and time-series models are skipped.",
   "models": [
     {

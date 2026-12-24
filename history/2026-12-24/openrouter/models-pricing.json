@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-24T10:49:11.834Z",
+  "fetchedAt": "2026-12-24T12:30:12.825Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -170,8 +170,8 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "priceInput": 0.035,
-      "priceOutput": 0.133,
+      "priceInput": 0.032,
+      "priceOutput": 0.123,
       "priceCachedRead": 0.001,
       "priceCachedWrite": null
     },
