@@ -1,7 +1,7 @@
 {
-  "sourceUrl": "https://cursor.com/docs/models-and-pricing.md",
-  "fetchedAt": "2026-12-24T09:09:29.544Z",
-  "notes": "Auto-generated from the Cursor models-and-pricing docs page (markdown). Cursor is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Cursor, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
+  "sourceUrl": "https://docs.grok.com/build/agents-window/models-and-pricing.md",
+  "fetchedAt": "2026-12-24T10:09:51.411Z",
+  "notes": "Auto-generated from the Grok Build models-and-pricing docs page (markdown). Grok Build is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Grok Build, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
   "models": [
     {
       "model": "Composer 2.5",
