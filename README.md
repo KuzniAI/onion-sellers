@@ -6,7 +6,7 @@ Pricing comes from machine-readable sources, in this order:
 
 1. OpenCode Go https://opencode.ai/inference/go/v1/models (JSON)
 2. OpenCode Zen https://opencode.ai/zen/v1/models (JSON)
-3. Cursor https://cursor.com/docs/models-and-pricing.md (markdown)
+3. Grok Build https://docs.grok.com/build/agents-window/models-and-pricing.md (markdown)
 4. GitHub Copilot https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml (YAML)
 5. ClinePass https://docs.cline.bot/getting-started/clinepass.md (markdown)
 6. OpenRouter https://openrouter.ai/api/v1/models (JSON)
@@ -35,7 +35,7 @@ Repair is off by default and never runs in the daily workflow:
 - `PI_REPAIR_PROVIDER` and `PI_REPAIR_MODEL` pick the Pi model (`opencode-go` / `glm-5.3-flash` in `.env.example`).
 - Credentials come from Pi, not this project: run `npx pi` and `/login`, or set the provider's API key env var (`OPENCODE_API_KEY` for `opencode-go`).
 
-The parsers for all six sources need to be (re)written after the source switch to JSON/YAML/markdown; Cursor and OpenRouter start as a stub that throws. Run `npm start` locally once with `PARSER_REPAIR=1` to have Pi dispatch one agent per provider and generate them. The daily workflow fails until those generated parsers are committed.
+The parsers for all six sources need to be (re)written after the source switch to JSON/YAML/markdown; Grok Build and OpenRouter start as a stub that throws. Run `npm start` locally once with `PARSER_REPAIR=1` to have Pi dispatch one agent per provider and generate them. The daily workflow fails until those generated parsers are committed.
 
 ## Automation
 

@@ -5,14 +5,14 @@ import { parseCursorPricingMarkdown, type CursorModelRow } from "./parser.ts";
 
 export const cursorSource: PricingSource<CursorModelRow> = {
   id: "cursor",
-  displayName: "Cursor",
-  sourceUrl: "https://cursor.com/docs/models-and-pricing.md",
+  displayName: "Grok Build",
+  sourceUrl: "https://docs.grok.com/build/agents-window/models-and-pricing.md",
   format: "markdown",
   outFile: path.join("data", "cursor", "models-pricing.json"),
   notes:
-    "Auto-generated from the Cursor models-and-pricing docs page (markdown). Cursor is a " +
+    "Auto-generated from the Grok Build models-and-pricing docs page (markdown). Grok Build is a " +
     "subscription; prices are API list rates in USD per 1M tokens that usage is drawn " +
-    "against. Rows come from the per-provider model tables (Cursor, Anthropic, OpenAI, ...). " +
+    "against. Rows come from the per-provider model tables (Grok Build, Anthropic, OpenAI, ...). " +
     "Fast and long-context variants appear as separate rows, matching the source page.",
   parserPath: fileURLToPath(new URL("./parser.ts", import.meta.url)),
   parseExport: "parseCursorPricingMarkdown",
