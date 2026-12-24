@@ -1,0 +1,105 @@
+{
+  "sourceUrl": "https://docs.mistral.ai/inference/pricing.md",
+  "fetchedAt": "2026-12-24T10:49:12.012Z",
+  "notes": "Auto-generated from Mistral's inference pricing docs page (markdown, linked from https://mistral.ai/pricing/). Mistral Vibe plans (Pro $14.99/mo, Max $74.99/mo, Team $24.99/user/mo) include fair-usage allowances and allow extending usage with pay-as-you-go credits billed at these standard USD per 1M token API rates. Only the \"Generalist models\" table is parsed; OCR, audio, embedding, moderation and time-series models are skipped.",
+  "models": [
+    {
+      "model": "GLM 5.3 Flash",
+      "docsSlug": "zai-glm-5-3-flash",
+      "priceInput": 0.15,
+      "priceCachedInput": 0.03,
+      "priceOutput": 0.5
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "docsSlug": "deepseek-v4-flash-1017",
+      "priceInput": 0.3,
+      "priceCachedInput": 0.007,
+      "priceOutput": 1.2
+    },
+    {
+      "model": "GLM 5.3",
+      "docsSlug": "zai-glm-5-3",
+      "priceInput": 1.4,
+      "priceCachedInput": 0.14,
+      "priceOutput": 4.4
+    },
+    {
+      "model": "Mistral Small 4",
+      "docsSlug": "mistral-small-4-0-26-03",
+      "priceInput": 0.15,
+      "priceCachedInput": null,
+      "priceOutput": 0.6
+    },
+    {
+      "model": "Mistral Large 4",
+      "docsSlug": "mistral-large-4-0",
+      "priceInput": 0.7,
+      "priceCachedInput": 0.07,
+      "priceOutput": 2.1
+    },
+    {
+      "model": "Ministral 3 (14B)",
+      "docsSlug": "ministral-3-14b-25-12",
+      "priceInput": 0.2,
+      "priceCachedInput": null,
+      "priceOutput": 0.2
+    },
+    {
+      "model": "Ministral 3 (8B)",
+      "docsSlug": "ministral-3-8b-25-12",
+      "priceInput": 0.15,
+      "priceCachedInput": null,
+      "priceOutput": 0.15
+    },
+    {
+      "model": "Ministral 3 (3B)",
+      "docsSlug": "ministral-3-3b-25-12",
+      "priceInput": 0.1,
+      "priceCachedInput": null,
+      "priceOutput": 0.1
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "docsSlug": "mistral-5-nano",
+      "priceInput": 0.105,
+      "priceCachedInput": 0.0125,
+      "priceOutput": 0.3
+    },
+    {
+      "model": "Mistral 5 Flash",
+      "docsSlug": "mistral-5-flash",
+      "priceInput": 0.21,
+      "priceCachedInput": 0.025,
+      "priceOutput": 0.6
+    },
+    {
+      "model": "GLM-5.4",
+      "docsSlug": "zai-glm-5-4",
+      "priceInput": 1.4,
+      "priceCachedInput": 0.18,
+      "priceOutput": 4.4
+    },
+    {
+      "model": "Mistral 7B",
+      "docsSlug": "mistral-7b",
+      "priceInput": 0.25,
+      "priceCachedInput": null,
+      "priceOutput": 0.25
+    },
+    {
+      "model": "Magistral Small",
+      "docsSlug": "magistral-small",
+      "priceInput": 0.5,
+      "priceCachedInput": null,
+      "priceOutput": 1.5
+    },
+    {
+      "model": "Magistral Medium",
+      "docsSlug": "magistral-medium",
+      "priceInput": 2,
+      "priceCachedInput": null,
+      "priceOutput": 5
+    }
+  ]
+}

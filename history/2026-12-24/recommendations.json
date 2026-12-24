@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-24T10:09:53.243Z",
+  "generatedAt": "2026-12-24T10:49:13.339Z",
   "topNPerProvider": 3,
-  "candidatesConsidered": 109,
-  "variantsConsidered": 336,
+  "frontierPriceCutoffPer1M": 4,
+  "candidatesConsidered": 67,
+  "variantsConsidered": 138,
   "intelligenceIndexVersion": 5.1,
   "categories": {
     "codingHeavy": {
@@ -62,160 +63,143 @@
       "opencode-zen": [
         {
           "provider": "opencode-zen",
-          "model": "Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 65.6,
+          "model": "Muse Ember 1.1",
+          "effort": "Max",
+          "aaSlug": "muse-ember-1-1",
+          "score": 47.3,
           "breakdown": {
-            "quality": 65.6,
-            "costPerTask": 2.2,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
+            "quality": 42.4,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.28
         },
         {
           "provider": "opencode-zen",
-          "model": "GPT-6.3 Astra",
-          "effort": "High",
-          "aaSlug": "gpt-6-3-astra-high",
-          "score": 60.2,
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 46.6,
           "breakdown": {
-            "quality": 60.8,
-            "costPerTask": 2.39,
-            "responseTimeSeconds": 25,
-            "intelligenceIndex": 58,
-            "engineeringIndex": 61,
-            "financeAndAccountingIndex": 61,
-            "strategyAndOpsIndex": 63
+            "quality": 44.2,
+            "costPerTask": 0.468,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 32
+          "priceBlendedPer1M": 0.39
         },
         {
           "provider": "opencode-zen",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 60,
+          "model": "Claude Haiku 5.5",
+          "effort": "Xhigh",
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 35.8,
           "breakdown": {
-            "quality": 59.2,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 36.2,
+            "costPerTask": 1.33,
+            "responseTimeSeconds": 49.9,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 36,
+            "financeAndAccountingIndex": 43,
+            "strategyAndOpsIndex": 42
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         }
       ],
       "cursor": [
         {
           "provider": "cursor",
-          "model": "Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 65.6,
+          "model": "Amazon Ergo",
+          "effort": null,
+          "aaSlug": "amazon-ergo",
+          "score": 41,
           "breakdown": {
-            "quality": 65.6,
-            "costPerTask": 2.2,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
+            "quality": 41.2,
+            "costPerTask": 2.365,
+            "responseTimeSeconds": 19,
+            "intelligenceIndex": 35,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 54
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 2.75
         },
         {
           "provider": "cursor",
-          "model": "GPT-6.3 Astra",
-          "effort": "High",
-          "aaSlug": "gpt-6-3-astra-high",
-          "score": 60.2,
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 39.5,
           "breakdown": {
-            "quality": 60.8,
-            "costPerTask": 2.39,
-            "responseTimeSeconds": 25,
-            "intelligenceIndex": 58,
-            "engineeringIndex": 61,
-            "financeAndAccountingIndex": 61,
-            "strategyAndOpsIndex": 63
+            "quality": 37.6,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
           },
-          "priceBlendedPer1M": 32
+          "priceBlendedPer1M": 0.975
         },
         {
           "provider": "cursor",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 60,
+          "model": "Claude Haiku 5.5",
+          "effort": "Xhigh",
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 35.8,
           "breakdown": {
-            "quality": 59.2,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 36.2,
+            "costPerTask": 1.33,
+            "responseTimeSeconds": 49.9,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 36,
+            "financeAndAccountingIndex": 43,
+            "strategyAndOpsIndex": 42
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         }
       ],
       "copilot": [
         {
           "provider": "copilot",
-          "model": "Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 65.6,
+          "model": "Claude Haiku 5.5",
+          "effort": "Xhigh",
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 35.8,
           "breakdown": {
-            "quality": 65.6,
-            "costPerTask": 2.2,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
+            "quality": 36.2,
+            "costPerTask": 1.33,
+            "responseTimeSeconds": 49.9,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 36,
+            "financeAndAccountingIndex": 43,
+            "strategyAndOpsIndex": 42
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.4
         },
         {
           "provider": "copilot",
-          "model": "GPT-6.3 Astra",
-          "effort": "High",
-          "aaSlug": "gpt-6-3-astra-high",
-          "score": 60.2,
+          "model": "GPT-6 Luna",
+          "effort": "Max",
+          "aaSlug": "gpt-6-luna",
+          "score": 33.3,
           "breakdown": {
-            "quality": 60.8,
-            "costPerTask": 2.39,
-            "responseTimeSeconds": 25,
-            "intelligenceIndex": 58,
-            "engineeringIndex": 61,
-            "financeAndAccountingIndex": 61,
-            "strategyAndOpsIndex": 63
+            "quality": 30.4,
+            "costPerTask": 0.27,
+            "responseTimeSeconds": 56.5,
+            "intelligenceIndex": 24,
+            "engineeringIndex": 29,
+            "financeAndAccountingIndex": 35,
+            "strategyAndOpsIndex": 41
           },
-          "priceBlendedPer1M": 32
-        },
-        {
-          "provider": "copilot",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 60,
-          "breakdown": {
-            "quality": 59.2,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
-          },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         }
       ],
       "clinepass": [
@@ -238,23 +222,6 @@
         },
         {
           "provider": "clinepass",
-          "model": "Kimi K3.1 Pro",
-          "effort": "Max",
-          "aaSlug": "kimi-k3-1-pro",
-          "score": 43.5,
-          "breakdown": {
-            "quality": 48.4,
-            "costPerTask": 4.55,
-            "responseTimeSeconds": 186.1,
-            "intelligenceIndex": 43,
-            "engineeringIndex": 47,
-            "financeAndAccountingIndex": 54,
-            "strategyAndOpsIndex": 58
-          },
-          "priceBlendedPer1M": 8
-        },
-        {
-          "provider": "clinepass",
           "model": "DeepSeek V4.1 Flash 1017",
           "effort": "Max",
           "aaSlug": "deepseek-v4-1-flash-1017",
@@ -269,59 +236,182 @@
             "strategyAndOpsIndex": 52
           },
           "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 35.8,
+          "breakdown": {
+            "quality": 33.2,
+            "costPerTask": 0.3205,
+            "responseTimeSeconds": 55.8,
+            "intelligenceIndex": 27,
+            "engineeringIndex": 31,
+            "financeAndAccountingIndex": 40,
+            "strategyAndOpsIndex": 46
+          },
+          "priceBlendedPer1M": 0.761
         }
       ],
       "openrouter": [
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 67.1,
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 48,
           "breakdown": {
-            "quality": 65.6,
-            "costPerTask": 1.1,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
+            "quality": 44.2,
+            "costPerTask": 0.096,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.08
         },
         {
           "provider": "openrouter",
-          "model": "OpenAI: GPT-6.3 Astra",
-          "effort": "High",
-          "aaSlug": "gpt-6-3-astra-high",
-          "score": 61.7,
+          "model": "DeepSeek: DeepSeek V4.1 Flash",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 48,
           "breakdown": {
-            "quality": 60.8,
-            "costPerTask": 1.195,
-            "responseTimeSeconds": 25,
-            "intelligenceIndex": 58,
-            "engineeringIndex": 61,
-            "financeAndAccountingIndex": 61,
-            "strategyAndOpsIndex": 63
+            "quality": 44.2,
+            "costPerTask": 0.15,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.125
         },
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 61.5,
+          "model": "Meta: Muse Ember 1.1",
+          "effort": "Max",
+          "aaSlug": "muse-ember-1-1",
+          "score": 47.3,
           "breakdown": {
-            "quality": 59.2,
-            "costPerTask": 0.71,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 42.4,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
           },
-          "priceBlendedPer1M": 4
+          "priceBlendedPer1M": 0.28
+        }
+      ],
+      "radius": [
+        {
+          "provider": "radius",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 46.2,
+          "breakdown": {
+            "quality": 44.2,
+            "costPerTask": 0.585,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 44.5,
+          "breakdown": {
+            "quality": 42.8,
+            "costPerTask": 0.485,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 44,
+          "breakdown": {
+            "quality": 40.2,
+            "costPerTask": 0.2864,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.126
+        }
+      ],
+      "mistral-vibe": [
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 43,
+          "breakdown": {
+            "quality": 42.8,
+            "costPerTask": 0.97,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.502
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 42.5,
+          "breakdown": {
+            "quality": 40.2,
+            "costPerTask": 0.5729,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 39.5,
+          "breakdown": {
+            "quality": 37.6,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
+          },
+          "priceBlendedPer1M": 0.975
         }
       ]
     },
@@ -382,160 +472,143 @@
       "opencode-zen": [
         {
           "provider": "opencode-zen",
-          "model": "Claude Opus 5.6",
-          "effort": "Low",
-          "aaSlug": "claude-opus-5-6-low",
-          "score": 68.2,
+          "model": "Muse Ember 1.1",
+          "effort": "Max",
+          "aaSlug": "muse-ember-1-1",
+          "score": 60.4,
           "breakdown": {
-            "quality": 64.8,
-            "costPerTask": 1.44,
-            "responseTimeSeconds": 13.1,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 44.8,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.28
         },
         {
           "provider": "opencode-zen",
-          "model": "Claude Sonnet 5.6",
-          "effort": "Medium",
-          "aaSlug": "claude-sonnet-5-6-medium",
-          "score": 65,
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 55.1,
           "breakdown": {
-            "quality": 56.8,
-            "costPerTask": 0.74,
-            "responseTimeSeconds": 12.4,
-            "intelligenceIndex": 49,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 59,
-            "strategyAndOpsIndex": 61
-          },
-          "priceBlendedPer1M": 8
-        },
-        {
-          "provider": "opencode-zen",
-          "model": "GPT-6.2 Sol",
-          "effort": "Medium",
-          "aaSlug": "gpt-6-2-sol-medium",
-          "score": 64,
-          "breakdown": {
-            "quality": 52.6,
-            "costPerTask": 0.47,
-            "responseTimeSeconds": 10.9,
-            "intelligenceIndex": 48,
-            "engineeringIndex": 51,
-            "financeAndAccountingIndex": 52,
+            "quality": 47.2,
+            "costPerTask": 0.468,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
             "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.39
+        },
+        {
+          "provider": "opencode-zen",
+          "model": "GPT-6 Luna",
+          "effort": "Xhigh",
+          "aaSlug": "gpt-6-luna-xhigh",
+          "score": 45.9,
+          "breakdown": {
+            "quality": 30.8,
+            "costPerTask": 0.16,
+            "responseTimeSeconds": 18.6,
+            "intelligenceIndex": 21,
+            "engineeringIndex": 26,
+            "financeAndAccountingIndex": 31,
+            "strategyAndOpsIndex": 38
+          },
+          "priceBlendedPer1M": 0.4
         }
       ],
       "cursor": [
         {
           "provider": "cursor",
-          "model": "Claude Opus 5.6",
-          "effort": "Low",
-          "aaSlug": "claude-opus-5-6-low",
-          "score": 68.2,
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 47.7,
           "breakdown": {
-            "quality": 64.8,
-            "costPerTask": 1.44,
-            "responseTimeSeconds": 13.1,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 41.8,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.975
         },
         {
           "provider": "cursor",
-          "model": "Claude Sonnet 5.6",
-          "effort": "Medium",
-          "aaSlug": "claude-sonnet-5-6-medium",
-          "score": 65,
+          "model": "GPT-6 Luna",
+          "effort": "Xhigh",
+          "aaSlug": "gpt-6-luna-xhigh",
+          "score": 45.9,
           "breakdown": {
-            "quality": 56.8,
-            "costPerTask": 0.74,
-            "responseTimeSeconds": 12.4,
-            "intelligenceIndex": 49,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 59,
-            "strategyAndOpsIndex": 61
+            "quality": 30.8,
+            "costPerTask": 0.16,
+            "responseTimeSeconds": 18.6,
+            "intelligenceIndex": 21,
+            "engineeringIndex": 26,
+            "financeAndAccountingIndex": 31,
+            "strategyAndOpsIndex": 38
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         },
         {
           "provider": "cursor",
-          "model": "GPT-6.2 Sol",
-          "effort": "Medium",
-          "aaSlug": "gpt-6-2-sol-medium",
-          "score": 64,
+          "model": "Amazon Ergo",
+          "effort": null,
+          "aaSlug": "amazon-ergo",
+          "score": 43.8,
           "breakdown": {
-            "quality": 52.6,
-            "costPerTask": 0.47,
-            "responseTimeSeconds": 10.9,
-            "intelligenceIndex": 48,
-            "engineeringIndex": 51,
-            "financeAndAccountingIndex": 52,
-            "strategyAndOpsIndex": 55
+            "quality": 45,
+            "costPerTask": 2.365,
+            "responseTimeSeconds": 19,
+            "intelligenceIndex": 35,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 54
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 2.75
         }
       ],
       "copilot": [
         {
           "provider": "copilot",
-          "model": "Claude Opus 5.6",
-          "effort": "Low",
-          "aaSlug": "claude-opus-5-6-low",
-          "score": 68.2,
+          "model": "GPT-6 Luna",
+          "effort": "Xhigh",
+          "aaSlug": "gpt-6-luna-xhigh",
+          "score": 45.9,
           "breakdown": {
-            "quality": 64.8,
-            "costPerTask": 1.44,
-            "responseTimeSeconds": 13.1,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 30.8,
+            "costPerTask": 0.16,
+            "responseTimeSeconds": 18.6,
+            "intelligenceIndex": 21,
+            "engineeringIndex": 26,
+            "financeAndAccountingIndex": 31,
+            "strategyAndOpsIndex": 38
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.4
         },
         {
           "provider": "copilot",
-          "model": "Claude Sonnet 5.6",
+          "model": "Claude Haiku 5.5",
           "effort": "Medium",
-          "aaSlug": "claude-sonnet-5-6-medium",
-          "score": 65,
+          "aaSlug": "claude-haiku-5-5-medium",
+          "score": 42.6,
           "breakdown": {
-            "quality": 56.8,
-            "costPerTask": 0.74,
-            "responseTimeSeconds": 12.4,
-            "intelligenceIndex": 49,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 59,
-            "strategyAndOpsIndex": 61
+            "quality": 31,
+            "costPerTask": 0.46,
+            "responseTimeSeconds": 12,
+            "intelligenceIndex": 22,
+            "engineeringIndex": 29,
+            "financeAndAccountingIndex": 35,
+            "strategyAndOpsIndex": 34
           },
-          "priceBlendedPer1M": 8
-        },
-        {
-          "provider": "copilot",
-          "model": "GPT-6.2 Sol",
-          "effort": "Medium",
-          "aaSlug": "gpt-6-2-sol-medium",
-          "score": 64,
-          "breakdown": {
-            "quality": 52.6,
-            "costPerTask": 0.47,
-            "responseTimeSeconds": 10.9,
-            "intelligenceIndex": 48,
-            "engineeringIndex": 51,
-            "financeAndAccountingIndex": 52,
-            "strategyAndOpsIndex": 55
-          },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         }
       ],
       "clinepass": [
@@ -594,54 +667,160 @@
       "openrouter": [
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Opus 5.6",
-          "effort": "Low",
-          "aaSlug": "claude-opus-5-6-low",
-          "score": 73.2,
+          "model": "Meta: Muse Ember 1.1",
+          "effort": "Max",
+          "aaSlug": "muse-ember-1-1",
+          "score": 60.4,
           "breakdown": {
-            "quality": 64.8,
-            "costPerTask": 0.72,
-            "responseTimeSeconds": 13.1,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 44.8,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.28
         },
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Sonnet 5.6",
-          "effort": "Medium",
-          "aaSlug": "claude-sonnet-5-6-medium",
-          "score": 70,
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 59.6,
           "breakdown": {
-            "quality": 56.8,
-            "costPerTask": 0.37,
-            "responseTimeSeconds": 12.4,
-            "intelligenceIndex": 49,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 59,
-            "strategyAndOpsIndex": 61
-          },
-          "priceBlendedPer1M": 4
-        },
-        {
-          "provider": "openrouter",
-          "model": "OpenAI: GPT-6.2 Sol",
-          "effort": "Medium",
-          "aaSlug": "gpt-6-2-sol-medium",
-          "score": 68.6,
-          "breakdown": {
-            "quality": 52.6,
-            "costPerTask": 0.235,
-            "responseTimeSeconds": 10.9,
-            "intelligenceIndex": 48,
-            "engineeringIndex": 51,
-            "financeAndAccountingIndex": 52,
+            "quality": 47.2,
+            "costPerTask": 0.096,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
             "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 4
+          "priceBlendedPer1M": 0.08
+        },
+        {
+          "provider": "openrouter",
+          "model": "DeepSeek: DeepSeek V4.1 Flash",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 59.6,
+          "breakdown": {
+            "quality": 47.2,
+            "costPerTask": 0.15,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 0.125
+        }
+      ],
+      "radius": [
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 56.3,
+          "breakdown": {
+            "quality": 44,
+            "costPerTask": 0.2864,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.126
+        },
+        {
+          "provider": "radius",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 53.4,
+          "breakdown": {
+            "quality": 47.2,
+            "costPerTask": 0.585,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 52.4,
+          "breakdown": {
+            "quality": 46.8,
+            "costPerTask": 0.485,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.251
+        }
+      ],
+      "mistral-vibe": [
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 51.3,
+          "breakdown": {
+            "quality": 44,
+            "costPerTask": 0.5729,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 47.7,
+          "breakdown": {
+            "quality": 41.8,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
+          },
+          "priceBlendedPer1M": 0.975
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 47.4,
+          "breakdown": {
+            "quality": 46.8,
+            "costPerTask": 0.97,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.502
         }
       ]
     },
@@ -683,199 +862,165 @@
         },
         {
           "provider": "opencode-go",
-          "model": "Kimi K3.1 Pro",
+          "model": "DeepSeek V4.1 Flash 1214",
           "effort": "Max",
-          "aaSlug": "kimi-k3-1-pro",
-          "score": 42.8,
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 42.6,
           "breakdown": {
-            "quality": 45.8,
-            "costPerTask": 4.55,
-            "responseTimeSeconds": 186.1,
-            "intelligenceIndex": 43,
-            "engineeringIndex": 47,
-            "financeAndAccountingIndex": 54,
-            "strategyAndOpsIndex": 58
+            "quality": 41.4,
+            "costPerTask": 0.585,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.487
         }
       ],
       "opencode-zen": [
         {
           "provider": "opencode-zen",
-          "model": "Claude Opus 5.6",
+          "model": "Muse Ember 1.1",
           "effort": "Max",
-          "aaSlug": "claude-opus-5-6",
-          "score": 64.3,
+          "aaSlug": "muse-ember-1-1",
+          "score": 43.4,
           "breakdown": {
-            "quality": 68.5,
-            "costPerTask": 11.54,
-            "responseTimeSeconds": 142.5,
-            "intelligenceIndex": 65,
-            "engineeringIndex": 70,
-            "financeAndAccountingIndex": 70,
-            "strategyAndOpsIndex": 74
+            "quality": 40.5,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.28
         },
         {
           "provider": "opencode-zen",
-          "model": "GPT-6.3 Astra",
+          "model": "DeepSeek V4.1 Flash 1214",
           "effort": "Max",
-          "aaSlug": "gpt-6-3-astra",
-          "score": 59.8,
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 42.9,
           "breakdown": {
-            "quality": 63.8,
-            "costPerTask": 8.71,
-            "responseTimeSeconds": 190.8,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 65,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 41.4,
+            "costPerTask": 0.468,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 32
+          "priceBlendedPer1M": 0.39
         },
         {
           "provider": "opencode-zen",
-          "model": "Gemini 4 Neon",
-          "effort": "Xhigh",
-          "aaSlug": "gemini-4-neon",
-          "score": 59.6,
+          "model": "Claude Haiku 5.5",
+          "effort": "Max",
+          "aaSlug": "claude-haiku-5-5",
+          "score": 35.5,
           "breakdown": {
-            "quality": 62.5,
-            "costPerTask": 7.54,
-            "responseTimeSeconds": 58.9,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
+            "quality": 37.5,
+            "costPerTask": 2.28,
+            "responseTimeSeconds": 177.6,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 45,
+            "strategyAndOpsIndex": 43
           },
-          "priceBlendedPer1M": 12
+          "priceBlendedPer1M": 0.4
         }
       ],
       "cursor": [
         {
           "provider": "cursor",
-          "model": "Claude Opus 5.6",
-          "effort": "Max",
-          "aaSlug": "claude-opus-5-6",
-          "score": 64.3,
+          "model": "Amazon Ergo",
+          "effort": null,
+          "aaSlug": "amazon-ergo",
+          "score": 37.4,
           "breakdown": {
-            "quality": 68.5,
-            "costPerTask": 11.54,
-            "responseTimeSeconds": 142.5,
-            "intelligenceIndex": 65,
-            "engineeringIndex": 70,
-            "financeAndAccountingIndex": 70,
-            "strategyAndOpsIndex": 74
+            "quality": 37.8,
+            "costPerTask": 2.365,
+            "responseTimeSeconds": 19,
+            "intelligenceIndex": 35,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 54
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 2.75
         },
         {
           "provider": "cursor",
-          "model": "GPT-6.3 Astra",
+          "model": "Claude Haiku 5.5",
           "effort": "Max",
-          "aaSlug": "gpt-6-3-astra",
-          "score": 59.8,
+          "aaSlug": "claude-haiku-5-5",
+          "score": 35.5,
           "breakdown": {
-            "quality": 63.8,
-            "costPerTask": 8.71,
-            "responseTimeSeconds": 190.8,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 65,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 37.5,
+            "costPerTask": 2.28,
+            "responseTimeSeconds": 177.6,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 45,
+            "strategyAndOpsIndex": 43
           },
-          "priceBlendedPer1M": 32
+          "priceBlendedPer1M": 0.4
         },
         {
           "provider": "cursor",
-          "model": "Gemini 4 Neon",
-          "effort": "Xhigh",
-          "aaSlug": "gemini-4-neon",
-          "score": 59.6,
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 34.9,
           "breakdown": {
-            "quality": 62.5,
-            "costPerTask": 7.54,
-            "responseTimeSeconds": 58.9,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
+            "quality": 33.8,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
           },
-          "priceBlendedPer1M": 12
+          "priceBlendedPer1M": 0.975
         }
       ],
       "copilot": [
         {
           "provider": "copilot",
-          "model": "Claude Opus 5.6",
+          "model": "Claude Haiku 5.5",
           "effort": "Max",
-          "aaSlug": "claude-opus-5-6",
-          "score": 64.3,
+          "aaSlug": "claude-haiku-5-5",
+          "score": 35.5,
           "breakdown": {
-            "quality": 68.5,
-            "costPerTask": 11.54,
-            "responseTimeSeconds": 142.5,
-            "intelligenceIndex": 65,
-            "engineeringIndex": 70,
-            "financeAndAccountingIndex": 70,
-            "strategyAndOpsIndex": 74
+            "quality": 37.5,
+            "costPerTask": 2.28,
+            "responseTimeSeconds": 177.6,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 45,
+            "strategyAndOpsIndex": 43
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.4
         },
         {
           "provider": "copilot",
-          "model": "GPT-6.3 Astra",
+          "model": "GPT-6 Luna",
           "effort": "Max",
-          "aaSlug": "gpt-6-3-astra",
-          "score": 59.8,
+          "aaSlug": "gpt-6-luna",
+          "score": 29.4,
           "breakdown": {
-            "quality": 63.8,
-            "costPerTask": 8.71,
-            "responseTimeSeconds": 190.8,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 65,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 27.5,
+            "costPerTask": 0.27,
+            "responseTimeSeconds": 56.5,
+            "intelligenceIndex": 24,
+            "engineeringIndex": 29,
+            "financeAndAccountingIndex": 35,
+            "strategyAndOpsIndex": 41
           },
-          "priceBlendedPer1M": 32
-        },
-        {
-          "provider": "copilot",
-          "model": "Gemini 4 Neon",
-          "effort": "Xhigh",
-          "aaSlug": "gemini-4-neon",
-          "score": 59.6,
-          "breakdown": {
-            "quality": 62.5,
-            "costPerTask": 7.54,
-            "responseTimeSeconds": 58.9,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
-          },
-          "priceBlendedPer1M": 12
+          "priceBlendedPer1M": 0.4
         }
       ],
       "clinepass": [
-        {
-          "provider": "clinepass",
-          "model": "Kimi K3.1 Pro",
-          "effort": "Max",
-          "aaSlug": "kimi-k3-1-pro",
-          "score": 42.8,
-          "breakdown": {
-            "quality": 45.8,
-            "costPerTask": 4.55,
-            "responseTimeSeconds": 186.1,
-            "intelligenceIndex": 43,
-            "engineeringIndex": 47,
-            "financeAndAccountingIndex": 54,
-            "strategyAndOpsIndex": 58
-          },
-          "priceBlendedPer1M": 8
-        },
         {
           "provider": "clinepass",
           "model": "DeepSeek V4.1 Flash",
@@ -909,59 +1054,182 @@
             "strategyAndOpsIndex": 52
           },
           "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "clinepass",
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 31.5,
+          "breakdown": {
+            "quality": 29.8,
+            "costPerTask": 0.3205,
+            "responseTimeSeconds": 55.8,
+            "intelligenceIndex": 27,
+            "engineeringIndex": 31,
+            "financeAndAccountingIndex": 40,
+            "strategyAndOpsIndex": 46
+          },
+          "priceBlendedPer1M": 0.761
         }
       ],
       "openrouter": [
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Opus 5.6",
+          "model": "MiniMax: MiniMax M4",
           "effort": "Max",
-          "aaSlug": "claude-opus-5-6",
-          "score": 65.3,
+          "aaSlug": "minimax-m4",
+          "score": 44.5,
           "breakdown": {
-            "quality": 68.5,
-            "costPerTask": 5.77,
-            "responseTimeSeconds": 142.5,
-            "intelligenceIndex": 65,
-            "engineeringIndex": 70,
-            "financeAndAccountingIndex": 70,
-            "strategyAndOpsIndex": 74
+            "quality": 45.8,
+            "costPerTask": 1.8,
+            "responseTimeSeconds": 119,
+            "intelligenceIndex": 43,
+            "engineeringIndex": 47,
+            "financeAndAccountingIndex": 53,
+            "strategyAndOpsIndex": 56
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 2.525
         },
         {
           "provider": "openrouter",
-          "model": "OpenAI: GPT-6.3 Astra",
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
           "effort": "Max",
-          "aaSlug": "gpt-6-3-astra",
-          "score": 60.8,
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 43.8,
           "breakdown": {
-            "quality": 63.8,
-            "costPerTask": 4.355,
-            "responseTimeSeconds": 190.8,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 65,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 41.4,
+            "costPerTask": 0.096,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.08
         },
         {
           "provider": "openrouter",
-          "model": "Google: Gemini 4 Neon",
-          "effort": "Xhigh",
-          "aaSlug": "gemini-4-neon",
-          "score": 60.6,
+          "model": "DeepSeek: DeepSeek V4.1 Flash",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 43.8,
           "breakdown": {
-            "quality": 62.5,
-            "costPerTask": 3.77,
-            "responseTimeSeconds": 58.9,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
+            "quality": 41.4,
+            "costPerTask": 0.15,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 6
+          "priceBlendedPer1M": 0.125
+        }
+      ],
+      "radius": [
+        {
+          "provider": "radius",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 42.6,
+          "breakdown": {
+            "quality": 41.4,
+            "costPerTask": 0.585,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 0.487
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 40.2,
+          "breakdown": {
+            "quality": 39.1,
+            "costPerTask": 0.485,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 39.1,
+          "breakdown": {
+            "quality": 36.8,
+            "costPerTask": 0.2864,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.126
+        }
+      ],
+      "mistral-vibe": [
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 39.2,
+          "breakdown": {
+            "quality": 39.1,
+            "costPerTask": 0.97,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.502
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "GLM-5.4",
+          "effort": "Max",
+          "aaSlug": "glm-5-4",
+          "score": 38.6,
+          "breakdown": {
+            "quality": 41.2,
+            "costPerTask": 6.57,
+            "responseTimeSeconds": 49.8,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 43,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 50
+          },
+          "priceBlendedPer1M": 3.65
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 38.1,
+          "breakdown": {
+            "quality": 36.8,
+            "costPerTask": 0.5729,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.251
         }
       ]
     },
@@ -1022,160 +1290,143 @@
       "opencode-zen": [
         {
           "provider": "opencode-zen",
-          "model": "Claude Opus 5.6",
-          "effort": "Medium",
-          "aaSlug": "claude-opus-5-6-medium",
-          "score": 62.2,
+          "model": "Muse Ember 1.1",
+          "effort": "Max",
+          "aaSlug": "muse-ember-1-1",
+          "score": 52.4,
           "breakdown": {
-            "quality": 63,
-            "costPerTask": 1.62,
-            "responseTimeSeconds": 13.8,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
+            "quality": 42.5,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.28
         },
         {
           "provider": "opencode-zen",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 58.5,
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 50.7,
           "breakdown": {
-            "quality": 59,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 45.5,
+            "costPerTask": 0.468,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.39
         },
         {
           "provider": "opencode-zen",
-          "model": "GPT-6.2 Sol",
-          "effort": "High",
-          "aaSlug": "gpt-6-2-sol-high",
-          "score": 57.7,
+          "model": "GPT-6 Luna",
+          "effort": "Max",
+          "aaSlug": "gpt-6-luna",
+          "score": 38.6,
           "breakdown": {
-            "quality": 53.8,
-            "costPerTask": 0.65,
-            "responseTimeSeconds": 22.2,
-            "intelligenceIndex": 51,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 56,
-            "strategyAndOpsIndex": 57
+            "quality": 31,
+            "costPerTask": 0.27,
+            "responseTimeSeconds": 56.5,
+            "intelligenceIndex": 24,
+            "engineeringIndex": 29,
+            "financeAndAccountingIndex": 35,
+            "strategyAndOpsIndex": 41
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         }
       ],
       "cursor": [
         {
           "provider": "cursor",
-          "model": "Claude Opus 5.6",
-          "effort": "Medium",
-          "aaSlug": "claude-opus-5-6-medium",
-          "score": 62.2,
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 42.7,
           "breakdown": {
-            "quality": 63,
-            "costPerTask": 1.62,
-            "responseTimeSeconds": 13.8,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
+            "quality": 39.5,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.975
         },
         {
           "provider": "cursor",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 58.5,
+          "model": "Amazon Ergo",
+          "effort": null,
+          "aaSlug": "amazon-ergo",
+          "score": 39.4,
           "breakdown": {
-            "quality": 59,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 42.8,
+            "costPerTask": 2.365,
+            "responseTimeSeconds": 19,
+            "intelligenceIndex": 35,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 54
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 2.75
         },
         {
           "provider": "cursor",
-          "model": "GPT-6.2 Sol",
-          "effort": "High",
-          "aaSlug": "gpt-6-2-sol-high",
-          "score": 57.7,
+          "model": "GPT-6 Luna",
+          "effort": "Max",
+          "aaSlug": "gpt-6-luna",
+          "score": 38.6,
           "breakdown": {
-            "quality": 53.8,
-            "costPerTask": 0.65,
-            "responseTimeSeconds": 22.2,
-            "intelligenceIndex": 51,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 56,
-            "strategyAndOpsIndex": 57
+            "quality": 31,
+            "costPerTask": 0.27,
+            "responseTimeSeconds": 56.5,
+            "intelligenceIndex": 24,
+            "engineeringIndex": 29,
+            "financeAndAccountingIndex": 35,
+            "strategyAndOpsIndex": 41
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         }
       ],
       "copilot": [
         {
           "provider": "copilot",
-          "model": "Claude Opus 5.6",
-          "effort": "Medium",
-          "aaSlug": "claude-opus-5-6-medium",
-          "score": 62.2,
+          "model": "GPT-6 Luna",
+          "effort": "Max",
+          "aaSlug": "gpt-6-luna",
+          "score": 38.6,
           "breakdown": {
-            "quality": 63,
-            "costPerTask": 1.62,
-            "responseTimeSeconds": 13.8,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
+            "quality": 31,
+            "costPerTask": 0.27,
+            "responseTimeSeconds": 56.5,
+            "intelligenceIndex": 24,
+            "engineeringIndex": 29,
+            "financeAndAccountingIndex": 35,
+            "strategyAndOpsIndex": 41
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.4
         },
         {
           "provider": "copilot",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 58.5,
+          "model": "Claude Haiku 5.5",
+          "effort": "Xhigh",
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 35.4,
           "breakdown": {
-            "quality": 59,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 36.8,
+            "costPerTask": 1.33,
+            "responseTimeSeconds": 49.9,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 36,
+            "financeAndAccountingIndex": 43,
+            "strategyAndOpsIndex": 42
           },
-          "priceBlendedPer1M": 8
-        },
-        {
-          "provider": "copilot",
-          "model": "GPT-6.2 Sol",
-          "effort": "High",
-          "aaSlug": "gpt-6-2-sol-high",
-          "score": 57.7,
-          "breakdown": {
-            "quality": 53.8,
-            "costPerTask": 0.65,
-            "responseTimeSeconds": 22.2,
-            "intelligenceIndex": 51,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 56,
-            "strategyAndOpsIndex": 57
-          },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.4
         }
       ],
       "clinepass": [
@@ -1234,54 +1485,160 @@
       "openrouter": [
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Opus 5.6",
-          "effort": "Medium",
-          "aaSlug": "claude-opus-5-6-medium",
-          "score": 66.2,
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 54.3,
           "breakdown": {
-            "quality": 63,
-            "costPerTask": 0.81,
-            "responseTimeSeconds": 13.8,
-            "intelligenceIndex": 59,
-            "engineeringIndex": 64,
-            "financeAndAccountingIndex": 66,
-            "strategyAndOpsIndex": 68
+            "quality": 45.5,
+            "costPerTask": 0.096,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.08
         },
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 62.5,
+          "model": "DeepSeek: DeepSeek V4.1 Flash",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 54.3,
           "breakdown": {
-            "quality": 59,
-            "costPerTask": 0.71,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 45.5,
+            "costPerTask": 0.15,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 4
+          "priceBlendedPer1M": 0.125
         },
         {
           "provider": "openrouter",
-          "model": "OpenAI: GPT-6.2 Sol",
-          "effort": "High",
-          "aaSlug": "gpt-6-2-sol-high",
-          "score": 61.7,
+          "model": "Meta: Muse Ember 1.1",
+          "effort": "Max",
+          "aaSlug": "muse-ember-1-1",
+          "score": 52.4,
           "breakdown": {
-            "quality": 53.8,
-            "costPerTask": 0.325,
-            "responseTimeSeconds": 22.2,
-            "intelligenceIndex": 51,
-            "engineeringIndex": 54,
-            "financeAndAccountingIndex": 56,
+            "quality": 42.5,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
+          },
+          "priceBlendedPer1M": 0.28
+        }
+      ],
+      "radius": [
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 50.8,
+          "breakdown": {
+            "quality": 42.5,
+            "costPerTask": 0.2864,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.126
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 49.6,
+          "breakdown": {
+            "quality": 45.3,
+            "costPerTask": 0.485,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
             "strategyAndOpsIndex": 57
           },
-          "priceBlendedPer1M": 4
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "radius",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 49.4,
+          "breakdown": {
+            "quality": 45.5,
+            "costPerTask": 0.585,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 0.487
+        }
+      ],
+      "mistral-vibe": [
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 46.8,
+          "breakdown": {
+            "quality": 42.5,
+            "costPerTask": 0.5729,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 45.6,
+          "breakdown": {
+            "quality": 45.3,
+            "costPerTask": 0.97,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.502
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 42.7,
+          "breakdown": {
+            "quality": 39.5,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
+          },
+          "priceBlendedPer1M": 0.975
         }
       ]
     },
@@ -1342,160 +1699,143 @@
       "opencode-zen": [
         {
           "provider": "opencode-zen",
-          "model": "Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 66.9,
+          "model": "Muse Ember 1.1",
+          "effort": "Max",
+          "aaSlug": "muse-ember-1-1",
+          "score": 52.5,
           "breakdown": {
-            "quality": 68.3,
-            "costPerTask": 2.2,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
+            "quality": 47.6,
+            "costPerTask": 0.0932,
+            "responseTimeSeconds": 16.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 49
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.28
         },
         {
           "provider": "opencode-zen",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 63.3,
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 52,
           "breakdown": {
-            "quality": 63.6,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 49.4,
+            "costPerTask": 0.468,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.39
         },
         {
           "provider": "opencode-zen",
-          "model": "Gemini Helium",
+          "model": "Claude Haiku 5.5",
           "effort": "Xhigh",
-          "aaSlug": "gemini-helium",
-          "score": 61.3,
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 42,
           "breakdown": {
-            "quality": 64.6,
-            "costPerTask": 3.8,
-            "responseTimeSeconds": 29.8,
-            "intelligenceIndex": 55,
-            "engineeringIndex": 60,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 42.7,
+            "costPerTask": 1.33,
+            "responseTimeSeconds": 49.9,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 36,
+            "financeAndAccountingIndex": 43,
+            "strategyAndOpsIndex": 42
           },
-          "priceBlendedPer1M": 6
+          "priceBlendedPer1M": 0.4
         }
       ],
       "cursor": [
         {
           "provider": "cursor",
-          "model": "Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 66.9,
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 48,
           "breakdown": {
-            "quality": 68.3,
-            "costPerTask": 2.2,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
+            "quality": 46.4,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
           },
-          "priceBlendedPer1M": 16
+          "priceBlendedPer1M": 0.975
         },
         {
           "provider": "cursor",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 63.3,
+          "model": "Amazon Ergo",
+          "effort": null,
+          "aaSlug": "amazon-ergo",
+          "score": 47.4,
           "breakdown": {
-            "quality": 63.6,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 49.1,
+            "costPerTask": 2.365,
+            "responseTimeSeconds": 19,
+            "intelligenceIndex": 35,
+            "engineeringIndex": 39,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 54
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 2.75
         },
         {
           "provider": "cursor",
-          "model": "Gemini Helium",
+          "model": "Claude Haiku 5.5",
           "effort": "Xhigh",
-          "aaSlug": "gemini-helium",
-          "score": 61.3,
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 42,
           "breakdown": {
-            "quality": 64.6,
-            "costPerTask": 3.8,
-            "responseTimeSeconds": 29.8,
-            "intelligenceIndex": 55,
-            "engineeringIndex": 60,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 42.7,
+            "costPerTask": 1.33,
+            "responseTimeSeconds": 49.9,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 36,
+            "financeAndAccountingIndex": 43,
+            "strategyAndOpsIndex": 42
           },
-          "priceBlendedPer1M": 6
+          "priceBlendedPer1M": 0.4
         }
       ],
       "copilot": [
         {
           "provider": "copilot",
-          "model": "Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 66.9,
-          "breakdown": {
-            "quality": 68.3,
-            "costPerTask": 2.2,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
-          },
-          "priceBlendedPer1M": 16
-        },
-        {
-          "provider": "copilot",
-          "model": "Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 63.3,
-          "breakdown": {
-            "quality": 63.6,
-            "costPerTask": 1.42,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
-          },
-          "priceBlendedPer1M": 8
-        },
-        {
-          "provider": "copilot",
-          "model": "Gemini Helium",
+          "model": "Claude Haiku 5.5",
           "effort": "Xhigh",
-          "aaSlug": "gemini-helium",
-          "score": 61.3,
+          "aaSlug": "claude-haiku-5-5-xhigh",
+          "score": 42,
           "breakdown": {
-            "quality": 64.6,
-            "costPerTask": 3.8,
-            "responseTimeSeconds": 29.8,
-            "intelligenceIndex": 55,
-            "engineeringIndex": 60,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 42.7,
+            "costPerTask": 1.33,
+            "responseTimeSeconds": 49.9,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 36,
+            "financeAndAccountingIndex": 43,
+            "strategyAndOpsIndex": 42
           },
-          "priceBlendedPer1M": 6
+          "priceBlendedPer1M": 0.4
+        },
+        {
+          "provider": "copilot",
+          "model": "GPT-6 Luna",
+          "effort": "Max",
+          "aaSlug": "gpt-6-luna",
+          "score": 40.6,
+          "breakdown": {
+            "quality": 36.8,
+            "costPerTask": 0.27,
+            "responseTimeSeconds": 56.5,
+            "intelligenceIndex": 24,
+            "engineeringIndex": 29,
+            "financeAndAccountingIndex": 35,
+            "strategyAndOpsIndex": 41
+          },
+          "priceBlendedPer1M": 0.4
         }
       ],
       "clinepass": [
@@ -1535,73 +1875,179 @@
         },
         {
           "provider": "clinepass",
-          "model": "Kimi K3.1 Pro",
-          "effort": "Max",
-          "aaSlug": "kimi-k3-1-pro",
-          "score": 50,
+          "model": "MiMo V2.6 Pro",
+          "effort": null,
+          "aaSlug": "mimo-v2-6-pro",
+          "score": 45.1,
           "breakdown": {
-            "quality": 55.2,
-            "costPerTask": 4.55,
-            "responseTimeSeconds": 186.1,
-            "intelligenceIndex": 43,
-            "engineeringIndex": 47,
-            "financeAndAccountingIndex": 54,
-            "strategyAndOpsIndex": 58
+            "quality": 41.8,
+            "costPerTask": 0.3205,
+            "responseTimeSeconds": 55.8,
+            "intelligenceIndex": 27,
+            "engineeringIndex": 31,
+            "financeAndAccountingIndex": 40,
+            "strategyAndOpsIndex": 46
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.761
         }
       ],
       "openrouter": [
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Opus 5.6",
-          "effort": "High",
-          "aaSlug": "claude-opus-5-6-high",
-          "score": 68.9,
+          "model": "Mistral: Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 54.9,
           "breakdown": {
-            "quality": 68.3,
-            "costPerTask": 1.1,
-            "responseTimeSeconds": 18.6,
-            "intelligenceIndex": 61,
-            "engineeringIndex": 66,
-            "financeAndAccountingIndex": 68,
-            "strategyAndOpsIndex": 69
+            "quality": 52.1,
+            "costPerTask": 0.388,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
           },
-          "priceBlendedPer1M": 8
+          "priceBlendedPer1M": 0.201
         },
         {
           "provider": "openrouter",
-          "model": "Anthropic: Claude Sonnet 5.6",
-          "effort": "High",
-          "aaSlug": "claude-sonnet-5-6-high",
-          "score": 65.3,
+          "model": "Mistral: Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 54.7,
           "breakdown": {
-            "quality": 63.6,
-            "costPerTask": 0.71,
-            "responseTimeSeconds": 21,
-            "intelligenceIndex": 54,
-            "engineeringIndex": 59,
-            "financeAndAccountingIndex": 63,
-            "strategyAndOpsIndex": 65
+            "quality": 50.2,
+            "costPerTask": 0.2291,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
           },
-          "priceBlendedPer1M": 4
+          "priceBlendedPer1M": 0.1
         },
         {
           "provider": "openrouter",
-          "model": "Google: Gemini Helium",
-          "effort": "Xhigh",
-          "aaSlug": "gemini-helium",
-          "score": 63.3,
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 53.8,
           "breakdown": {
-            "quality": 64.6,
-            "costPerTask": 1.9,
-            "responseTimeSeconds": 29.8,
-            "intelligenceIndex": 55,
-            "engineeringIndex": 60,
-            "financeAndAccountingIndex": 64,
-            "strategyAndOpsIndex": 66
+            "quality": 49.4,
+            "costPerTask": 0.096,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
           },
-          "priceBlendedPer1M": 3
+          "priceBlendedPer1M": 0.08
+        }
+      ],
+      "radius": [
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 54.3,
+          "breakdown": {
+            "quality": 50.2,
+            "costPerTask": 0.2864,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.126
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 54.3,
+          "breakdown": {
+            "quality": 52.1,
+            "costPerTask": 0.485,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "radius",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash",
+          "score": 51.3,
+          "breakdown": {
+            "quality": 49.4,
+            "costPerTask": 0.585,
+            "responseTimeSeconds": 34.6,
+            "intelligenceIndex": 40,
+            "engineeringIndex": 42,
+            "financeAndAccountingIndex": 47,
+            "strategyAndOpsIndex": 55
+          },
+          "priceBlendedPer1M": 0.487
+        }
+      ],
+      "mistral-vibe": [
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Nano",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-nano",
+          "score": 52.3,
+          "breakdown": {
+            "quality": 50.2,
+            "costPerTask": 0.5729,
+            "responseTimeSeconds": 28.3,
+            "intelligenceIndex": 34,
+            "engineeringIndex": 38,
+            "financeAndAccountingIndex": 49,
+            "strategyAndOpsIndex": 53
+          },
+          "priceBlendedPer1M": 0.251
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "Mistral 5 Flash",
+          "effort": "Max",
+          "aaSlug": "mistral-5-0-flash",
+          "score": 52.3,
+          "breakdown": {
+            "quality": 52.1,
+            "costPerTask": 0.97,
+            "responseTimeSeconds": 54.5,
+            "intelligenceIndex": 37,
+            "engineeringIndex": 40,
+            "financeAndAccountingIndex": 50,
+            "strategyAndOpsIndex": 57
+          },
+          "priceBlendedPer1M": 0.502
+        },
+        {
+          "provider": "mistral-vibe",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "effort": "Max",
+          "aaSlug": "deepseek-v4-1-flash-1017",
+          "score": 48,
+          "breakdown": {
+            "quality": 46.4,
+            "costPerTask": 0.69,
+            "responseTimeSeconds": 28.7,
+            "intelligenceIndex": 31,
+            "engineeringIndex": 35,
+            "financeAndAccountingIndex": 44,
+            "strategyAndOpsIndex": 52
+          },
+          "priceBlendedPer1M": 0.975
         }
       ]
     }
