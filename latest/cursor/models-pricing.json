@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://cursor.com/docs/models-and-pricing.md",
-  "fetchedAt": "2026-12-18T11:21:32.779Z",
+  "fetchedAt": "2026-12-24T09:09:29.544Z",
   "notes": "Auto-generated from the Cursor models-and-pricing docs page (markdown). Cursor is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Cursor, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
   "models": [
     {
@@ -108,7 +108,23 @@
       "priceOutput": 20
     },
     {
+      "model": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "priceInput": 4,
+      "priceCacheWrite": 5,
+      "priceCacheRead": 0.2,
+      "priceOutput": 20
+    },
+    {
       "model": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "priceInput": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheRead": 0.1,
+      "priceOutput": 10
+    },
+    {
+      "model": "Claude Sonnet 5.6",
       "provider": "Anthropic",
       "priceInput": 2,
       "priceCacheWrite": 2.5,
@@ -162,6 +178,14 @@
       "priceCacheWrite": null,
       "priceCacheRead": 0.15,
       "priceOutput": 15
+    },
+    {
+      "model": "Gemini Helium",
+      "provider": "Google",
+      "priceInput": 1.5,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.075,
+      "priceOutput": 7.5
     },
     {
       "model": "GPT-6 Astra",
@@ -234,6 +258,14 @@
       "priceCacheWrite": null,
       "priceCacheRead": 0.2,
       "priceOutput": 20
+    },
+    {
+      "model": "Amazon Ergo",
+      "provider": "Amazon",
+      "priceInput": 1.1,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.033,
+      "priceOutput": 3.3
     },
     {
       "model": "Claude 4 Sonnet",

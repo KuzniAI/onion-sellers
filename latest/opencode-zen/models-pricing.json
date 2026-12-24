@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-18T11:21:32.588Z",
+  "fetchedAt": "2026-12-24T09:09:29.191Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -660,7 +660,7 @@
       "notes": "batch enabled: 0.5x text, 0.5x audio; Audio input $1.5 per 1M tokens"
     },
     {
-      "model": "Hy4 flash Free",
+      "model": "Hy4.1 flash Free",
       "priceInput": 0,
       "priceOutput": 0,
       "priceCachedRead": 0,
@@ -712,13 +712,6 @@
       "priceOutput": 10,
       "priceCachedRead": 0.2,
       "priceCachedWrite": 2
-    },
-    {
-      "model": "SubQ Savant 1.4 Free",
-      "priceInput": 0,
-      "priceOutput": 0,
-      "priceCachedRead": 0,
-      "priceCachedWrite": null
     },
     {
       "model": "DeepSeek V4.1 Flash 1214 Ultra Fast",
@@ -777,6 +770,72 @@
       "priceOutput": 2.4,
       "priceCachedRead": 0.012,
       "priceCachedWrite": null
+    },
+    {
+      "model": "Gemini Helium",
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.075,
+      "priceCachedWrite": null,
+      "notes": "batch enabled: 0.5x text, 0.5x audio; Audio input $1.5 per 1M tokens"
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "priceInput": 0.07,
+      "priceOutput": 0.35,
+      "priceCachedRead": 0.002,
+      "priceCachedWrite": null
+    },
+    {
+      "model": "GLM-5.3 Fast",
+      "priceInput": 2.8,
+      "priceOutput": 8.8,
+      "priceCachedRead": 0.52,
+      "priceCachedWrite": null
+    },
+    {
+      "model": "Kimi K3.1 Pro Fast",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.4,
+      "priceCachedWrite": 4
+    },
+    {
+      "model": "MiniMax M3.1 Flash",
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.015,
+      "priceCachedWrite": 0.15
+    },
+    {
+      "model": "Hy4",
+      "priceInput": 0.834,
+      "priceOutput": 2.501,
+      "priceCachedRead": 0.042,
+      "priceCachedWrite": null
+    },
+    {
+      "model": "Nemotron 3.5 Super VL",
+      "priceInput": 0.15,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.02,
+      "priceCachedWrite": null
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.2,
+      "priceCachedWrite": 5,
+      "notes": "batch enabled: 0.5x text"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.1,
+      "priceCachedWrite": 2.5,
+      "notes": "batch enabled: 0.5x text"
     }
   ]
 }
