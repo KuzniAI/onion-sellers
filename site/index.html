@@ -282,6 +282,8 @@
         $/task is what one Intelligence Index task would cost at the provider's prices, so it counts
         how many tokens a model spends; Time is seconds until a 500-token answer is complete,
         thinking included; $/1M is the blended per-token price (3 output tokens per input token).
+        Frontier models (Artificial Analysis list price at or above
+        <span id="frontier-cutoff">$4</span>/1M blended) are cut off across all categories.
       </p>
     </header>
 
@@ -362,10 +364,20 @@
             ? `<span><time datetime="${esc(fetchedAt)}">${esc(fmtDate(fetchedAt))}</time>${staleBadge(fetchedAt)}</span>`
             : "<span>unavailable</span>") +
           "</li>";
+        const cutoffNote =
+          recs.frontierPriceCutoffPer1M != null
+            ? ` <span class="note">under $${num(recs.frontierPriceCutoffPer1M, 2)}/1M AA list</span>`
+            : "";
+        if (recs.frontierPriceCutoffPer1M != null) {
+          document.getElementById("frontier-cutoff").textContent =
+            `$${num(recs.frontierPriceCutoffPer1M, 2)}`;
+        }
         const aaVersion =
           (aaData?.intelligenceIndexVersion != null
             ? ` <span class="note">Intelligence Index v${esc(aaData.intelligenceIndexVersion)}</span>`
-            : "") + ` <span class="note">${num(recs.candidatesConsidered, 0)} models scored</span>`;
+            : "") +
+          ` <span class="note">${num(recs.candidatesConsidered, 0)} models scored</span>` +
+          cutoffNote;
         const items = [
           source(
             "Artificial Analysis",

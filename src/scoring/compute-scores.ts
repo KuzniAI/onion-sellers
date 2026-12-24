@@ -8,7 +8,7 @@ import { pricingSources } from "../pricing/sources.ts";
 // A PricingSource id, e.g. "copilot".
 export type Provider = string;
 
-interface Candidate {
+export interface Candidate {
   provider: Provider;
   model: string;
   priceInput: number;
@@ -73,12 +73,14 @@ interface CategoryConfig {
   pointsPerTimeDoubling: number;
 }
 
-interface CategoriesConfig {
+export interface CategoriesConfig {
   topNPerProvider: number;
   expectedIntelligenceIndexVersion: number;
   // "Cheap enough" and "fast enough": below these, no further credit is earned.
   costFloorPerTask: number;
   responseTimeFloorSeconds: number;
+  // Exclude frontier models whose AA list blended $/1M is at or above this cutoff.
+  frontierPriceCutoffPer1M: number;
   categories: Record<string, CategoryConfig>;
 }
 
@@ -107,7 +109,7 @@ interface ScoredCandidate {
 }
 
 // One Artificial Analysis effort variant of a provider model, with every scoring input.
-interface Variant {
+export interface Variant {
   provider: Provider;
   model: string;
   effort: string | null;
@@ -116,6 +118,7 @@ interface Variant {
   costPerTask: number;
   responseTimeSeconds: number;
   priceBlendedPer1M: number;
+  aaPriceBlendedPer1M: number;
 }
 
 // Output tokens per 1 input token used to blend prices (typical agentic coding workload).
@@ -214,14 +217,18 @@ export async function loadCandidates(): Promise<Candidate[]> {
 // Fails loudly on config that no longer matches the data or the formula, instead of
 // publishing rankings where a configured metric silently scores nothing (which happened
 // when AA dropped the Coding and Agentic indexes).
-function validateConfig(config: CategoriesConfig, aaVersion: unknown): void {
+export function validateConfig(config: CategoriesConfig, aaVersion: unknown): void {
   if (aaVersion !== config.expectedIntelligenceIndexVersion) {
     throw new Error(
       `Artificial Analysis reports Intelligence Index version ${String(aaVersion)}, but config/categories.json expects ${config.expectedIntelligenceIndexVersion}. ` +
         "Check the API docs for changed or removed fields, adjust scoring, then update expectedIntelligenceIndexVersion.",
     );
   }
-  for (const key of ["costFloorPerTask", "responseTimeFloorSeconds"] as const) {
+  for (const key of [
+    "costFloorPerTask",
+    "responseTimeFloorSeconds",
+    "frontierPriceCutoffPer1M",
+  ] as const) {
     if (!(config[key] > 0)) {
       throw new Error(`config/categories.json: ${key} must be a positive number.`);
     }
@@ -263,7 +270,7 @@ function effortVariants(mapped: AaModel, aaModels: AaModel[]): AaModel[] {
 
 // Builds a scorable variant, or returns the names of the inputs it lacks. Every scored
 // variant needs all inputs; nothing is estimated or zero-filled.
-function buildVariant(candidate: Candidate, aa: AaModel): Variant | string[] {
+export function buildVariant(candidate: Candidate, aa: AaModel): Variant | string[] {
   const quality = Object.fromEntries(
     QUALITY_METRICS.map((m) => [m, aa.evaluations[QUALITY_FIELDS[m]] ?? null]),
   ) as Record<QualityMetric, number | null>;
@@ -296,7 +303,15 @@ function buildVariant(candidate: Candidate, aa: AaModel): Variant | string[] {
     costPerTask: (aaCostPerTask! * providerBlended) / aaBlended,
     responseTimeSeconds: timeToAnswer! + RESPONSE_TOKENS / tokensPerSecond!,
     priceBlendedPer1M: providerBlended,
+    aaPriceBlendedPer1M: aaBlended,
   };
+}
+
+export function isWithinFrontierCutoff(
+  variant: Pick<Variant, "aaPriceBlendedPer1M">,
+  frontierPriceCutoffPer1M: number,
+): boolean {
+  return variant.aaPriceBlendedPer1M < frontierPriceCutoffPer1M;
 }
 
 const round = (value: number, digits: number) => Math.round(value * 10 ** digits) / 10 ** digits;
@@ -401,7 +416,17 @@ export async function computeScores(): Promise<void> {
       console.warn(`Skipping ${label} ("${map.aaSlug}"): no ${missing.join(", ")}.`);
       continue;
     }
-    variants.push(...scorable);
+    const withinBudget = scorable.filter((v) =>
+      isWithinFrontierCutoff(v, config.frontierPriceCutoffPer1M),
+    );
+    if (withinBudget.length === 0) {
+      const aaPrice = Math.min(...scorable.map((v) => v.aaPriceBlendedPer1M));
+      console.warn(
+        `Skipping ${label}: frontier cutoff (AA blended $${round(aaPrice, 2)}/1M >= $${config.frontierPriceCutoffPer1M}/1M).`,
+      );
+      continue;
+    }
+    variants.push(...withinBudget);
     modelsScored += 1;
   }
 
@@ -441,6 +466,7 @@ export async function computeScores(): Promise<void> {
       {
         generatedAt: new Date().toISOString(),
         topNPerProvider: config.topNPerProvider,
+        frontierPriceCutoffPer1M: config.frontierPriceCutoffPer1M,
         candidatesConsidered: modelsScored,
         variantsConsidered: variants.length,
         intelligenceIndexVersion: aaData.intelligenceIndexVersion,
