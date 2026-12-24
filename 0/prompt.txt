@@ -1,0 +1,5 @@
+Rename Cursor to Grok Build. Do not waste time for files, directories, data branches. Update names on UI and source url to https://docs.grok.com/build/agents-window/models-and-pricing.md
+
+---
+
+commit this
