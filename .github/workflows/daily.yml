@@ -25,7 +25,7 @@ jobs:
     outputs:
       data_changed: ${{ steps.snapshot.outputs.data_changed }}
     env:
-      PROVIDERS: opencode-go opencode-zen cursor copilot clinepass openrouter radius
+      PROVIDERS: opencode-go opencode-zen cursor copilot clinepass openrouter radius mistral-vibe
     steps:
       - uses: actions/checkout@v7
         with:

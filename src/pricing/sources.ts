@@ -1,6 +1,7 @@
 import { clinePassSource } from "../clinepass/source.ts";
 import { copilotSource } from "../copilot/source.ts";
 import { cursorSource } from "../cursor/source.ts";
+import { mistralVibeSource } from "../mistral-vibe/source.ts";
 import { openCodeGoSource } from "../opencode-go/source.ts";
 import { openCodeZenSource } from "../opencode-zen/source.ts";
 import { openRouterSource } from "../openrouter/source.ts";
@@ -16,4 +17,5 @@ export const pricingSources: PricingSource<unknown>[] = [
   clinePassSource,
   openRouterSource,
   radiusSource,
+  mistralVibeSource,
 ];

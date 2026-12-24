@@ -11,6 +11,7 @@ Pricing comes from machine-readable sources, in this order:
 5. ClinePass https://docs.cline.bot/getting-started/clinepass.md (markdown)
 6. OpenRouter https://openrouter.ai/api/v1/models (JSON)
 7. Radius https://radius.earendil.com/v1/model-pricing (JSON)
+8. Mistral Vibe https://docs.mistral.ai/inference/pricing.md (markdown)
 
 ## Model mapping
 

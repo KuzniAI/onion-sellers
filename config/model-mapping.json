@@ -874,5 +874,18 @@
   { "provider": "radius", "providerModel": "Mistral 5 Flash", "aaSlug": "mistral-5-0-flash" },
   { "provider": "radius", "providerModel": "Mistral 5 Nano", "aaSlug": "mistral-5-0-nano" },
   { "provider": "radius", "providerModel": "Mistral Large 4", "aaSlug": "mistral-large-4" },
-  { "provider": "radius", "providerModel": "(Free) Flint", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
+  { "provider": "radius", "providerModel": "(Free) Flint", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+
+  { "provider": "mistral-vibe", "providerModel": "GLM 5.3 Flash", "aaSlug": "glm-5-3-flash" },
+  { "provider": "mistral-vibe", "providerModel": "DeepSeek V4.1 Flash 1017", "aaSlug": "deepseek-v4-1-flash-1017" },
+  { "provider": "mistral-vibe", "providerModel": "GLM 5.3", "aaSlug": "glm-5-3" },
+  { "provider": "mistral-vibe", "providerModel": "Mistral Small 4", "aaSlug": "mistral-small-4" },
+  { "provider": "mistral-vibe", "providerModel": "Mistral Large 4", "aaSlug": "mistral-large-4" },
+  { "provider": "mistral-vibe", "providerModel": "Ministral 3", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "mistral-vibe", "providerModel": "Mistral 5 Nano", "aaSlug": "mistral-5-0-nano" },
+  { "provider": "mistral-vibe", "providerModel": "Mistral 5 Flash", "aaSlug": "mistral-5-0-flash" },
+  { "provider": "mistral-vibe", "providerModel": "GLM-5.4", "aaSlug": "glm-5-4" },
+  { "provider": "mistral-vibe", "providerModel": "Mistral 7B", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "mistral-vibe", "providerModel": "Magistral Small", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "mistral-vibe", "providerModel": "Magistral Medium", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." }
 ]
