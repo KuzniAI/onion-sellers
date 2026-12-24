@@ -1,0 +1,1 @@
+I would like to cut off frontier models from the results. Take a look at results themselves - they will always win because they are thr frontier and they will always be a few orders of magnitude more expensive
