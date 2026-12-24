@@ -1,0 +1,11 @@
+There is a problem with new AA Scoring and I have this error 
+```
+Error: Artificial Analysis reports Intelligence Index version 5.1, but config/categories.json expects 5. Check the API docs for changed or removed fields, adjust scoring, then update expectedIntelligenceIndexVersion.
+    at validateConfig (file:///home/runner/work/onion-sellers/onion-sellers/src/scoring/compute-scores.ts:219:11)
+    at computeScores (file:///home/runner/work/onion-sellers/onion-sellers/src/scoring/compute-scores.ts:351:3)
+    at async file:///home/runner/work/onion-sellers/onion-sellers/src/index.ts:37:3
+```
+
+---
+
+commit and push those changes
