@@ -80,12 +80,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v7
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version: 26
-          cache: npm
-
-      - run: npm ci
+          node-version: "26"
+          cache: true
 
       - name: Rewrite parser with Pi
         env:
@@ -98,9 +96,9 @@ jobs:
           FORCE: ${{ inputs.force && '--force' || '' }}
         run: npm run repair -- "$SOURCE" $FORCE
 
-      # Pi only runs lint and format; make sure the rewrite also type-checks.
-      - run: npm run typecheck
-      - run: npm run lint
+      # Verify formatting, linting, type checking, and tests after Pi's rewrite.
+      - run: vp check
+      - run: vp test
 
       # Keep the source ID inside each archive so extraction has the same layout
       # for one or many successful matrix jobs.

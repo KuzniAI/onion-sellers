@@ -25,7 +25,8 @@ function truncate(text: string, max: number): string {
 function describeToolArgs(args: unknown): string {
   const a = (args ?? {}) as Record<string, unknown>;
   const target = a.path ?? a.file_path ?? a.pattern ?? a.command ?? "";
-  return truncate(String(target).replace(/\s+/g, " ").trim(), 120);
+  const text = typeof target === "string" ? target : (JSON.stringify(target) ?? "");
+  return truncate(text.replace(/\s+/g, " ").trim(), 120);
 }
 
 function errorMessage(error: unknown): string {
@@ -239,7 +240,7 @@ function initialPrompt<Row>(source: PricingSource<Row>, sourcePath: string, erro
     "- Throw a descriptive Error when an expected table is missing or no rows are found; never return partial data.",
     "- The project runs TypeScript directly on Node with type stripping (see AGENTS.md): no enums, namespaces or parameter properties, and import local files with the .ts extension.",
     `- Verify against the saved page: node --input-type=module -e "import { readFileSync } from 'node:fs'; import { ${source.parseExport} } from './${parser}'; console.log(JSON.stringify(${source.parseExport}(readFileSync('${page}', 'utf8')), null, 2))"`,
-    "- Then run `npm run lint` and `npm run format` and fix anything they report.",
+    "- Then run `vp check --fix` and fix anything it reports.",
     "- Do not run `npm start` or any other part of the pipeline; the pipeline re-checks the parser itself when you finish.",
     "",
     "Finish with a short summary of the tables you parsed.",
@@ -249,6 +250,6 @@ function initialPrompt<Row>(source: PricingSource<Row>, sourcePath: string, erro
 function retryPrompt<Row>(source: PricingSource<Row>, sourcePath: string, error: string): string {
   return [
     `The pipeline re-imported ${relative(source.parserPath)} and ${source.parseExport}() still fails validation: ${error}`,
-    `Fix the parser, verify it again against ${relative(sourcePath)}, and re-run \`npm run lint\` and \`npm run format\`. Do not run \`npm start\`.`,
+    `Fix the parser, verify it again against ${relative(sourcePath)}, and re-run \`vp check --fix\`. Do not run \`npm start\`.`,
   ].join("\n");
 }
