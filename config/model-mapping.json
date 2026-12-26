@@ -831,6 +831,7 @@
   { "provider": "openrouter", "providerModel": "Google: Gemini Helium Latest", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
   { "provider": "openrouter", "providerModel": "Google: Gemini Helium", "aaSlug": "gemini-helium" },
   { "provider": "openrouter", "providerModel": "Nex AGI: Nex-IC", "aaSlug": null, "note": "Auto: no Artificial Analysis match found; set aaSlug by hand if one exists." },
+  { "provider": "openrouter", "providerModel": "MoonshotAI: Kimi K3.2 Flash", "aaSlug": "kimi-k3-2-flash" },
 
   { "provider": "radius", "providerModel": "Claude Fable 5", "aaSlug": "claude-fable-5" },
   { "provider": "radius", "providerModel": "Claude Fable 5.1", "aaSlug": "claude-fable-5-1" },
