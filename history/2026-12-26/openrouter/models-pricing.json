@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-26T00:05:03.688Z",
+  "fetchedAt": "2026-12-26T11:42:37.417Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -17,6 +17,14 @@
       "priceInput": 0.035,
       "priceOutput": 0.1405,
       "priceCachedRead": 0.0015,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "tencent/hy4.1-flash:tee",
+      "model": "Tencent: Hy4.1 flash (TEE)",
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
     {
@@ -178,8 +186,8 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "priceInput": 0.03,
-      "priceOutput": 0.176,
+      "priceInput": 0.026,
+      "priceOutput": 0.151,
       "priceCachedRead": 0.001,
       "priceCachedWrite": null
     },
@@ -807,17 +815,17 @@
     {
       "modelId": "minimax/minimax-m3.1-flash",
       "model": "MiniMax: MiniMax M3.1 Flash",
-      "priceInput": 0.075,
-      "priceOutput": 0.3,
-      "priceCachedRead": 0.0075,
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "priceInput": 0.04,
-      "priceOutput": 0.3,
-      "priceCachedRead": 0.0111,
+      "priceInput": 0.045,
+      "priceOutput": 0.25,
+      "priceCachedRead": 0.0025,
       "priceCachedWrite": null
     },
     {
@@ -2469,9 +2477,9 @@
     {
       "modelId": "google/gemma-4-31b-it",
       "model": "Google: Gemma 4 31B",
-      "priceInput": 0.089,
-      "priceOutput": 0.148,
-      "priceCachedRead": 0.044,
+      "priceInput": 0.069,
+      "priceOutput": 0.116,
+      "priceCachedRead": 0.034,
       "priceCachedWrite": null
     },
     {
