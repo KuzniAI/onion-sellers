@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-26T11:42:37.417Z",
+  "fetchedAt": "2026-12-27T11:49:57.128Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -22,9 +22,9 @@
     {
       "modelId": "tencent/hy4.1-flash:tee",
       "model": "Tencent: Hy4.1 flash (TEE)",
-      "priceInput": 0.15,
-      "priceOutput": 0.6,
-      "priceCachedRead": 0.015,
+      "priceInput": 0.6,
+      "priceOutput": 2.4,
+      "priceCachedRead": 0.06,
       "priceCachedWrite": null
     },
     {
@@ -98,9 +98,17 @@
     {
       "modelId": "meta/muse-glimmer-1.5",
       "model": "Meta: Muse Glimmer 1.5",
+      "priceInput": 0.29,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.039,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "meta/muse-glimmer-1.5:tee",
+      "model": "Meta: Muse Glimmer 1.5 (TEE)",
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "priceCachedRead": 0.04,
+      "priceCachedRead": 0.039,
       "priceCachedWrite": null
     },
     {
@@ -186,8 +194,8 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "priceInput": 0.026,
-      "priceOutput": 0.151,
+      "priceInput": 0.02,
+      "priceOutput": 0.115,
       "priceCachedRead": 0.001,
       "priceCachedWrite": null
     },
@@ -314,9 +322,9 @@
     {
       "modelId": "amazon/ergo-1.0:tee",
       "model": "Amazon Ergo (TEE)",
-      "priceInput": 0.85,
-      "priceOutput": 2.65,
-      "priceCachedRead": 0.028475,
+      "priceInput": 1.6,
+      "priceOutput": 5.05,
+      "priceCachedRead": 0.0544,
       "priceCachedWrite": null
     },
     {
@@ -354,9 +362,9 @@
     {
       "modelId": "~moonshotai/kimi-pro-latest:tee",
       "model": "MoonshotAI: Kimi Pro Latest (TEE)",
-      "priceInput": 4,
-      "priceOutput": 20,
-      "priceCachedRead": 0.4,
+      "priceInput": 2.7,
+      "priceOutput": 13.5,
+      "priceCachedRead": 0.27,
       "priceCachedWrite": null
     },
     {
@@ -807,9 +815,9 @@
     {
       "modelId": "moonshotai/kimi-k3.1-pro:tee",
       "model": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-      "priceInput": 4,
-      "priceOutput": 20,
-      "priceCachedRead": 0.4,
+      "priceInput": 2.7,
+      "priceOutput": 13.5,
+      "priceCachedRead": 0.27,
       "priceCachedWrite": null
     },
     {
@@ -823,9 +831,9 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "priceInput": 0.045,
-      "priceOutput": 0.25,
-      "priceCachedRead": 0.0025,
+      "priceInput": 0.04,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0.0111,
       "priceCachedWrite": null
     },
     {
@@ -839,9 +847,9 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-      "priceInput": 0.21,
-      "priceOutput": 1.1,
-      "priceCachedRead": 0.0021,
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.006,
       "priceCachedWrite": null
     },
     {
@@ -1583,9 +1591,9 @@
     {
       "modelId": "qwen/qwen3.8-27b",
       "model": "Qwen: Qwen3.8 27B",
-      "priceInput": 0.06,
-      "priceOutput": 1.96,
-      "priceCachedRead": 0.059,
+      "priceInput": 0.04,
+      "priceOutput": 2.3,
+      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {
@@ -1828,14 +1836,6 @@
       "priceInput": 2.28,
       "priceOutput": 11.4,
       "priceCachedRead": 0.228,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "moonshotai/kimi-k3:tee",
-      "model": "MoonshotAI: Kimi K3 (TEE)",
-      "priceInput": 2.3,
-      "priceOutput": 12,
-      "priceCachedRead": 0.17411,
       "priceCachedWrite": null
     },
     {
@@ -2279,14 +2279,6 @@
       "priceCachedWrite": null
     },
     {
-      "modelId": "~moonshotai/kimi-latest:tee",
-      "model": "MoonshotAI: Kimi Latest (TEE)",
-      "priceInput": 2.3,
-      "priceOutput": 12,
-      "priceCachedRead": 0.17411,
-      "priceCachedWrite": null
-    },
-    {
       "modelId": "~google/gemini-flash-latest",
       "model": "Google: Gemini Flash Latest",
       "priceInput": 1.5,
@@ -2437,17 +2429,17 @@
     {
       "modelId": "z-ai/glm-5.1",
       "model": "Z.ai: GLM 5.1",
-      "priceInput": 0.966,
-      "priceOutput": 3.036,
-      "priceCachedRead": 0.1794,
+      "priceInput": 1.95,
+      "priceOutput": 6.2,
+      "priceCachedRead": 0.312,
       "priceCachedWrite": null
     },
     {
       "modelId": "z-ai/glm-5.1:tee",
       "model": "Z.ai: GLM 5.1 (TEE)",
-      "priceInput": 1.25,
-      "priceOutput": 4,
-      "priceCachedRead": 0.2,
+      "priceInput": 1.95,
+      "priceOutput": 6.2,
+      "priceCachedRead": 0.312,
       "priceCachedWrite": null
     },
     {
@@ -2493,9 +2485,9 @@
     {
       "modelId": "google/gemma-4-31b-it:tee",
       "model": "Google: Gemma 4 31B (TEE)",
-      "priceInput": 0.096,
-      "priceOutput": 0.296,
-      "priceCachedRead": 0.05664,
+      "priceInput": 0.095,
+      "priceOutput": 0.29,
+      "priceCachedRead": 0.05605,
       "priceCachedWrite": null
     },
     {
@@ -2847,6 +2839,14 @@
       "priceCachedWrite": null
     },
     {
+      "modelId": "qwen/qwen3-coder-next:tee",
+      "model": "Qwen: Qwen3 Coder Next (TEE)",
+      "priceInput": 0.11,
+      "priceOutput": 0.8,
+      "priceCachedRead": 0.0495,
+      "priceCachedWrite": null
+    },
+    {
       "modelId": "moonshotai/kimi-k2.5",
       "model": "MoonshotAI: Kimi K2.5",
       "priceInput": 0.6,
@@ -3027,7 +3027,7 @@
       "model": "Mistral: Mistral Large 3 2512",
       "priceInput": 0.5,
       "priceOutput": 1.5,
-      "priceCachedRead": 0.05,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {
@@ -3044,6 +3044,14 @@
       "priceInput": 0.26,
       "priceOutput": 0.38,
       "priceCachedRead": 0.13,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "deepseek/deepseek-v3.2:tee",
+      "model": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "priceInput": 1.42,
+      "priceOutput": 4.7,
+      "priceCachedRead": 0.2982,
       "priceCachedWrite": null
     },
     {
@@ -3171,6 +3179,14 @@
       "priceCachedWrite": null
     },
     {
+      "modelId": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "model": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "priceInput": 0.17,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.085,
+      "priceCachedWrite": null
+    },
+    {
       "modelId": "z-ai/glm-4.6",
       "model": "Z.ai: GLM 4.6",
       "priceInput": 0.5,
@@ -3292,6 +3308,14 @@
       "priceCachedWrite": null
     },
     {
+      "modelId": "openai/gpt-oss-120b:tee",
+      "model": "OpenAI: gpt-oss-120b (TEE)",
+      "priceInput": 0.12,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.042,
+      "priceCachedWrite": null
+    },
+    {
       "modelId": "openai/gpt-oss-20b",
       "model": "OpenAI: gpt-oss-20b",
       "priceInput": 0.03,
@@ -3352,9 +3376,17 @@
     {
       "modelId": "qwen/qwen3-30b-a3b-instruct-2507",
       "model": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "priceInput": 0.1,
+      "priceInput": 0.09,
       "priceOutput": 0.3,
-      "priceCachedRead": 0.1,
+      "priceCachedRead": null,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "model": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "priceInput": 0.1,
+      "priceOutput": 0.32,
+      "priceCachedRead": 0.05,
       "priceCachedWrite": null
     },
     {
@@ -3601,8 +3633,8 @@
       "modelId": "google/gemma-3-27b-it",
       "model": "Google: Gemma 3 27B",
       "priceInput": 0.08,
-      "priceOutput": 0.16,
-      "priceCachedRead": null,
+      "priceOutput": 0.45,
+      "priceCachedRead": 0.04,
       "priceCachedWrite": null
     },
     {
@@ -3827,6 +3859,14 @@
       "priceInput": 0.029,
       "priceOutput": 0.03,
       "priceCachedRead": null,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "mistralai/mistral-nemo:tee",
+      "model": "Mistral: Mistral Nemo (TEE)",
+      "priceInput": 0.03,
+      "priceOutput": 0.03,
+      "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
     {
