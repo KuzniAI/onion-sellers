@@ -155,7 +155,29 @@
         color: #ffdfaa;
       }
       .pick strong {
-        font: 700 34px Georgia;
+        font: 700 24px Georgia;
+        white-space: nowrap;
+      }
+      .pick section {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .pick .flex {
+        gap: 4px 12px;
+      }
+      .pick .flex b {
+        flex: 1;
+      }
+      .pick strong span {
+        font: 600 13px system-ui;
+      }
+      .score-guide {
+        margin-top: 9px;
+        font-size: 13px;
+        color: var(--dim);
+      }
+      .score-guide p {
+        margin: 4px 0;
       }
       .tools {
         margin: 20px 0 10px;
@@ -198,7 +220,7 @@
         font-weight: 400;
       }
       .score {
-        font-size: 20px;
+        font-size: 17px;
         font-weight: 600;
       }
       .gap {
@@ -400,7 +422,7 @@
           border-top: 1px solid #fff5;
         }
         .pick strong {
-          font-size: 25px;
+          font-size: 21px;
         }
         .pick h2 {
           font-size: 20px;
@@ -466,9 +488,10 @@
           Score starts with weighted Artificial Analysis quality. Each doubling above $1 per task or
           60 seconds costs points. Halving earns points down to the configured floors. Ties go to
           the cheaper offer. Green gaps highlight close scores. The savings pick is the
-          highest-scoring different variant at least 40% cheaper. A dominated model has another
-          option with at least as much quality, no higher cost and no longer wait, with at least one
-          improvement.
+          highest-scoring non-dominated alternative at least 40% cheaper. Otherwise we show the
+          highest-scoring non-dominated alternative that improves cost, speed or quality. A
+          dominated model has another option with at least as much quality, no higher cost and no
+          longer wait, with at least one improvement.
         </p>
         <p>
           Task cost estimates one Intelligence Index task using blended rates (3 output tokens per
@@ -649,6 +672,45 @@
           (quality(a) > quality(b) || cost(a) < cost(b) || seconds(a) < seconds(b))
         );
       }
+      function recommendations(best, rows) {
+        const savings = (r) => (cost(best) > 0 ? Math.round(100 * (1 - cost(r) / cost(best))) : 0);
+        function advantage(r) {
+          if (savings(r) > 0) return `Save ${savings(r)}%`;
+          const faster = Math.round(seconds(best)) - Math.round(seconds(r));
+          if (faster > 0) return `${faster}s faster`;
+          if (quality(r) > quality(best))
+            return `+${(quality(r) - quality(best)).toFixed(1)} quality pts`;
+          return "";
+        }
+        const eligible = (r) => variant(r) !== variant(best) && !rows.some((a) => dominates(a, r));
+        const alt =
+          rows.find((r) => cost(best) > 0 && cost(r) <= cost(best) * 0.6 && eligible(r)) ??
+          rows.find((r) => advantage(r) && eligible(r));
+        function card(r, label) {
+          return `<section>
+            <div class="flex"><b>${label}</b><strong><span>Score</span> ${r.score.toFixed(1)}</strong></div>
+            <h2>${nameOf(r)}</h2>
+            ${r.effort ? esc(r.effort) + " · " : ""}${esc(provider(r.provider))} · ${price(r)}/task · ${Math.round(seconds(r))}s
+          </section>`;
+        }
+        function breakdown(r) {
+          const { costAdjustment, timeAdjustment } = r.breakdown;
+          return costAdjustment == null
+            ? `Quality ${quality(r)} · Combined adjustment ${signed(r.score - quality(r))} pts`
+            : `Quality ${quality(r)} · Cost ${signed(costAdjustment)} pts · Time ${signed(timeAdjustment)} pts`;
+        }
+        const guide = "Score ranks task quality adjusted for cost and speed. Higher is better.";
+        if (!alt)
+          return `<div class="pick">${card(best, "Chef’s pick")}
+            <section><b>How it scored</b><p>${breakdown(best)}</p>${guide}</section></div>`;
+        const gap = (best.score - alt.score).toFixed(1);
+        const label = advantage(alt) + " · " + (gap === "0.0" ? "Tied" : gap + " pts behind");
+        return `<div class="pick">${card(best, "Chef’s pick")}${card(alt, label)}</div>
+          <details class="score-guide"><summary>${guide}</summary>
+            <p><b>Chef’s pick</b> · ${breakdown(best)}</p>
+            <p><b>${advantage(alt)}</b> · ${breakdown(alt)}</p>
+          </details>`;
+      }
       function init(recs, config) {
         const categories = Object.keys(recs.categories);
         const ids = Object.keys(recs.categories[categories[0]]).filter((id) =>
@@ -768,16 +830,7 @@
             ).map((g) => g[0]);
           const best = rows[0];
           const gap = (r) => (best.score - r.score).toFixed(1);
-          const alt = rows.find(
-            (r) =>
-              cost(r) <= cost(best) * 0.6 &&
-              variant(r) !== variant(best) &&
-              !rows.some((a) => dominates(a, r)),
-          );
-          const pick = (r, label) =>
-            `<section><div class="flex"><b>${label}</b><strong>${r.score.toFixed(1)}</strong></div><h2>${nameOf(r)}</h2>${r.effort ? esc(r.effort) + " · " : ""}${esc(provider(r.provider))} · ${price(r)}/task · ${Math.round(seconds(r))}s</section>`;
-          $("pick").innerHTML =
-            `<div class="pick">${pick(best, "Chef’s pick")}${alt ? pick(alt, "Save " + Math.round(100 * (1 - cost(alt) / cost(best))) + "% · " + gap(alt) + " pts behind") : ""}</div>`;
+          $("pick").innerHTML = recommendations(best, rows);
           let groups = Object.values(
             Object.groupBy(rows, byProvider ? (r) => r.provider : variant),
           );
