@@ -4,14 +4,17 @@ Choose a best onion seller for you.
 
 Pricing comes from machine-readable sources, in this order:
 
-1. OpenCode Go https://opencode.ai/inference/go/v1/models (JSON)
-2. OpenCode Zen https://opencode.ai/zen/v1/models (JSON)
-3. Grok Build https://docs.grok.com/build/agents-window/models-and-pricing.md (markdown)
-4. GitHub Copilot https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml (YAML)
-5. ClinePass https://docs.cline.bot/getting-started/clinepass.md (markdown)
-6. OpenRouter https://openrouter.ai/api/v1/models (JSON)
-7. Radius https://radius.earendil.com/v1/model-pricing (JSON)
-8. Mistral Vibe https://docs.mistral.ai/inference/pricing.md (markdown)
+1. ClinePass https://docs.cline.bot/getting-started/clinepass.md (markdown)
+2. Cloudflare Workers AI https://developers.cloudflare.com/workers-ai/platform/pricing/index.md (markdown)
+3. GitHub Copilot https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml (YAML)
+4. Grok Build https://docs.grok.com/build/agents-window/models-and-pricing.md (markdown)
+5. LLM Gateway https://api.llmgateway.io/v1/models (JSON)
+6. Mistral Vibe https://docs.mistral.ai/inference/pricing.md (markdown)
+7. OpenCode Go https://opencode.ai/inference/go/v1/models (JSON)
+8. OpenCode Zen https://opencode.ai/zen/v1/models (JSON)
+9. OpenRouter https://openrouter.ai/api/v1/models (JSON)
+10. Radius https://radius.earendil.com/v1/model-pricing (JSON)
+11. Vercel AI Gateway https://ai-gateway.vercel.sh/v1/models (JSON)
 
 The site reads provider names, documentation links and refresh status from `data/sources.json`. The pipeline generates it alongside `recommendations.json` using the same timestamp. Register providers in `src/pricing/sources.ts` with a `docsUrl` in their source definition. A cached source predates the run. The site separately flags rankings older than 36 hours.
 
