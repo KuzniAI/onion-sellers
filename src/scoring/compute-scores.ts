@@ -3,6 +3,7 @@
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
+import { providerStatuses, sourceStatus } from "../pricing/manifest.ts";
 import { pricingSources } from "../pricing/sources.ts";
 
 // A PricingSource id, e.g. "copilot".
@@ -185,12 +186,6 @@ function dedupeCheapest(
     }
   }
   return [...byBase.values()];
-}
-
-export function sourceStatus(fetchedAt: string | undefined, startedAt: number) {
-  if (!fetchedAt || !Number.isFinite(Date.parse(fetchedAt)))
-    return { fetchedAt: null, status: "unavailable" };
-  return { fetchedAt, status: Date.parse(fetchedAt) >= startedAt ? "refreshed" : "cached" };
 }
 
 export async function loadCandidates() {
@@ -467,12 +462,7 @@ export async function computeScores(startedAt: number): Promise<void> {
   const manifest = {
     generatedAt,
     benchmark: sourceStatus(aaData.fetchedAt, startedAt),
-    providers: pricingSources.map(({ id, displayName, docsUrl }) => ({
-      id,
-      name: displayName,
-      docs: docsUrl,
-      ...sourceStatus(timestamps.get(id), startedAt),
-    })),
+    providers: providerStatuses(timestamps, startedAt),
   };
   const outFile = path.join("data", "recommendations.json");
   await mkdir(path.dirname(outFile), { recursive: true });

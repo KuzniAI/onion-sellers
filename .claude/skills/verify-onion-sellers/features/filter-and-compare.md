@@ -16,7 +16,7 @@ A visitor limits rankings to their providers and compares prices side by side.
 
 ## Driving it with verify.ts
 
-Preconditions: baseline.
+Preconditions: baseline with benchmark data. Use `drive-rankings`.
 
 - **Filter.** `text:#count 'click:#filterLabel' 'click:#choices input' text:#filterLabel text:#count`. The first provider is unchecked and the offer count changes.
 - **By provider.** `'click:.tabs button:nth-child(2)' text:thead text:#count shot:by-provider`. The first column is `Provider · top model`.

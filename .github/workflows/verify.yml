@@ -1,6 +1,6 @@
-# Runs the checks and the verify-onion-sellers smoke test on pull requests. Pricing
-# downloads are live and Artificial Analysis is replayed from the `data` branch, so no
-# secrets are needed. See .claude/skills/verify-onion-sellers/SKILL.md.
+# Runs the checks and the verify-onion-sellers smoke test of the public price page on pull
+# requests. Rankings need private benchmark data, so they are only verified locally.
+# See .claude/skills/verify-onion-sellers/SKILL.md.
 
 name: Verify
 
@@ -55,11 +55,10 @@ jobs:
           RUN=$(sed -n 's/^RUN=//p' launch.log)
           [ "$status" = 0 ]
           node "$V" doctor "$RUN"
-          node "$V" drive "$RUN" text:#pick shot:by-model 'click:.row' text:.detail \
-            'click:.tabs button:nth-child(2)' shot:by-provider \
-            'click:.tabs button:nth-child(3)' shot:compare
-          node "$V" drive "$RUN" width:390 fits shot:mobile \
-            'click:.tabs button:nth-child(2)' fits 'click:.tabs button:nth-child(3)' fits
+          node "$V" drive "$RUN" text:#date text:#count shot:prices \
+            select:#sort=output text:'tbody tr:first-child' \
+            select:#provider=copilot text:#count
+          node "$V" drive "$RUN" width:390 fits shot:mobile
 
       - uses: actions/upload-artifact@v7
         if: always()

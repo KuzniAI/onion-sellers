@@ -12,7 +12,7 @@
 ## How to get to it (user POV)
 
 - Run `npm start` locally.
-- The daily GitHub workflow runs the same command.
+- The daily GitHub workflow runs `npm run prices`, which stops after pricing and writes only `data/sources.json`.
 
 ## Driving it with verify.ts
 

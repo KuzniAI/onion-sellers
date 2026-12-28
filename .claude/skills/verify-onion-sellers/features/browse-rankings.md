@@ -11,14 +11,14 @@ A visitor picks a task, reads the chef's pick and its alternative, and inspects 
 
 ## How to get to it (user POV)
 
-- Open the site; `By model` is the default view.
+- Open `/rankings.html` of a local run (it is never published); `By model` is the default view.
 - Task menu at the top left; row names and the two checkboxes above the table.
 
 ## Driving it with verify.ts
 
-Preconditions: baseline.
+Preconditions: baseline with benchmark data. Use `drive-rankings`.
 
-- **Open.** `node $V drive "$RUN" text:#pick text:#count shot:before`. The pick's score and model match the top row of the first category in `recommendations.json`.
+- **Open.** `node $V drive-rankings "$RUN" text:#pick text:#count shot:before`. The pick's score and model match the top row of the first category in `recommendations.json`.
 - **Task.** `select:#task=codeReview text:#pick`. The pick follows that category.
 - **Detail.** `click:.row text:.detail`. Offers show points, $/task, seconds and the cost and time adjustments.
 - **Efforts.** `click:#efforts text:#count`. The offer count rises.
