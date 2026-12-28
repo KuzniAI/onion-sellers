@@ -1,81 +1,86 @@
 {
-  "generatedAt": "2026-12-28T22:15:01.880Z",
+  "generatedAt": "2026-12-28T22:19:33.839Z",
+  "benchmark": {
+    "release": "20261216",
+    "fetchedAt": "2026-12-28T22:19:33.828Z",
+    "status": "refreshed"
+  },
   "providers": [
     {
       "id": "clinepass",
       "name": "ClinePass",
       "docs": "https://docs.cline.bot/getting-started/clinepass",
-      "fetchedAt": "2026-12-28T22:14:59.488Z",
+      "fetchedAt": "2026-12-28T22:19:32.158Z",
       "status": "refreshed"
     },
     {
       "id": "cloudflare-workers-ai",
       "name": "Cloudflare Workers AI",
       "docs": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
-      "fetchedAt": "2026-12-28T22:14:59.612Z",
+      "fetchedAt": "2026-12-28T22:19:32.244Z",
       "status": "refreshed"
     },
     {
       "id": "copilot",
       "name": "GitHub Copilot",
       "docs": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
-      "fetchedAt": "2026-12-28T22:14:59.716Z",
+      "fetchedAt": "2026-12-28T22:19:32.289Z",
       "status": "refreshed"
     },
     {
       "id": "cursor",
       "name": "Grok Build",
       "docs": "https://docs.grok.com/build/agents-window/models-and-pricing",
-      "fetchedAt": "2026-12-28T22:14:59.929Z",
+      "fetchedAt": "2026-12-28T22:19:32.400Z",
       "status": "refreshed"
     },
     {
       "id": "llmgateway",
       "name": "LLM Gateway",
       "docs": "https://llmgateway.io/models",
-      "fetchedAt": "2026-12-28T22:15:00.480Z",
+      "fetchedAt": "2026-12-28T22:19:32.904Z",
       "status": "refreshed"
     },
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
       "docs": "https://docs.mistral.ai/inference/pricing",
-      "fetchedAt": "2026-12-28T22:15:00.602Z",
+      "fetchedAt": "2026-12-28T22:19:33.011Z",
       "status": "refreshed"
     },
     {
       "id": "opencode-go",
       "name": "OpenCode Go",
       "docs": "https://opencode.ai/docs/go/",
-      "fetchedAt": "2026-12-28T22:15:00.862Z",
+      "fetchedAt": "2026-12-28T22:19:33.122Z",
       "status": "refreshed"
     },
     {
       "id": "opencode-zen",
       "name": "OpenCode Zen",
       "docs": "https://opencode.ai/docs/zen/",
-      "fetchedAt": "2026-12-28T22:15:01.436Z",
+      "fetchedAt": "2026-12-28T22:19:33.213Z",
       "status": "refreshed"
     },
     {
       "id": "openrouter",
       "name": "OpenRouter",
       "docs": "https://openrouter.ai/models",
-      "fetchedAt": "2026-12-28T22:15:01.567Z",
+      "fetchedAt": "2026-12-28T22:19:33.296Z",
       "status": "refreshed"
     },
     {
       "id": "radius",
       "name": "Radius",
       "docs": "https://radius.earendil.com/pricing",
-      "fetchedAt": "2026-12-28T22:15:01.749Z",
+      "fetchedAt": "2026-12-28T22:19:33.468Z",
       "status": "refreshed"
     },
     {
       "id": "vercel-ai-gateway",
       "name": "Vercel AI Gateway",
       "docs": "https://vercel.com/ai-gateway/models",
-      "fetchedAt": "2026-12-28T22:15:01.876Z",
+      "fetchedAt": "2026-12-28T22:19:33.614Z",
       "status": "refreshed"
     }
   ]
