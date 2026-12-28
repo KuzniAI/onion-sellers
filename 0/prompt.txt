@@ -1,0 +1,9 @@
+Look for easy to ingest pricing data for new providers. Add them if you are successful. Order them lexicographically.
+1. https://developer.nvidia.com/nim
+2. https://vercel.com/ai-gateway
+3. https://llmgateway.io/blog/devpass-vs-opencode-go-vs-zen
+4. https://developers.cloudflare.com/ai-gateway/
+
+---
+
+commit this and push it
