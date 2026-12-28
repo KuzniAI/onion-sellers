@@ -2,13 +2,13 @@ import { expect, test } from "vite-plus/test";
 
 import {
   buildVariant,
-  sourceStatus,
   isWithinFrontierCutoff,
   validateConfig,
   type AaModel,
   type Candidate,
   type CategoriesConfig,
 } from "./compute-scores.ts";
+import { sourceStatus } from "../pricing/manifest.ts";
 
 function makeConfig(overrides: Partial<CategoriesConfig> = {}): CategoriesConfig {
   return {

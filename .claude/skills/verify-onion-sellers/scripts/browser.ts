@@ -87,7 +87,7 @@ export async function drive(
     await send("Runtime.enable");
     await viewport(1280);
     await send("Page.navigate", { url });
-    await until("rankings or load error", () =>
+    await until("table or load error", () =>
       evaluate("Boolean(document.querySelector('#results table, .error'))"),
     );
 

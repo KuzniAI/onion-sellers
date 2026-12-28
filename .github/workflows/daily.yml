@@ -1,6 +1,7 @@
-# Runs the pipeline once a day, stores the output on the orphan `data` branch
+# Refreshes provider pricing once a day, stores it on the orphan `data` branch
 # (latest/ + history/YYYY-MM-DD/), and calls pages.yml to redeploy the page when
-# the latest data changed.
+# the latest data changed. This repository is public, so Artificial Analysis data and
+# anything computed from it must stay out of this workflow (see README, "Licensing").
 
 name: Daily pipeline
 
@@ -48,9 +49,7 @@ jobs:
             git worktree add --orphan -b data data-branch
           fi
 
-      # Lets refresh.ts keep the previous pricing file when a parser fails, and fetch.ts
-      # keep the previous Artificial Analysis data when rate limited, so the run can
-      # still complete instead of crashing on a missing file.
+      # Lets refresh.ts keep the previous pricing file when a parser fails.
       - name: Seed previous pricing data
         run: |
           mkdir -p data
@@ -60,44 +59,27 @@ jobs:
             mkdir -p "data/$src"
             cp "$file" "data/$src/"
           done
-          if [ -d "data-branch/latest/artificial-analysis" ]; then
-            cp -r "data-branch/latest/artificial-analysis" data/
-          fi
 
       # A nonzero exit (parser mismatch or network failure) fails this step immediately,
       # so the commit/build/deploy steps below are skipped and the published page is
       # left unchanged. Pi parser repair refuses to run here (CI/GITHUB_ACTIONS are set);
       # a parser failure instead triggers repair.yml, which opens a PR with a rewrite.
       - name: Run pipeline
-        env:
-          AA_API_KEY: ${{ secrets.AA_API_KEY }}
-        run: npm start
-
-      - name: Commit model mapping
-        run: |
-          if git diff --quiet -- config/model-mapping.json; then
-            echo "No mapping changes."
-            exit 0
-          fi
-          git add config/model-mapping.json
-          git commit -m "Update model mapping"
-          git pull --rebase origin main
-          git push origin HEAD:main
+        run: npm run prices
 
       - name: Commit data snapshot
         id: snapshot
         run: |
           day=$(date -u +%F)
           providers=$(jq -er '.providers[].id' data/sources.json)
+          rm -rf data-branch/latest
           for dest in latest "history/$day"; do
             mkdir -p "data-branch/$dest"
-            cp data/recommendations.json data/sources.json "data-branch/$dest/"
+            cp data/sources.json "data-branch/$dest/"
             while IFS= read -r src; do
               mkdir -p "data-branch/$dest/$src"
               cp "data/$src/models-pricing.json" "data-branch/$dest/$src/"
             done <<< "$providers"
-            mkdir -p "data-branch/$dest/artificial-analysis"
-            cp data/artificial-analysis/language-models.json "data-branch/$dest/artificial-analysis/"
           done
           cd data-branch
           git add -A

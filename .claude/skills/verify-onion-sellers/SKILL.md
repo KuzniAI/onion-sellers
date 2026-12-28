@@ -5,7 +5,7 @@ description: Drive onion-sellers the way a user does and capture proof - runs th
 
 # Verify onion-sellers
 
-Two surfaces: the pipeline CLI (`src/index.ts`, `src/repair.ts`) and the static site (`site/index.html`) that shows its output. The feature journeys are in [features/](features/README.md).
+The surfaces are the pipeline CLI (`src/index.ts`, `src/repair.ts`) and two static pages: the public price page (`site/index.html`) and the local-only rankings page (`site/rankings.html`). The feature journeys are in [features/](features/README.md).
 
 **Do not run `npm start` in the checkout to verify.** It spends the shared Artificial Analysis quota (100 requests a day), rewrites `config/model-mapping.json`, and with `PARSER_REPAIR=1` in `.env` can launch an agent that rewrites parsers.
 
@@ -15,7 +15,7 @@ Run every command from the repo root:
 V=.claude/skills/verify-onion-sellers/scripts/verify.ts
 ```
 
-Needs Node 26, `node_modules/`, Google Chrome (`CHROME_BIN` overrides the macOS path), network access to the pricing sources, and previous data in `data/` or on `origin/data`.
+Needs Node 26, `node_modules/`, Google Chrome (`CHROME_BIN` overrides the macOS path), network access to the pricing sources, and previous data in `data/` or on `origin/data`. Rankings also need `data/artificial-analysis/language-models.json` from an earlier `npm start`; without it the harness runs `--prices-only` and only the price page works.
 
 ## Launch
 
@@ -42,10 +42,11 @@ Prints `OK` when the port is served by this run, the copy matches the working tr
 ## Drive
 
 ```bash
-node $V drive "$RUN" <step> [<step>...]
+node $V drive "$RUN" <step> [<step>...]            # public price page
+node $V drive-rankings "$RUN" <step> [<step>...]   # local rankings page
 ```
 
-Each call opens a fresh headless Chrome (empty `localStorage`), loads the site at 1280px, waits for the rankings table, and runs the steps in order. State does not carry between calls, so put a whole journey in one call. An uncaught page error fails the call.
+Each call opens a fresh headless Chrome (empty `localStorage`), loads the site at 1280px, waits for the table, and runs the steps in order. State does not carry between calls, so put a whole journey in one call. An uncaught page error fails the call.
 
 | Step                   | Effect                                                          |
 | ---------------------- | --------------------------------------------------------------- |
@@ -59,6 +60,8 @@ Each call opens a fresh headless Chrome (empty `localStorage`), loads the site a
 Quote steps that contain spaces or `>`.
 
 ## Evidence
+
+Never publish evidence from a run with rankings: it contains Artificial Analysis data.
 
 Everything lands in `data/verify-evidence/<run>/` (gitignored): `pipeline.log`, `recommendations.json`, `sources.json`, `model-mapping.json`, and your screenshots.
 

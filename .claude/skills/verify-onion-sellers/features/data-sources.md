@@ -15,7 +15,7 @@ The footer says how fresh the data is and links each pricing source.
 
 ## Driving it with verify.ts
 
-Preconditions: baseline.
+Preconditions: baseline with benchmark data. Use `drive-rankings`.
 
 - **Status.** `text:#status text:#pricing text:#benchmark`. A clean run says `All sources up to date`; the provider count matches `sources.json`.
 - **List.** `'click:#sources summary' text:#directory shot:sources`.

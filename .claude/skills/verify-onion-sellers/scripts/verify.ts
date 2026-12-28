@@ -4,7 +4,8 @@
 //   launch                  create a run directory, run the pipeline in it, serve the site
 //   pipeline <run>          re-copy the working tree and run the pipeline again
 //   doctor <run>            read-only check that the run is worth driving
-//   drive <run> <step>...   drive the site in headless Chrome (see SKILL.md for steps)
+//   drive <run> <step>...   drive the public price page in headless Chrome (see SKILL.md)
+//   drive-rankings <run> <step>...   the same for the local rankings page
 //   cleanup <run>           stop the server and delete the run directory (evidence stays)
 
 import { execFileSync, spawn, spawnSync } from "node:child_process";
@@ -39,11 +40,15 @@ function syncTree(run: string): void {
   }
 }
 
-// Previous pricing and benchmark data, as the daily workflow seeds it.
+const benchmarks = (root: string) =>
+  path.join(root, "data", "artificial-analysis", "language-models.json");
+
+// Previous pricing, plus benchmark data when the checkout has it. Benchmarks are never taken
+// from origin/data: CI uploads evidence publicly, and that data may not be redistributed.
 function seedData(run: string): string {
   const local = path.join(REPO, "data");
   const target = path.join(run, "data");
-  if (existsSync(path.join(local, "artificial-analysis", "language-models.json"))) {
+  if (existsSync(benchmarks(REPO))) {
     cpSync(local, target, {
       recursive: true,
       filter: (file) => !file.includes("verify-evidence"),
@@ -55,6 +60,8 @@ function seedData(run: string): string {
     maxBuffer: 256 * 1024 * 1024,
   });
   execFileSync("tar", ["-x", "-C", target], { input: archive });
+  rmSync(path.join(target, "artificial-analysis"), { recursive: true, force: true });
+  rmSync(path.join(target, "recommendations.json"), { force: true });
   return "origin/data latest/";
 }
 
@@ -62,15 +69,14 @@ function pipeline(run: string): number {
   const { evidence } = readState(run);
   syncTree(run);
   // No --env-file: .env may enable parser repair, and the real AA key must not be spent.
-  const result = spawnSync(
-    process.execPath,
-    ["--import", path.join(SCRIPTS, "replay-aa.ts"), "src/index.ts"],
-    {
-      cwd: run,
-      encoding: "utf8",
-      env: { PATH: process.env.PATH, AA_API_KEY: "verify-replay", PARSER_REPAIR: "0", CI: "1" },
-    },
-  );
+  const args = existsSync(benchmarks(run))
+    ? ["--import", path.join(SCRIPTS, "replay-aa.ts"), "src/index.ts"]
+    : ["src/index.ts", "--prices-only"];
+  const result = spawnSync(process.execPath, args, {
+    cwd: run,
+    encoding: "utf8",
+    env: { PATH: process.env.PATH, AA_API_KEY: "verify-replay", PARSER_REPAIR: "0", CI: "1" },
+  });
   const log = `${result.stdout}${result.stderr}`;
   writeFileSync(path.join(evidence, "pipeline.log"), `${log}\nexit code ${result.status}\n`);
   for (const file of ["data/recommendations.json", "data/sources.json"]) {
@@ -89,10 +95,10 @@ function serve(run: string): void {
   const server = createServer((req, res) => {
     const url = decodeURIComponent((req.url ?? "/").split("?")[0]);
     if (url === "/__run") return void res.end(run);
-    // Same layout as .github/workflows/pages.yml.
+    // Same layout as .github/workflows/pages.yml, plus the local-only rankings page.
     const file =
-      url === "/"
-        ? path.join(run, "site/index.html")
+      url === "/" || url === "/rankings.html"
+        ? path.join(run, "site", url === "/" ? "index.html" : "rankings.html")
         : url === "/categories.json"
           ? path.join(run, "config/categories.json")
           : url.startsWith("/data/")
@@ -139,16 +145,20 @@ async function doctor(run: string): Promise<void> {
     .then((res) => res.text())
     .catch(() => null);
   if (owner !== run) failures.push(`port ${port} is not served by this run`);
-  for (const file of ["site/index.html", "config/categories.json", "src/index.ts"]) {
+  for (const file of [
+    "site/index.html",
+    "site/rankings.html",
+    "config/categories.json",
+    "src/index.ts",
+  ]) {
     if (
       readFileSync(path.join(run, file), "utf8") !== readFileSync(path.join(REPO, file), "utf8")
     ) {
       failures.push(`${file} differs from the working tree; run "pipeline" again`);
     }
   }
-  if (!existsSync(path.join(run, "data/recommendations.json"))) {
-    failures.push("no data/recommendations.json; read pipeline.log");
-  }
+  const output = existsSync(benchmarks(run)) ? "data/recommendations.json" : "data/sources.json";
+  if (!existsSync(path.join(run, output))) failures.push(`no ${output}; read pipeline.log`);
   console.log(failures.length ? `NOT OK\n${failures.join("\n")}` : "OK");
   process.exitCode = failures.length ? 1 : 0;
 }
@@ -171,10 +181,13 @@ else if (command === "serve" && run) serve(run);
 else if (command === "pipeline" && run) process.exitCode = pipeline(run);
 else if (command === "doctor" && run) await doctor(run);
 else if (command === "cleanup" && run) cleanup(run);
-else if (command === "drive" && run) {
+else if ((command === "drive" || command === "drive-rankings") && run) {
   const { port, evidence } = readState(run);
-  await drive(`http://127.0.0.1:${port}/`, evidence, path.join(run, "chrome"), steps);
+  const page = command === "drive" ? "" : "rankings.html";
+  await drive(`http://127.0.0.1:${port}/${page}`, evidence, path.join(run, "chrome"), steps);
 } else {
-  console.error("usage: verify.ts launch | pipeline|doctor|drive|cleanup <run> [step...]");
+  console.error(
+    "usage: verify.ts launch | pipeline|doctor|drive|drive-rankings|cleanup <run> [step...]",
+  );
   process.exitCode = 2;
 }
