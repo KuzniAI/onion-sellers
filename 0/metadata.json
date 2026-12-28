@@ -1,0 +1,75 @@
+{
+  "cli_version": "0.14.1",
+  "checkpoint_id": "01MAZA3B7Z1GTK9Q67983D1690",
+  "session_id": "3f1d8bd8-35f1-4f7c-bb30-9ed5d9ef3a6b",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-28T21:49:58.688031Z",
+  "branch": "ci-verify-workflow",
+  "checkpoints_count": 3,
+  "files_touched": [
+    ".github/workflows/verify.yml",
+    "README.md"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-sonnet-5-6",
+  "turn_id": "b99ed16259fb",
+  "checkpoint_transcript_start": 351,
+  "transcript_lines_at_start": 351,
+  "compact_transcript_start": 40,
+  "token_usage": {
+    "input_tokens": 20,
+    "cache_creation_tokens": 8135,
+    "cache_read_tokens": 1406328,
+    "output_tokens": 6505,
+    "api_call_count": 10
+  },
+  "session_token_usage": {
+    "input_tokens": 62,
+    "cache_creation_tokens": 125569,
+    "cache_read_tokens": 3053734,
+    "output_tokens": 29237,
+    "api_call_count": 30
+  },
+  "redaction": {
+    "replacements": 10,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 10,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  },
+  "skill_events_version": 1,
+  "skill_events": [
+    {
+      "id": "prompt-skill-claude-code-setup-pstack-2026-12-28T21:40:40.290192Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "setup-pstack"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "f4498ce5c0fb",
+      "timestamp": "2026-12-28T21:40:40.290192Z",
+      "native": {
+        "command": "/setup-pstack"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/setup-pstack",
+        "default_collapsed": true
+      }
+    }
+  ],
+  "session_metrics": {
+    "turn_count": 4
+  }
+}

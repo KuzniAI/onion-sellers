@@ -1,0 +1,9 @@
+move it to main and push. Delete feature branch
+
+---
+
+Is there a way to wire this verification skill into CI?
+
+---
+
+add it on a branch and open a PR
