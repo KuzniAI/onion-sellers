@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/inference/go/v1/models",
-  "fetchedAt": "2026-12-28T14:21:45.529Z",
+  "fetchedAt": "2026-12-28T21:36:01.476Z",
   "notes": "Auto-generated from the OpenCode Go /v1/models JSON endpoint. OpenCode Go is a flat $10/mo subscription; monthlyLimitUsd is each model's per-month usage cap under that subscription, not a separate charge. Reference a model in config as \"opencode-go/<modelId>\". Peak/off-peak and context-threshold variants of the same model share one modelId and appear as separate rows, matching the source page. Prices are USD per 1M tokens.",
   "models": [
     {
@@ -860,9 +860,9 @@
       "priceOutput": 0.5,
       "priceCachedRead": 0.01,
       "priceCachedWrite": null,
-      "monthlyLimitUsd": 30,
-      "monthlyLimitGoPlusUsd": 120,
-      "monthlyLimitGoTeamsUsd": 35,
+      "monthlyLimitUsd": 60,
+      "monthlyLimitGoPlusUsd": 240,
+      "monthlyLimitGoTeamsUsd": 65,
       "training": false,
       "zdr": false,
       "limitedRegions": true,
@@ -877,9 +877,9 @@
       "priceOutput": 0.5,
       "priceCachedRead": 0.01,
       "priceCachedWrite": null,
-      "monthlyLimitUsd": 30,
-      "monthlyLimitGoPlusUsd": 120,
-      "monthlyLimitGoTeamsUsd": 35,
+      "monthlyLimitUsd": 60,
+      "monthlyLimitGoPlusUsd": 240,
+      "monthlyLimitGoTeamsUsd": 65,
       "training": false,
       "zdr": false,
       "limitedRegions": true,

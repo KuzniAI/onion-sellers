@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-28T14:21:48.461Z",
+  "fetchedAt": "2026-12-28T21:36:01.820Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -194,8 +194,8 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "priceInput": 0.024,
-      "priceOutput": 0.143,
+      "priceInput": 0.023,
+      "priceOutput": 0.135,
       "priceCachedRead": 0.001,
       "priceCachedWrite": null
     },
@@ -823,9 +823,9 @@
     {
       "modelId": "minimax/minimax-m3.1-flash",
       "model": "MiniMax: MiniMax M3.1 Flash",
-      "priceInput": 0.15,
-      "priceOutput": 0.6,
-      "priceCachedRead": 0.015,
+      "priceInput": 0.075,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0.0075,
       "priceCachedWrite": null
     },
     {
@@ -2370,8 +2370,8 @@
     {
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
-      "priceInput": 0.89,
-      "priceOutput": 1.5069,
+      "priceInput": 0.85866,
+      "priceOutput": 1.5217,
       "priceCachedRead": 0.2,
       "priceCachedWrite": null
     },
@@ -2445,9 +2445,9 @@
     {
       "modelId": "google/gemma-4-26b-a4b-it",
       "model": "Google: Gemma 4 26B A4B ",
-      "priceInput": 0.075,
-      "priceOutput": 0.225,
-      "priceCachedRead": 0.0375,
+      "priceInput": 0.06375,
+      "priceOutput": 0.19125,
+      "priceCachedRead": 0.031875,
       "priceCachedWrite": null
     },
     {
@@ -2469,9 +2469,9 @@
     {
       "modelId": "google/gemma-4-31b-it",
       "model": "Google: Gemma 4 31B",
-      "priceInput": 0.085,
-      "priceOutput": 0.142,
-      "priceCachedRead": 0.042,
+      "priceInput": 0.2,
+      "priceOutput": 0.4,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {
@@ -3335,8 +3335,8 @@
     {
       "modelId": "qwen/qwen3-coder-30b-a3b-instruct",
       "model": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "priceInput": 0.15,
-      "priceOutput": 0.6,
+      "priceInput": 0.07,
+      "priceOutput": 0.28,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },
@@ -3399,8 +3399,8 @@
     {
       "modelId": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "model": "Venice: Uncensored",
-      "priceInput": 0.2,
-      "priceOutput": 0.9,
+      "priceInput": 0.1,
+      "priceOutput": 0.45,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },
