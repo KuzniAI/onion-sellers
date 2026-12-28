@@ -1,0 +1,69 @@
+# Runs the checks and the verify-onion-sellers smoke test on pull requests. Pricing
+# downloads are live and Artificial Analysis is replayed from the `data` branch, so no
+# secrets are needed. See .claude/skills/verify-onion-sellers/SKILL.md.
+
+name: Verify
+
+on:
+  pull_request:
+    paths:
+      - src/**
+      - config/**
+      - site/**
+      - package.json
+      - package-lock.json
+      - vite.config.ts
+      - tsconfig.json
+      - .claude/skills/verify-onion-sellers/**
+      - .github/workflows/verify.yml
+  workflow_dispatch:
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      V: .claude/skills/verify-onion-sellers/scripts/verify.ts
+      CHROME_BIN: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: voidzero-dev/setup-vp@v1.23.1
+        with:
+          node-version: "26"
+          cache: true
+
+      - run: vp check
+      - run: vp test
+
+      # The harness seeds its run from origin/data when there is no local data/.
+      - name: Fetch previous data
+        run: git fetch --depth=1 origin data:refs/remotes/origin/data
+
+      - name: Drive the app
+        shell: bash
+        run: |
+          trap 'if [ -n "${RUN:-}" ]; then node "$V" cleanup "$RUN"; fi' EXIT
+          status=0
+          node "$V" launch | tee launch.log || status=$?
+          RUN=$(sed -n 's/^RUN=//p' launch.log)
+          [ "$status" = 0 ]
+          node "$V" doctor "$RUN"
+          node "$V" drive "$RUN" text:#pick shot:by-model 'click:.row' text:.detail \
+            'click:.tabs button:nth-child(2)' shot:by-provider \
+            'click:.tabs button:nth-child(3)' shot:compare
+          node "$V" drive "$RUN" width:390 fits shot:mobile \
+            'click:.tabs button:nth-child(2)' fits 'click:.tabs button:nth-child(3)' fits
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: verify-evidence
+          path: data/verify-evidence/
+          if-no-files-found: ignore
