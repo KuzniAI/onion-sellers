@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prices · Agentic Onion Sellers</title>
+    <meta
+      name="description"
+      content="Compare what AI coding providers charge for the same model, refreshed daily from their own price lists."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧅</text></svg>"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Libre+Franklin:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --ink: #351e18;
+        --wine: #892330;
+        --paper: #fffaf0;
+        --line: #e1cdb3;
+        --dim: #71594b;
+      }
+      body {
+        margin: 0;
+        background: #f6eddd;
+        color: var(--ink);
+        font:
+          15px/1.5 "Libre Franklin",
+          system-ui,
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      header,
+      main,
+      footer {
+        width: min(1060px, 94%);
+        margin: auto;
+      }
+      header {
+        padding: 22px 0 16px;
+        border-bottom: 4px double var(--wine);
+      }
+      h1 {
+        font:
+          700 clamp(23px, 3vw, 32px)/1.2 "Playfair Display",
+          Georgia,
+          serif;
+        margin: 0;
+        color: var(--wine);
+      }
+      a {
+        color: var(--wine);
+      }
+      small,
+      footer {
+        color: var(--dim);
+        font-size: 13px;
+      }
+      form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 18px 0 10px;
+      }
+      input,
+      select {
+        font: inherit;
+        color: inherit;
+        background: var(--paper);
+        border: 1px solid #c8af93;
+        border-radius: 8px;
+        padding: 9px 13px;
+        min-width: 0;
+      }
+      input {
+        flex: 1 1 240px;
+      }
+      .wrap {
+        overflow: auto;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--paper);
+        margin-top: 8px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: right;
+      }
+      th,
+      td {
+        padding: 10px clamp(6px, 2vw, 16px);
+        border-bottom: 1px solid var(--line);
+      }
+      thead th {
+        color: var(--dim);
+        font-size: 12px;
+        background: #efe1ca;
+      }
+      th:first-child {
+        text-align: left;
+      }
+      tbody th {
+        font-weight: 600;
+        overflow-wrap: anywhere;
+      }
+      tbody small {
+        display: block;
+        font-weight: 400;
+      }
+      .stale {
+        color: #833f06;
+        font-weight: 600;
+      }
+      footer {
+        padding: 22px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>🧅 Agentic Onion Sellers</h1>
+      <a href="./">Ratings</a> · <small id="date"></small>
+    </header>
+    <main>
+      <form id="controls">
+        <input id="search" type="search" placeholder="Find a model" aria-label="Find a model" />
+        <select id="provider" aria-label="Provider">
+          <option value="">All providers</option>
+        </select>
+        <select id="sort" aria-label="Sort by">
+          <option value="name">Sort by model</option>
+          <option value="input">Cheapest input</option>
+          <option value="output">Cheapest output</option>
+        </select>
+      </form>
+      <small id="count" aria-live="polite"></small>
+      <div id="results">Setting ze tables…</div>
+    </main>
+    <footer>
+      <p>
+        Prices are USD per 1M tokens, as listed by each provider. Some providers sell subscriptions
+        and only count usage against these rates. Check the provider's page before you buy.
+      </p>
+      <p id="sources"></p>
+      <p>
+        Inspired by René's onion-selling disguise in 'Allo 'Allo!. Built by
+        <a href="https://github.com/KuzniAI/onion-sellers">KuźnAI</a>. Good moaning.
+      </p>
+    </footer>
+
+    <script>
+      const STALE_MS = 36 * 60 * 60 * 1000;
+      const $ = (id) => document.getElementById(id);
+      const ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+      const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ESCAPES[c]);
+      const money = (n) => (n === 0 ? "Free" : "$" + Number(n.toFixed(4)));
+      const fmtDate = (iso) =>
+        new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
+
+      async function getJson(url) {
+        // Pages serves JSON with max-age=600; revalidate so a fresh deploy shows up immediately.
+        const res = await fetch(url, { cache: "no-cache" });
+        if (!res.ok) throw new Error(`${res.status} on ${url}`);
+        return res.json();
+      }
+
+      async function loadOffers(provider) {
+        const { models } = await getJson(
+          `data/${encodeURIComponent(provider.id)}/models-pricing.json`,
+        );
+        return models.map((m) => {
+          // OpenRouter prefixes names with the lab ("OpenAI: ..."); drop it so the same
+          // model from different sellers sorts together.
+          const name = m.model.replace(/^[^:]+: /, "");
+          return {
+            provider,
+            name,
+            key: name.toLowerCase().replace(/[^a-z0-9.]+/g, " "),
+            input: m.priceInput ?? m.price1mInput,
+            output: m.priceOutput ?? m.price1mOutput,
+            tier: m.tier && m.tier !== "Default" ? m.tier : "",
+          };
+        });
+      }
+
+      function render(offers) {
+        const words = $("search").value.toLowerCase().split(/\s+/).filter(Boolean);
+        const id = $("provider").value;
+        const sort = $("sort").value;
+        const byName = (a, b) =>
+          a.key.localeCompare(b.key, undefined, { numeric: true }) || a.input - b.input;
+        const rows = offers
+          .filter((o) => !id || o.provider.id === id)
+          .filter((o) => words.every((w) => o.name.toLowerCase().includes(w)))
+          .sort((a, b) => (sort === "name" ? 0 : a[sort] - b[sort]) || byName(a, b));
+        $("count").textContent = `${rows.length} offers`;
+        const body = rows
+          .map(
+            (o) =>
+              `<tr><th scope="row">${esc(o.name)}<small>${esc([o.provider.name, o.tier].filter(Boolean).join(" · "))}</small></th><td>${money(o.input)}</td><td>${money(o.output)}</td></tr>`,
+          )
+          .join("");
+        $("results").innerHTML =
+          `<div class="wrap"><table aria-label="Model prices"><thead><tr><th scope="col">Model · provider</th><th scope="col">Input / 1M</th><th scope="col">Output / 1M</th></tr></thead><tbody>${body}</tbody></table></div>`;
+      }
+
+      async function main() {
+        try {
+          const { providers, generatedAt } = await getJson("data/sources.json");
+          const available = providers.filter((p) => p.fetchedAt);
+          const offers = (await Promise.all(available.map(loadOffers))).flat();
+          const stale = Date.now() - Date.parse(generatedAt) > STALE_MS;
+          $("date").textContent =
+            `Prices checked ${fmtDate(generatedAt)}` + (stale ? " · update overdue" : "");
+          $("date").classList.toggle("stale", stale);
+          $("sources").innerHTML =
+            "Price lists: " +
+            providers
+              .map(
+                (p) =>
+                  `<a href="${esc(p.docs)}">${esc(p.name)}</a>` +
+                  (p.status === "refreshed"
+                    ? ""
+                    : ` <span class="stale">(${p.fetchedAt ? "from " + esc(fmtDate(p.fetchedAt)) : "unavailable"})</span>`),
+              )
+              .join(" · ");
+          $("provider").insertAdjacentHTML(
+            "beforeend",
+            available.map((p) => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join(""),
+          );
+          $("controls").oninput = $("controls").onchange = () => render(offers);
+          $("controls").onsubmit = (e) => e.preventDefault();
+          render(offers);
+        } catch (err) {
+          $("results").innerHTML =
+            `<p class="error">Sacré bleu! Could not load prices (${esc(err.message)}).</p>`;
+        }
+      }
+
+      main();
+    </script>
+  </body>
+</html>

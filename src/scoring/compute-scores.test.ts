@@ -1,110 +1,96 @@
 import { expect, test } from "vite-plus/test";
-
-import {
-  buildVariant,
-  isWithinFrontierCutoff,
-  validateConfig,
-  type AaModel,
-  type Candidate,
-  type CategoriesConfig,
-} from "./compute-scores.ts";
+import type { BenchmarkModel } from "../livebench/parse.ts";
 import { sourceStatus } from "../pricing/manifest.ts";
+import {
+  cheapestPerModel,
+  modelMatcher,
+  scoreCandidate,
+  validateConfig,
+  type CategoriesConfig,
+  type CategoryConfig,
+} from "./compute-scores.ts";
 
-function makeConfig(overrides: Partial<CategoriesConfig> = {}): CategoriesConfig {
-  return {
-    expectedIntelligenceIndexVersion: 5.1,
-    costFloorPerTask: 0.25,
-    responseTimeFloorSeconds: 15,
-    frontierPriceCutoffPer1M: 4,
-    categories: {
-      codingHeavy: {
-        quality: { engineeringIndex: 0.6, intelligenceIndex: 0.4 },
-        pointsPerCostDoubling: 1.5,
-        pointsPerTimeDoubling: 1,
-      },
-    },
-    ...overrides,
-  };
-}
+const worker: CategoryConfig = {
+  quality: { coding: 1 },
+  taskSuite: "coding",
+  pointsPerCostDoubling: 5,
+  pointsPerTimeDoubling: 3,
+};
+const config: CategoriesConfig = {
+  costFloorPerTask: 0.25,
+  timeFloorSeconds: 300,
+  categories: { codingLight: worker },
+};
+const model: BenchmarkModel = {
+  id: "example-1.0",
+  listPriceInput: 1,
+  listPriceOutput: 5,
+  suites: { coding: { score: 70, inputCost: 3, outputCost: 1, seconds: 600 } },
+};
+const offer = { provider: "shop", model: "Example 1.0", priceInput: 1, priceOutput: 5 };
 
-function makeAaModel(priceInput: number, priceOutput: number): AaModel {
-  return {
-    id: "model-1",
-    name: "Example Model (High)",
-    slug: "example-model-high",
-    model_creator: { id: "creator-1" },
-    evaluations: {
-      artificial_analysis_intelligence_index: 45,
-      artificial_analysis_engineering_index: 48,
-      artificial_analysis_finance_and_accounting_index: 50,
-      artificial_analysis_strategy_and_ops_index: 52,
-    },
-    artificial_analysis_intelligence_index_cost: {
-      cost_per_task: { total_cost: 1.2 },
-    },
-    pricing: {
-      price_1m_input_tokens: priceInput,
-      price_1m_output_tokens: priceOutput,
-    },
-    performance_v3: {
-      mean_output_tokens_per_second: 100,
-      mean_time_to_first_answer_token_seconds: 5,
-    },
-  };
-}
+test("a costlier task lowers the score by the configured points per doubling", () => {
+  // $4 is two doublings above $1; 10 minutes is the reference time.
+  expect(scoreCandidate(offer, model, worker, config)?.score).toBe(60);
+});
 
-test("validateConfig requires a positive frontierPriceCutoffPer1M", () => {
-  expect(() => validateConfig(makeConfig(), 5.1)).not.toThrow();
-  expect(() => validateConfig(makeConfig({ frontierPriceCutoffPer1M: 0 }), 5.1)).toThrow(
-    /frontierPriceCutoffPer1M must be a positive number/,
+test("input and output cost follow the provider's own prices", () => {
+  const discounted = { ...offer, priceInput: 0.5, priceOutput: 10 };
+  expect(scoreCandidate(discounted, model, worker, config)?.breakdown.costPerTask).toBe(3.5);
+});
+
+test("offers below the cost floor earn no further credit", () => {
+  const at = (scale: number) =>
+    scoreCandidate({ ...offer, priceInput: scale, priceOutput: 5 * scale }, model, worker, config)
+      ?.score;
+  expect(at(0.01)).toBe(at(0.0625));
+});
+
+test("a provider discount does not bypass the list price limit", () => {
+  const limited = { ...worker, maxListPricePer1M: 4 };
+  const cheap = { ...offer, priceInput: 0.1, priceOutput: 0.5 };
+  expect(scoreCandidate(cheap, model, limited, config)).toBeNull();
+});
+
+test("offers above the cost per task limit are not rated", () => {
+  expect(scoreCandidate(offer, model, { ...worker, maxCostPerTask: 3.9 }, config)).toBeNull();
+  expect(scoreCandidate(offer, model, { ...worker, maxCostPerTask: 4 }, config)).not.toBeNull();
+});
+
+test("a model missing a needed suite is not rated", () => {
+  const needsAgentic: CategoryConfig = { ...worker, quality: { coding: 0.5, long_agentic: 0.5 } };
+  expect(scoreCandidate(offer, model, needsAgentic, config)).toBeNull();
+});
+
+test("provider names match LiveBench ids across vendor prefixes, word order and qualifiers", () => {
+  const ids = ["nemotron-super-vl-3.5", "gpt-6-luna", "ergo-1.0"];
+  const match = modelMatcher(
+    ids.map((id) => ({ ...model, id })),
+    { "Amazon Ergo": "ergo-1.0" },
   );
-  expect(() => validateConfig(makeConfig({ frontierPriceCutoffPer1M: -2 }), 5.1)).toThrow(
-    /frontierPriceCutoffPer1M must be a positive number/,
-  );
-  expect(() =>
-    validateConfig(makeConfig({ frontierPriceCutoffPer1M: undefined as unknown as number }), 5.1),
-  ).toThrow(/frontierPriceCutoffPer1M must be a positive number/);
+  expect(match("Nemotron 3.5 Super VL")?.id).toBe("nemotron-super-vl-3.5");
+  expect(match("OpenAI: GPT-6 Luna (≤ 272K tokens)")?.id).toBe("gpt-6-luna");
+  expect(match("Amazon Ergo")?.id).toBe("ergo-1.0");
+  expect(match("GPT-6 Luna Pro")).toBeUndefined();
+  expect(match("GPT-5.6 Luna")).toBeUndefined();
 });
 
-test("frontier cutoff excludes models at or above $4/1M AA list price", () => {
-  expect(isWithinFrontierCutoff({ aaPriceBlendedPer1M: 3.75 }, 4)).toBe(true);
-  expect(isWithinFrontierCutoff({ aaPriceBlendedPer1M: 4 }, 4)).toBe(false);
-  expect(isWithinFrontierCutoff({ aaPriceBlendedPer1M: 16 }, 4)).toBe(false);
+test("batch prices never stand in for the interactive price", () => {
+  const rows = cheapestPerModel([
+    { model: "Example (batch)", priceInput: 1, priceOutput: 2 },
+    { model: "Example (Peak)", priceInput: 4, priceOutput: 8 },
+    { model: "Example (Off-peak)", priceInput: 2, priceOutput: 4 },
+  ]);
+  expect(rows).toEqual([{ model: "Example", priceInput: 2, priceOutput: 4 }]);
 });
 
-test("discounted provider pricing cannot bypass the AA list frontier cutoff", () => {
-  // AA list price is (1 + 3*5) / 4 = $4/1M (frontier), even though OpenRouter batch
-  // offers it at half price ($2/1M blended).
-  const candidate: Candidate = {
-    provider: "openrouter",
-    model: "OpenAI: GPT-6.1 Terra",
-    priceInput: 0.5,
-    priceOutput: 2.5,
-  };
-  const variant = buildVariant(candidate, makeAaModel(1, 5));
-  expect(Array.isArray(variant)).toBe(false);
-  if (Array.isArray(variant)) return;
-
-  expect(variant.priceBlendedPer1M).toBe(2);
-  expect(variant.aaPriceBlendedPer1M).toBe(4);
-  expect(isWithinFrontierCutoff(variant, 4)).toBe(false);
-});
-
-test("non-frontier model passes cutoff and keeps provider-scaled cost per task", () => {
-  // AA list price is (0.3 + 3*1.2) / 4 = $0.975/1M; provider charges half ($0.4875/1M).
-  const candidate: Candidate = {
-    provider: "opencode-go",
-    model: "DeepSeek V4.1 Flash",
-    priceInput: 0.15,
-    priceOutput: 0.6,
-  };
-  const variant = buildVariant(candidate, makeAaModel(0.3, 1.2));
-  expect(Array.isArray(variant)).toBe(false);
-  if (Array.isArray(variant)) return;
-
-  expect(variant.aaPriceBlendedPer1M).toBeCloseTo(0.975);
-  expect(isWithinFrontierCutoff(variant, 4)).toBe(true);
-  expect(variant.costPerTask).toBeCloseTo(0.6);
+test("validateConfig rejects unknown suites and weights that do not sum to 1", () => {
+  const withCategory = (change: object) =>
+    ({ ...config, categories: { x: { ...worker, ...change } } }) as CategoriesConfig;
+  expect(() => validateConfig(config)).not.toThrow();
+  expect(() => validateConfig(withCategory({ quality: { charm: 1 } }))).toThrow(/unknown suites/);
+  expect(() => validateConfig(withCategory({ quality: { coding: 0.9 } }))).toThrow(/sum to 1/);
+  expect(() => validateConfig(withCategory({ maxCostPerTask: 0 }))).toThrow(/maxCostPerTask/);
 });
 
 test("source status distinguishes a cached fetch from this run even on the same day", () => {

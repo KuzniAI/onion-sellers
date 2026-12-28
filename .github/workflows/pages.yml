@@ -1,5 +1,5 @@
-# Publishes site/index.html + the latest provider pricing to GitHub Pages. Files are
-# copied by name so rankings and Artificial Analysis data can never be published.
+# Publishes site/ + config/categories.json + the latest ratings and pricing to GitHub
+# Pages. Data files are copied by name so nothing else on the branch gets published.
 # Runs when the layout changes (push to main), when the daily pipeline
 # stores new data (workflow_call; pushes made with GITHUB_TOKEN don't trigger
 # workflows, so the daily workflow calls this one explicitly), or manually.
@@ -10,7 +10,8 @@ on:
   push:
     branches: [main]
     paths:
-      - site/index.html
+      - site/**
+      - config/categories.json
       - .github/workflows/pages.yml
   workflow_call:
   workflow_dispatch:
@@ -45,8 +46,8 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site/data
-          cp site/index.html _site/
-          cp data-branch/latest/sources.json _site/data/
+          cp site/*.html config/categories.json _site/
+          cp data-branch/latest/{sources,recommendations}.json _site/data/
           for file in data-branch/latest/*/models-pricing.json; do
             install -D "$file" "_site/data/$(basename "$(dirname "$file")")/models-pricing.json"
           done

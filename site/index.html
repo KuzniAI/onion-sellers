@@ -6,7 +6,7 @@
     <title>Agentic Onion Sellers</title>
     <meta
       name="description"
-      content="Compare what AI coding providers charge for the same model, refreshed daily from their own price lists."
+      content="Rated AI coding models across providers by quality, cost and time per task, including an orchestrator and worker pair."
     />
     <link
       rel="icon"
@@ -17,6 +17,9 @@
       rel="stylesheet"
     />
     <style>
+      [hidden] {
+        display: none !important;
+      }
       * {
         box-sizing: border-box;
       }
@@ -26,6 +29,7 @@
         --paper: #fffaf0;
         --line: #e1cdb3;
         --dim: #71594b;
+        --green: #256049;
       }
       body {
         margin: 0;
@@ -43,11 +47,22 @@
         width: min(1060px, 94%);
         margin: auto;
       }
+      header,
+      nav,
+      .flex,
+      .tools {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
       header {
         padding: 22px 0 16px;
         border-bottom: 4px double var(--wine);
       }
-      h1 {
+      h1,
+      h2 {
         font:
           700 clamp(23px, 3vw, 32px)/1.2 "Playfair Display",
           Georgia,
@@ -55,39 +70,127 @@
         margin: 0;
         color: var(--wine);
       }
-      a {
-        color: var(--wine);
-      }
       small,
       footer {
         color: var(--dim);
         font-size: 13px;
       }
-      form {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        margin: 18px 0 10px;
+      nav {
+        margin: 18px 0;
       }
-      input,
-      select {
+      button,
+      select,
+      input {
         font: inherit;
         color: inherit;
+        accent-color: var(--wine);
+      }
+      button,
+      select,
+      .filters > summary {
+        cursor: pointer;
         background: var(--paper);
         border: 1px solid #c8af93;
         border-radius: 8px;
         padding: 9px 13px;
-        min-width: 0;
+        font-weight: 600;
       }
-      input {
-        flex: 1 1 240px;
+      button:hover,
+      summary:hover,
+      a {
+        color: var(--wine);
+      }
+      button[aria-pressed="true"] {
+        background: var(--wine);
+        color: white;
+        border-color: var(--wine);
+      }
+      .tabs {
+        display: flex;
+        gap: 4px;
+      }
+      .filters {
+        position: relative;
+      }
+      #choices {
+        position: absolute;
+        right: 0;
+        top: calc(100% + 6px);
+        width: min(275px, 90vw);
+        max-height: 60dvh;
+        overflow-y: auto;
+        border: 1px solid var(--line);
+        background: var(--paper);
+        padding: 16px;
+        box-shadow: 0 10px 24px #4112;
+        border-radius: 12px;
+        z-index: 3;
+      }
+      #choices label {
+        display: block;
+        padding: 6px 0;
+      }
+      .pick {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+        padding: 22px 26px;
+        background: var(--wine);
+        color: #fff9e9;
+        border-radius: 14px;
+      }
+      .pick h2 {
+        color: inherit;
+        margin: 5px 0;
+        font-size: clamp(22px, 3vw, 29px);
+      }
+      .pick section + section {
+        border-left: 1px solid #fff5;
+        padding-left: 24px;
+      }
+      .pick b {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1.6px;
+        color: #ffdfaa;
+      }
+      .pick strong {
+        font: 700 24px Georgia;
+        white-space: nowrap;
+      }
+      .pick section {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .pick .flex {
+        gap: 4px 12px;
+      }
+      .pick .flex b {
+        flex: 1;
+      }
+      .pick strong span {
+        font: 600 13px system-ui;
+      }
+      .score-guide {
+        margin-top: 9px;
+        font-size: 13px;
+        color: var(--dim);
+      }
+      .score-guide p {
+        margin: 4px 0;
+      }
+      .tools {
+        margin: 20px 0 10px;
+      }
+      .tools label {
+        font-size: 13px;
       }
       .wrap {
         overflow: auto;
         border: 1px solid var(--line);
         border-radius: 12px;
         background: var(--paper);
-        margin-top: 8px;
+        container-type: inline-size;
       }
       table {
         width: 100%;
@@ -96,13 +199,14 @@
       }
       th,
       td {
-        padding: 10px clamp(6px, 2vw, 16px);
+        padding: 12px 16px;
         border-bottom: 1px solid var(--line);
       }
       thead th {
         color: var(--dim);
         font-size: 12px;
         background: #efe1ca;
+        white-space: nowrap;
       }
       th:first-child {
         text-align: left;
@@ -115,55 +219,347 @@
         display: block;
         font-weight: 400;
       }
-      .stale {
-        color: #833f06;
+      .score {
+        font-size: 17px;
         font-weight: 600;
+      }
+      .gap {
+        font-weight: 600;
+        color: var(--wine);
+        white-space: nowrap;
+      }
+      .close {
+        color: var(--green);
+        background: #e5efdc;
+        border-radius: 6px;
+        padding: 4px 7px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .more {
+        display: block;
+        margin: 14px auto;
+      }
+      .detail td {
+        text-align: left;
+        background: #f8efdf;
+      }
+      .offer {
+        display: flex;
+        justify-content: space-between;
+        gap: 6px 14px;
+        flex-wrap: wrap;
+        padding: 9px 0;
+        font-size: 14px;
+      }
+      .offer + .offer {
+        border-top: 1px dashed #cebca6;
+      }
+      .offer small {
+        width: 100%;
+      }
+      .row {
+        background: none;
+        border: none;
+        text-align: left;
+        padding: 0;
+        display: block;
+        width: 100%;
+      }
+      .row:before {
+        content: "＋";
+        color: var(--wine);
+        margin-right: 6px;
+      }
+      .row[aria-expanded="true"]:before {
+        content: "−";
+      }
+      .matrix th:first-child {
+        position: sticky;
+        left: 0;
+        background: var(--paper);
+        min-width: 145px;
+        max-width: 235px;
+      }
+      .matrix td {
+        white-space: nowrap;
       }
       footer {
         padding: 22px 0;
+      }
+      footer details {
+        border-top: 1px solid var(--line);
+        padding: 14px 0;
+      }
+      footer summary {
+        color: var(--wine);
+        font-size: 15px;
+      }
+
+      #sources {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 20px;
+        margin: 12px 0;
+        color: var(--ink);
+        font-size: 14px;
+        overflow-wrap: anywhere;
+      }
+      #sources > .flex {
+        gap: 4px 16px;
+      }
+      #sources h2 {
+        font-size: 21px;
+      }
+      #sources .feed {
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+        margin-top: 12px;
+      }
+      #sources details {
+        padding: 10px 0 0;
+        border: none;
+      }
+      #directory {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(139px, 100%), 1fr));
+        gap: 4px 14px;
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0;
+      }
+      #directory a {
+        display: block;
+        padding: 7px 0;
+        text-underline-offset: 3px;
+      }
+      #status {
+        color: var(--green);
+      }
+      #sources .alert,
+      #date .alert {
+        color: #833f06;
+        font-weight: 600;
+      }
+      #date a {
+        display: block;
+      }
+      #exceptions {
+        background: #ffedc9;
+        border-radius: 6px;
+        padding: 10px;
+        margin-top: 12px;
+      }
+      #exceptions p {
+        margin: 0;
+      }
+      #exceptions .flex {
+        gap: 3px 12px;
+        padding: 4px 0;
+      }
+      @container (max-width:720px) {
+        th,
+        td {
+          padding: 10px 7px;
+        }
+        .quality {
+          display: none;
+        }
+        .score {
+          font-size: 17px;
+        }
+      }
+      @container (max-width:530px) {
+        .time {
+          display: none;
+        }
+        table,
+        .row {
+          font-size: 13px;
+        }
+        th,
+        td {
+          padding: 10px 4px;
+        }
+        small {
+          font-size: 12px;
+        }
+        .close {
+          padding: 3px;
+        }
+        .score {
+          font-size: 15px;
+        }
+      }
+      @media (max-width: 680px) {
+        header,
+        nav {
+          gap: 9px;
+        }
+        nav {
+          margin: 12px 0;
+        }
+        .tabs {
+          order: 3;
+          width: 100%;
+        }
+        .tabs button {
+          flex: 1;
+          padding: 9px 2px;
+          font-size: 14px;
+        }
+        .pick {
+          grid-template-columns: 1fr;
+          padding: 16px;
+          gap: 12px;
+        }
+        .pick section + section {
+          padding: 10px 0 0;
+          border: 0;
+          border-top: 1px solid #fff5;
+        }
+        .pick strong {
+          font-size: 21px;
+        }
+        .pick h2 {
+          font-size: 20px;
+        }
+        .pick,
+        select,
+        .filters > summary {
+          font-size: 14px;
+        }
+        .tools {
+          gap: 6px;
+          margin: 12px 0;
+        }
+        select,
+        .filters > summary {
+          padding: 10px 7px;
+        }
       }
     </style>
   </head>
   <body>
     <header>
       <h1>🧅 Agentic Onion Sellers</h1>
-      <small id="date"></small>
+      <div><a href="prices.html">All prices</a> · <small id="date"></small></div>
     </header>
-    <main>
-      <form id="controls">
-        <input id="search" type="search" placeholder="Find a model" aria-label="Find a model" />
-        <select id="provider" aria-label="Provider">
-          <option value="">All providers</option>
-        </select>
-        <select id="sort" aria-label="Sort by">
-          <option value="name">Sort by model</option>
-          <option value="input">Cheapest input</option>
-          <option value="output">Cheapest output</option>
-        </select>
-      </form>
-      <small id="count" aria-live="polite"></small>
+    <main id="app">
+      <nav aria-label="Rankings" hidden>
+        <select id="task" aria-label="Task"></select>
+        <div class="tabs">
+          <button>By model</button><button>By provider</button><button>Compare</button>
+        </div>
+        <details class="filters">
+          <summary id="filterLabel">Providers</summary>
+          <div id="choices"></div>
+        </details>
+      </nav>
+      <div id="pick"></div>
+      <div class="tools" hidden>
+        <b id="count" aria-live="polite"></b>
+        <div>
+          <label id="domLabel"><input type="checkbox" id="dom" /> Include dominated</label>
+        </div>
+      </div>
       <div id="results">Setting ze tables…</div>
     </main>
     <footer>
+      <details>
+        <summary>How ze dish is scored</summary>
+        <p id="metrics"></p>
+        <p id="method"></p>
+        <label
+          >Highlight gaps up to
+          <select id="threshold">
+            <option>0.5</option>
+            <option selected>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+          points</label
+        >
+        <p>
+          Quality mixes LiveBench suite scores from 0 to 100. Each doubling of cost above $1 per
+          task, or of time above 10 minutes, costs points. Halving earns points down to the
+          configured floors. Ties go to the cheaper offer. A dominated model has another option with
+          at least as much quality, no higher cost and no longer time, with at least one
+          improvement.
+        </p>
+        <p>
+          Cost per task is LiveBench's measured cost, rescaled to each provider's prices.
+          Subscription limits are not included. LiveBench runs most models at their highest effort,
+          so your cost and quality can differ. Models it has not tested are only on the
+          <a href="prices.html">price list</a>.
+        </p>
+      </details>
+      <section id="sources" aria-labelledby="sourceTitle" hidden>
+        <div class="flex">
+          <h2 id="sourceTitle">Data sources</h2>
+          <strong id="status"></strong>
+        </div>
+        <div class="alert" id="exceptions"></div>
+        <div class="flex feed">
+          <span
+            >Benchmarks · <a href="https://livebench.ai/">LiveBench ↗</a>
+            <span id="release"></span></span
+          ><small id="benchmark"></small>
+        </div>
+        <div class="flex feed"><strong id="pricing"></strong><small id="pricingDate"></small></div>
+        <details>
+          <summary>Browse all pricing sources</summary>
+          <ul id="directory"></ul>
+        </details>
+      </section>
       <p>
-        Prices are USD per 1M tokens, as listed by each provider. Some providers sell subscriptions
-        and only count usage against these rates. Check the provider's page before you buy.
+        Ratings are our own, calculated from
+        <a href="https://livebench.ai/">LiveBench</a> results, used under
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and provider prices.
+        LiveBench does not endorse them.
       </p>
-      <p id="sources"></p>
       <p>
         Inspired by René's onion-selling disguise in 'Allo 'Allo!. Built by
-        <a href="https://github.com/KuzniAI/onion-sellers">KuźnAI</a>. Good moaning.
+        <a href="https://github.com/KuzniAI/onion-sellers">KuźnAI</a>.
       </p>
+      <p class="signoff">Good moaning.</p>
     </footer>
 
     <script>
+      const providerNames = new Map();
+      // One dish per category; anything new falls back to ze baguette.
+      const CATEGORY_EMOJI = {
+        codingHeavy: "🍷",
+        codingLight: "🥐",
+        codeReview: "🧀",
+        llmWiki: "🥖",
+      };
+      const TASK_LABELS = {
+        codingHeavy: "Coding heavy (orchestrator)",
+        codingLight: "Coding light (worker)",
+        llmWiki: "LLM wiki",
+      };
+      const SUITE_LABELS = {
+        long_agentic: "Long agentic",
+        coding: "Coding",
+        reasoning: "Reasoning",
+        research: "Research",
+        data_analysis: "Data analysis",
+      };
       const STALE_MS = 36 * 60 * 60 * 1000;
-      const $ = (id) => document.getElementById(id);
+
       const ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
       const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ESCAPES[c]);
-      const money = (n) => (n === 0 ? "Free" : "$" + Number(n.toFixed(4)));
       const fmtDate = (iso) =>
         new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
+      const titleCase = (key) => {
+        if (TASK_LABELS[key]) return TASK_LABELS[key];
+        const words = key.replace(/([A-Z])/g, " $1").toLowerCase();
+        return words[0].toUpperCase() + words.slice(1);
+      };
 
       async function getJson(url) {
         // Pages serves JSON with max-age=600; revalidate so a fresh deploy shows up immediately.
@@ -172,76 +568,344 @@
         return res.json();
       }
 
-      async function loadOffers(provider) {
-        const { models } = await getJson(
-          `data/${encodeURIComponent(provider.id)}/models-pricing.json`,
-        );
-        return models.map((m) => {
-          // OpenRouter prefixes names with the lab ("OpenAI: ..."); drop it so the same
-          // model from different sellers sorts together.
-          const name = m.model.replace(/^[^:]+: /, "");
-          return {
-            provider,
-            name,
-            key: name.toLowerCase().replace(/[^a-z0-9.]+/g, " "),
-            input: m.priceInput ?? m.price1mInput,
-            output: m.priceOutput ?? m.price1mOutput,
-            tier: m.tier && m.tier !== "Default" ? m.tier : "",
-          };
-        });
+      function renderMeta(recs, { benchmark, providers }) {
+        const overdue = Date.now() - Date.parse(recs.generatedAt) > STALE_MS;
+        const current = (s) => s.status === "refreshed";
+        const sorted = providers.toSorted((a, b) => a.name.localeCompare(b.name));
+        const recent = sorted.filter(current);
+        const issues = sorted.filter((p) => !current(p));
+        const count = issues.length + Number(!current(benchmark));
+        const warning = [
+          overdue ? "Rankings overdue" : "",
+          count === 1 ? "1 source needs attention" : count ? `${count} sources need attention` : "",
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        $("date").innerHTML =
+          "Ranked " +
+          esc(fmtDate(recs.generatedAt)) +
+          (warning ? `<a class="alert" href="#sources">${warning} ↓</a>` : "");
+        $("status").textContent = warning || "✓ All sources up to date";
+        $("status").classList.toggle("alert", Boolean(warning));
+        const stamp = (s) =>
+          s.fetchedAt
+            ? `<time datetime="${esc(s.fetchedAt)}">${esc(fmtDate(s.fetchedAt))}</time>`
+            : "Unavailable";
+        const describe = (s) => (s.status === "cached" ? "Cached · " : "") + stamp(s);
+        $("release").textContent = "release " + benchmark.release;
+        $("benchmark").innerHTML = describe(benchmark);
+        $("benchmark").classList.toggle("alert", !current(benchmark));
+        const link = (p) =>
+          /^https?:\/\//i.test(p.docs)
+            ? `<a href="${esc(p.docs)}">${esc(p.name)} ↗</a>`
+            : esc(p.name);
+        $("exceptions").innerHTML =
+          (overdue
+            ? "<p>Last ranking update was over 36 hours ago. Dates below refer to that snapshot.</p>"
+            : "") +
+          issues
+            .map((p) => `<div class="flex">${link(p)}<span>${describe(p)}</span></div>`)
+            .join("");
+        $("exceptions").hidden = !overdue && !issues.length;
+        $("pricing").textContent =
+          `Pricing · ${issues.length ? recent.length + " of " : ""}${sorted.length} providers`;
+        const dates = recent.map((p) => p.fetchedAt).sort();
+        $("pricingDate").textContent = [
+          ...new Set([dates[0], dates.at(-1)].filter(Boolean).map(fmtDate)),
+        ].join(" – ");
+        $("directory").innerHTML = sorted.map((p) => `<li>${link(p)}</li>`).join("");
+        $("metrics").textContent = recs.modelsRated + " models rated";
       }
-
-      function render(offers) {
-        const words = $("search").value.toLowerCase().split(/\s+/).filter(Boolean);
-        const id = $("provider").value;
-        const sort = $("sort").value;
-        const byName = (a, b) =>
-          a.key.localeCompare(b.key, undefined, { numeric: true }) || a.input - b.input;
-        const rows = offers
-          .filter((o) => !id || o.provider.id === id)
-          .filter((o) => words.every((w) => o.name.toLowerCase().includes(w)))
-          .sort((a, b) => (sort === "name" ? 0 : a[sort] - b[sort]) || byName(a, b));
-        $("count").textContent = `${rows.length} offers`;
-        const body = rows
+      const $ = (id) => document.getElementById(id);
+      const provider = (id) => providerNames.get(id) ?? id;
+      const cost = (r) => r.breakdown.costPerTask;
+      const seconds = (r) => r.breakdown.timePerTaskSeconds;
+      const quality = (r) => r.breakdown.quality;
+      const price = (r) => "$" + cost(r).toFixed(cost(r) < 0.1 ? 4 : cost(r) < 1 ? 3 : 2);
+      const duration = (r) => Math.max(1, Math.round(seconds(r) / 60)) + " min";
+      const nameOf = (r) => esc(r.model.replace(/^[^:]+: /, ""));
+      const model = nameOf;
+      const variant = (r) => r.benchmarkModel;
+      const signed = (n) => (n > 0 ? "+" : "") + n.toFixed(2);
+      function detail(r) {
+        const b = r.breakdown;
+        const suites = Object.entries(b.suites).map(([k, v]) => SUITE_LABELS[k] + " " + v);
+        return `<div class="offer"><b>${esc(provider(r.provider))} · ${esc(r.model)}</b><span>${r.score.toFixed(1)} pts · ${price(r)}/task · ${duration(r)}</span>
+<small>${suites.join(" · ")} · Cost ${signed(b.costAdjustment)} pts · Time ${signed(b.timeAdjustment)} pts · $${r.priceInput} in / $${r.priceOutput} out per 1M</small></div>`;
+      }
+      function dominates(a, b) {
+        return (
+          quality(a) >= quality(b) &&
+          cost(a) <= cost(b) &&
+          seconds(a) <= seconds(b) &&
+          (quality(a) > quality(b) || cost(a) < cost(b) || seconds(a) < seconds(b))
+        );
+      }
+      function card(r, label) {
+        return `<section>
+            <div class="flex"><b>${label}</b><strong><span>Score</span> ${r.score.toFixed(1)}</strong></div>
+            <h2>${nameOf(r)}</h2>
+            ${esc(provider(r.provider))} · ${price(r)}/task · ${duration(r)}
+          </section>`;
+      }
+      // Best orchestrator and worker, from any seller and from one seller. Scores in the two
+      // categories are both in quality points, so the best single seller has the highest sum.
+      function pairPanel(categories, active) {
+        const top = (task, ids) =>
+          ids
+            .flatMap((id) => categories[task][id] ?? [])
+            .sort((a, b) => b.score - a.score || cost(a) - cost(b))[0];
+        const pair = (ids) => [top("codingHeavy", ids), top("codingLight", ids)];
+        const any = pair(active);
+        if (!any[0] || !any[1]) return "";
+        const single = active
+          .map((id) => pair([id]))
+          .filter(([heavy, light]) => heavy && light)
+          .sort((a, b) => b[0].score + b[1].score - a[0].score - a[1].score)[0];
+        const same = single && any.every((r, i) => variant(r) === variant(single[i]));
+        const note = !single
+          ? "No single selected provider sells a rated model for both roles."
+          : same
+            ? `You can buy both from ${esc(provider(single[0].provider))}.`
+            : `All from one provider: ${esc(provider(single[0].provider))}, with ${nameOf(single[0])} as orchestrator and ${nameOf(single[1])} as worker.`;
+        return `<div class="pick">${card(any[0], "Orchestrator")}${card(any[1], "Worker")}</div>
+          <p class="score-guide">The orchestrator plans and delegates. The worker writes the code. ${note} Costs are per long agentic task and per coding task, so do not compare them with each other.</p>`;
+      }
+      function recommendations(best, rows) {
+        const savings = (r) => (cost(best) > 0 ? Math.round(100 * (1 - cost(r) / cost(best))) : 0);
+        function advantage(r) {
+          if (savings(r) > 0) return `Save ${savings(r)}%`;
+          const faster = Math.round((seconds(best) - seconds(r)) / 60);
+          if (faster > 0) return `${faster} min faster`;
+          if (quality(r) > quality(best))
+            return `+${(quality(r) - quality(best)).toFixed(1)} quality pts`;
+          return "";
+        }
+        const eligible = (r) => variant(r) !== variant(best) && !rows.some((a) => dominates(a, r));
+        const alt =
+          rows.find((r) => cost(best) > 0 && cost(r) <= cost(best) * 0.6 && eligible(r)) ??
+          rows.find((r) => advantage(r) && eligible(r));
+        function breakdown(r) {
+          const { costAdjustment, timeAdjustment } = r.breakdown;
+          return `Quality ${quality(r)} · Cost ${signed(costAdjustment)} pts · Time ${signed(timeAdjustment)} pts`;
+        }
+        const guide = "Score ranks task quality adjusted for cost and speed. Higher is better.";
+        if (!alt)
+          return `<div class="pick">${card(best, "Chef’s pick")}
+            <section><b>How it scored</b><p>${breakdown(best)}</p>${guide}</section></div>`;
+        const gap = (best.score - alt.score).toFixed(1);
+        const label = advantage(alt) + " · " + (gap === "0.0" ? "Tied" : gap + " pts behind");
+        return `<div class="pick">${card(best, "Chef’s pick")}${card(alt, label)}</div>
+          <details class="score-guide"><summary>${guide}</summary>
+            <p><b>Chef’s pick</b> · ${breakdown(best)}</p>
+            <p><b>${advantage(alt)}</b> · ${breakdown(alt)}</p>
+          </details>`;
+      }
+      function init(recs, config) {
+        const categories = Object.keys(recs.categories);
+        const ids = Object.keys(recs.categories[categories[0]]).filter((id) =>
+          categories.some((k) => recs.categories[k][id]?.length),
+        );
+        let mode = 0,
+          expanded = false,
+          selected = [...ids];
+        try {
+          const saved = JSON.parse(localStorage.getItem("onion-providers"));
+          const valid = ids.filter((id) => saved?.includes(id));
+          if (valid.length) selected = valid;
+        } catch {}
+        let compare = [...new Set([...selected, ...ids])].slice(
+          0,
+          Math.min(4, Math.max(2, selected.length)),
+        );
+        const tabs = document.querySelectorAll(".tabs button");
+        $("task").innerHTML = categories
           .map(
-            (o) =>
-              `<tr><th scope="row">${esc(o.name)}<small>${esc([o.provider.name, o.tier].filter(Boolean).join(" · "))}</small></th><td>${money(o.input)}</td><td>${money(o.output)}</td></tr>`,
+            (k) =>
+              `<option value="${esc(k)}">${CATEGORY_EMOJI[k] ?? ""} ${esc(titleCase(k))}</option>`,
           )
           .join("");
-        $("results").innerHTML =
-          `<div class="wrap"><table aria-label="Model prices"><thead><tr><th scope="col">Model · provider</th><th scope="col">Input / 1M</th><th scope="col">Output / 1M</th></tr></thead><tbody>${body}</tbody></table></div>`;
-      }
-
-      async function main() {
-        try {
-          const { providers, generatedAt } = await getJson("data/sources.json");
-          const available = providers.filter((p) => p.fetchedAt);
-          const offers = (await Promise.all(available.map(loadOffers))).flat();
-          const stale = Date.now() - Date.parse(generatedAt) > STALE_MS;
-          $("date").textContent =
-            `Prices checked ${fmtDate(generatedAt)}` + (stale ? " · update overdue" : "");
-          $("date").classList.toggle("stale", stale);
-          $("sources").innerHTML =
-            "Price lists: " +
-            providers
+        document.querySelectorAll("nav,.tools").forEach((el) => (el.hidden = false));
+        const menu = document.querySelector(".filters");
+        document.addEventListener("click", (e) => {
+          if (!menu.contains(e.target)) menu.open = false;
+        });
+        menu.onkeydown = (e) => {
+          if (e.key === "Escape") {
+            menu.open = false;
+            $("filterLabel").focus();
+          }
+        };
+        function filters() {
+          const active = mode === 2 ? compare : selected;
+          $("choices").innerHTML =
+            (mode === 2 ? "<small>Choose 2–4 providers</small>" : "<button>Choose all</button>") +
+            ids
               .map(
-                (p) =>
-                  `<a href="${esc(p.docs)}">${esc(p.name)}</a>` +
-                  (p.status === "refreshed"
-                    ? ""
-                    : ` <span class="stale">(${p.fetchedAt ? "from " + esc(fmtDate(p.fetchedAt)) : "unavailable"})</span>`),
+                (id) =>
+                  `<label><input type="checkbox" value="${esc(id)}" ${active.includes(id) ? "checked" : ""}> ${esc(provider(id))}</label>`,
               )
-              .join(" · ");
-          $("provider").insertAdjacentHTML(
-            "beforeend",
-            available.map((p) => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join(""),
+              .join("");
+          const update = () => {
+            for (const input of $("choices").querySelectorAll("input")) {
+              input.disabled = input.checked
+                ? active.length <= (mode === 2 ? 2 : 1)
+                : mode === 2 && active.length >= 4;
+            }
+            $("filterLabel").textContent =
+              mode !== 2 && active.length === ids.length
+                ? "All providers"
+                : active.length + (active.length === 1 ? " provider" : " providers");
+          };
+          update();
+          $("choices").onchange = (e) => {
+            const id = e.target.value;
+            if (e.target.checked) active.push(id);
+            else active.splice(active.indexOf(id), 1);
+            if (mode !== 2) save();
+            update();
+            reset();
+          };
+          const all = $("choices").querySelector("button");
+          if (all)
+            all.onclick = () => {
+              selected = [...ids];
+              save();
+              filters();
+              reset();
+            };
+        }
+        function save() {
+          if (selected.length >= 2 && selected.length <= 4) compare = [...selected];
+          try {
+            localStorage.setItem("onion-providers", JSON.stringify(selected));
+          } catch {}
+        }
+        function reset() {
+          expanded = false;
+          render();
+        }
+        function render() {
+          const matrix = mode === 2,
+            byProvider = mode === 1;
+          tabs.forEach((b, i) => b.setAttribute("aria-pressed", mode === i));
+          $("domLabel").hidden = mode !== 0;
+          const task = $("task").value,
+            c = config.categories[task];
+          $("method").textContent = c
+            ? [
+                c.description,
+                ...Object.entries(c.quality)
+                  .filter(([, w]) => w)
+                  .map(([k, w]) => SUITE_LABELS[k] + " " + Math.round(w * 100) + "%"),
+                "Cost and time per " + SUITE_LABELS[c.taskSuite].toLowerCase() + " task",
+                c.maxListPricePer1M
+                  ? `Only models listed below $${c.maxListPricePer1M}/1M blended tokens`
+                  : "",
+                c.maxCostPerTask ? `Only offers up to $${c.maxCostPerTask} per task` : "",
+                c.pointsPerCostDoubling + " pts per cost doubling",
+                c.pointsPerTimeDoubling + " pts per time doubling",
+              ]
+                .filter(Boolean)
+                .join(" · ")
+            : "";
+          const active = matrix ? compare : selected;
+          let rows = active
+            .flatMap((id) => recs.categories[task][id] ?? [])
+            .sort((a, b) => b.score - a.score || cost(a) - cost(b));
+          if (!rows.length) {
+            $("results").textContent = "No scored offers for this selection.";
+            $("pick").innerHTML = "";
+            $("count").textContent = "";
+            return;
+          }
+          const best = rows[0];
+          const gap = (r) => (best.score - r.score).toFixed(1);
+          $("pick").innerHTML =
+            (task === "codingHeavy" || task === "codingLight"
+              ? pairPanel(recs.categories, active)
+              : "") || recommendations(best, rows);
+          let groups = Object.values(
+            Object.groupBy(rows, byProvider ? (r) => r.provider : variant),
           );
-          $("controls").oninput = $("controls").onchange = () => render(offers);
-          $("controls").onsubmit = (e) => e.preventDefault();
-          render(offers);
-        } catch (err) {
+          if (mode === 0 && !$("dom").checked)
+            groups = groups.filter(([r]) => r === best || !rows.some((a) => dominates(a, r)));
+          $("count").textContent =
+            groups.length +
+            (byProvider ? " providers" : matrix ? " models · $ per task" : " models") +
+            " · " +
+            rows.length +
+            " offers";
+          const head = matrix
+            ? compare.map((id) => '<th scope="col">' + esc(provider(id)) + "</th>").join("")
+            : '<th scope="col">Score</th><th scope="col">Gap</th><th scope="col" class="quality">Quality</th><th scope="col">$/task</th><th scope="col" class="time">Time</th>';
+          const body = groups
+            .slice(0, expanded ? groups.length : 8)
+            .map((g, i) => {
+              const r = g[0],
+                diff = gap(r);
+              const other = new Set(g.map((x) => x.provider)).size - 1;
+              const title = byProvider ? esc(provider(r.provider)) : model(r);
+              const subtitle = byProvider
+                ? model(r)
+                : matrix
+                  ? ""
+                  : esc(provider(r.provider)) + (other ? " +" + other : "");
+              const cells = matrix
+                ? compare
+                    .map((id) => {
+                      const match = g.find((x) => x.provider === id);
+                      return !match
+                        ? "<td>—</td>"
+                        : `<td>${cost(match) === cost(r) ? '<b class="close">' + price(match) + "</b>" : price(match)}</td>`;
+                    })
+                    .join("")
+                : `<td class="score">${r.score.toFixed(1)}</td><td class="gap"><span class="${Number(diff) <= Number($("threshold").value) ? "close" : ""}">${diff === "0.0" ? "Lead" : "−" + diff}</span></td><td class="quality">${quality(r).toFixed(1)}</td><td>${price(r)}</td><td class="time">${duration(r)}</td>`;
+              return `<tr><th scope="row"><button class="row" aria-expanded="false" aria-controls="detail${i}">${title}<small>${subtitle}</small></button></th>${cells}</tr><tr hidden class="detail" id="detail${i}"><td colspan="${matrix ? compare.length + 1 : 6}">${g.map(detail).join("")}</td></tr>`;
+            })
+            .join("");
           $("results").innerHTML =
-            `<p class="error">Sacré bleu! Could not load prices (${esc(err.message)}).</p>`;
+            `<div class="wrap"><table aria-label="${esc(titleCase(task))} rankings"><thead><tr><th scope="col">${byProvider ? "Provider · top model" : "Model"}</th>${head}</tr></thead><tbody>${body}</tbody></table></div>${matrix ? "<small>Lowest price highlighted · — No matching scored offer</small>" : ""}${groups.length > 8 ? '<button class="more">' + (expanded ? "Show fewer" : "Show all " + groups.length) + "</button>" : ""}`;
+        }
+        $("results").onclick = (e) => {
+          const button = e.target.closest("button");
+          if (!button) return;
+          if (button.matches(".more")) {
+            expanded = !expanded;
+            render();
+            document.querySelectorAll(".row")[expanded ? 8 : 0].focus();
+            return;
+          }
+          const row = $(button.getAttribute("aria-controls"));
+          row.hidden = !row.hidden;
+          button.setAttribute("aria-expanded", !row.hidden);
+        };
+        tabs.forEach(
+          (b, i) =>
+            (b.onclick = () => {
+              mode = i;
+              filters();
+              reset();
+            }),
+        );
+        for (const id of ["task", "dom", "threshold"]) $(id).onchange = reset;
+        filters();
+        render();
+      }
+      async function main() {
+        const app = document.getElementById("app");
+        try {
+          const [recs, config, manifest] = await Promise.all([
+            getJson("data/recommendations.json"),
+            getJson("categories.json"),
+            getJson("data/sources.json"),
+          ]);
+          for (const p of manifest.providers) providerNames.set(p.id, p.name);
+          renderMeta(recs, manifest);
+          $("sources").hidden = false;
+          init(recs, config);
+        } catch (err) {
+          app.innerHTML = `<p class="error">Sacré bleu! Could not load recommendations (${esc(err.message)}).</p>`;
         }
       }
 

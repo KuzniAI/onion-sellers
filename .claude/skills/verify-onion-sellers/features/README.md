@@ -10,9 +10,9 @@ User-facing behavior to verify. Read this, then the matching feature file.
 
 ## Features
 
-- [Public prices](./public-prices.md): the page published to GitHub Pages.
-- [Refresh and rank](./refresh-and-rank.md): the pipeline, model mapping and its failure exit.
-- [Browse rankings](./browse-rankings.md) (local only): task, chef's pick, row detail, efforts and dominated models.
+- [Public prices](./public-prices.md): every offer, rated or not.
+- [Refresh and rank](./refresh-and-rank.md): the pipeline, model matching and its failure exit.
+- [Browse rankings](./browse-rankings.md): task, chef's pick, row detail, efforts and dominated models.
 - [Filter and compare](./filter-and-compare.md): provider filter, By provider and Compare views.
 - [Data sources](./data-sources.md): freshness status, source list and narrow screens.
 - [Repair a parser](./repair-parser.md): the `npm run repair` command.
