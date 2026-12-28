@@ -11,7 +11,6 @@ import {
 
 function makeConfig(overrides: Partial<CategoriesConfig> = {}): CategoriesConfig {
   return {
-    topNPerProvider: 3,
     expectedIntelligenceIndexVersion: 5.1,
     costFloorPerTask: 0.25,
     responseTimeFloorSeconds: 15,

@@ -74,7 +74,6 @@ interface CategoryConfig {
 }
 
 export interface CategoriesConfig {
-  topNPerProvider: number;
   expectedIntelligenceIndexVersion: number;
   // "Cheap enough" and "fast enough": below these, no further credit is earned.
   costFloorPerTask: number;
@@ -100,6 +99,8 @@ interface ScoredCandidate {
   breakdown: Record<QualityMetric, number> & {
     // This category's quality mix, in index points.
     quality: number;
+    costAdjustment: number;
+    timeAdjustment: number;
     // Estimated USD for one Intelligence Index task at this provider's prices.
     costPerTask: number;
     // Seconds until a 500-token answer is complete, thinking time included.
@@ -345,6 +346,8 @@ function scoreVariant(
     score: round(score, 1),
     breakdown: {
       quality: round(quality, 1),
+      costAdjustment: round(-category.pointsPerCostDoubling * costDoublings, 2),
+      timeAdjustment: round(-category.pointsPerTimeDoubling * timeDoublings, 2),
       costPerTask: round(variant.costPerTask, 4),
       responseTimeSeconds: round(variant.responseTimeSeconds, 1),
       ...variant.quality,
@@ -445,16 +448,10 @@ export async function computeScores(): Promise<void> {
       .sort((a, b) => b.score - a.score || a.breakdown.costPerTask - b.breakdown.costPerTask);
 
     categories[categoryName] = Object.fromEntries(
-      pricingSources.map((source) => {
-        // Sorted best-first, so the first row seen for a model is its best effort.
-        const bestPerModel = new Map<string, ScoredCandidate>();
-        for (const row of scored) {
-          if (row.provider === source.id && !bestPerModel.has(row.model)) {
-            bestPerModel.set(row.model, row);
-          }
-        }
-        return [source.id, [...bestPerModel.values()].slice(0, config.topNPerProvider)];
-      }),
+      pricingSources.map((source) => [
+        source.id,
+        scored.filter((row) => row.provider === source.id),
+      ]),
     );
   }
 
@@ -465,7 +462,6 @@ export async function computeScores(): Promise<void> {
     JSON.stringify(
       {
         generatedAt: new Date().toISOString(),
-        topNPerProvider: config.topNPerProvider,
         frontierPriceCutoffPer1M: config.frontierPriceCutoffPer1M,
         candidatesConsidered: modelsScored,
         variantsConsidered: variants.length,
