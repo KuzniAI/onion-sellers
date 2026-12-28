@@ -1,7 +1,7 @@
-# Refreshes provider pricing once a day, stores it on the orphan `data` branch
+# Refreshes pricing and ratings once a day, stores them on the orphan `data` branch
 # (latest/ + history/YYYY-MM-DD/), and calls pages.yml to redeploy the page when
-# the latest data changed. This repository is public, so Artificial Analysis data and
-# anything computed from it must stay out of this workflow (see README, "Licensing").
+# the latest data changed. This repository is public, so only add benchmark sources whose
+# licence allows it (see README, "Licensing").
 
 name: Daily pipeline
 
@@ -49,8 +49,8 @@ jobs:
             git worktree add --orphan -b data data-branch
           fi
 
-      # Lets refresh.ts keep the previous pricing file when a parser fails.
-      - name: Seed previous pricing data
+      # Lets the run keep the previous file when a parser or LiveBench fails.
+      - name: Seed previous data
         run: |
           mkdir -p data
           for file in data-branch/latest/*/models-pricing.json; do
@@ -59,13 +59,16 @@ jobs:
             mkdir -p "data/$src"
             cp "$file" "data/$src/"
           done
+          if [ -d data-branch/latest/livebench ]; then
+            cp -r data-branch/latest/livebench data/
+          fi
 
       # A nonzero exit (parser mismatch or network failure) fails this step immediately,
       # so the commit/build/deploy steps below are skipped and the published page is
       # left unchanged. Pi parser repair refuses to run here (CI/GITHUB_ACTIONS are set);
       # a parser failure instead triggers repair.yml, which opens a PR with a rewrite.
       - name: Run pipeline
-        run: npm run prices
+        run: npm start
 
       - name: Commit data snapshot
         id: snapshot
@@ -75,7 +78,8 @@ jobs:
           rm -rf data-branch/latest
           for dest in latest "history/$day"; do
             mkdir -p "data-branch/$dest"
-            cp data/sources.json "data-branch/$dest/"
+            cp data/recommendations.json data/sources.json "data-branch/$dest/"
+            cp -r data/livebench "data-branch/$dest/"
             while IFS= read -r src; do
               mkdir -p "data-branch/$dest/$src"
               cp "data/$src/models-pricing.json" "data-branch/$dest/$src/"

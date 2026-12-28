@@ -15,7 +15,7 @@ The footer says how fresh the data is and links each pricing source.
 
 ## Driving it with verify.ts
 
-Preconditions: baseline with benchmark data. Use `drive-rankings`.
+Preconditions: baseline.
 
 - **Status.** `text:#status text:#pricing text:#benchmark`. A clean run says `All sources up to date`; the provider count matches `sources.json`.
 - **List.** `'click:#sources summary' text:#directory shot:sources`.
@@ -23,5 +23,5 @@ Preconditions: baseline with benchmark data. Use `drive-rankings`.
 
 ## Gotchas
 
-- `#benchmark` shows the replay time, not the date of the benchmark data: the pipeline rewrites `fetchedAt`. Do not treat it as proof of fresh benchmarks.
+- `#benchmark` shows when the release was downloaded; `#release` is the LiveBench release date.
 - The cached and 36 hour overdue states need stale data and are not driven by a normal run.

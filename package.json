@@ -10,7 +10,6 @@
   "type": "module",
   "scripts": {
     "start": "node --env-file-if-exists=.env src/index.ts",
-    "prices": "node --env-file-if-exists=.env src/index.ts --prices-only",
     "repair": "node --env-file-if-exists=.env src/repair.ts"
   },
   "dependencies": {

@@ -1,56 +1,39 @@
 {
-  "expectedIntelligenceIndexVersion": 5.1,
   "costFloorPerTask": 0.25,
-  "responseTimeFloorSeconds": 15,
-  "frontierPriceCutoffPer1M": 4,
-  "notes": "score = quality - pointsPerCostDoubling x log2(cost per task / $1) - pointsPerTimeDoubling x log2(response time / 60 s). A model at $1 per task and 60 s scores exactly its quality, and every number is in index points, so the two rates read as exchange rates: how many quality points a model may give up to be half the price or twice as fast. Nothing is normalized against the other candidates, so one provider's lineup never moves another model's score. frontierPriceCutoffPer1M cuts off frontier models across all categories: any variant whose Artificial Analysis list blended price (3 output tokens per input token) is at or above this threshold is excluded, so expensive frontier flagships don't crowd out every table; checking AA's list price rather than provider price keeps discounted/batch rows (such as OpenRouter's 0.5x batch tier) from sneaking frontier models back in. quality is a per-category mix (weights sum to 1) of four Artificial Analysis indexes in raw points: intelligenceIndex, engineeringIndex, financeAndAccountingIndex and strategyAndOpsIndex. The indexes are not on a common scale -- strategyAndOpsIndex runs high for cheap models -- so keep its weight at 0.4 or lower. engineeringIndex tracks intelligenceIndex almost exactly (r=0.995), so mixing those two states intent more than it changes rankings. Cost per task = AA's measured cost to run one Intelligence Index task x (provider blended price / AA blended price), blended at 3 output tokens per input token; it prices in how many tokens a model actually spends, not just its per-token price. Per-token pricing is a documented simplification, since Copilot (plan + credits), OpenCode Go and ClinePass (flat plans with caps) aren't billed per token; plan caps are not scored. Response time = mean time to first answer token + 500 / mean output tokens per second, from performance_v3 (the older performance block returns null from 2026-12-10); it includes thinking time, which tokens per second alone hides. costFloorPerTask and responseTimeFloorSeconds mean 'cheap enough' and 'fast enough': anything below them earns no further credit, otherwise a near-useless model that costs almost nothing would win on a log scale. Every Artificial Analysis reasoning-effort variant of a mapped model (Low ... Max) is scored as its own candidate at the provider's price, and the site highlights the best effort and can show all scored variants. This assumes the provider lets you pick that effort, which is not verified per provider. A variant is scored only if it has all four indexes, cost per task, AA pricing and performance_v3; nothing is estimated or zero-filled. expectedIntelligenceIndexVersion pins the index version these numbers were chosen for; the pipeline fails when AA reports a different one, so a human re-checks the API before rankings change. Not scored, because Artificial Analysis has no signal for them: copywriting and visual design.",
+  "timeFloorSeconds": 300,
+  "notes": "score = quality - pointsPerCostDoubling x log2(cost per task / $1) - pointsPerTimeDoubling x log2(time per task / 10 min). quality is a mix (weights sum to 1) of LiveBench suite scores, 0 to 100. Cost and time come from one suite, taskSuite, because a long agentic task costs many times more than a coding task and averaging them would describe neither. Cost per task = LiveBench's measured input and output cost, each scaled by the provider's price over LiveBench's list price; this assumes the provider discounts cached input as much as the model's own lab. The reference values ($1, 10 min) shift every score equally and never change the order. The floors mean 'cheap enough' and 'fast enough': anything below earns no further credit, otherwise a weak model that costs almost nothing would win. Nothing is normalized against other candidates, so one provider's lineup never moves another model's score. maxListPricePer1M drops frontier models by LiveBench list price (3 output tokens per input token), so a provider discount cannot bring them back. maxCostPerTask drops offers by estimated cost of one taskSuite task. codingHeavy and codingLight are a pair: the orchestrator plans and delegates, the worker does the well-scoped coding. The orchestrator has no list price limit, because the best orchestrators are frontier models and a pair only runs one of them; its limit is on cost per long task instead. LiveBench runs most models at their highest effort. Models without results for every suite a category uses are not rated in it.",
   "categories": {
     "codingHeavy": {
-      "description": "Open-ended coding left running for hours with little supervision, where a wrong turn is expensive: planning, debugging, large refactors. Quality decides almost everything here, mostly engineering skill with some general reasoning and tool use; cost and response time only separate models that are close.",
-      "quality": {
-        "engineeringIndex": 0.6,
-        "intelligenceIndex": 0.2,
-        "strategyAndOpsIndex": 0.2
-      },
+      "description": "The orchestrator: long, lightly supervised work such as planning, debugging, large refactors and directing worker models. Quality decides almost everything.",
+      "quality": { "long_agentic": 0.7, "coding": 0.3 },
+      "taskSuite": "long_agentic",
       "pointsPerCostDoubling": 1.5,
-      "pointsPerTimeDoubling": 1
+      "pointsPerTimeDoubling": 1,
+      "maxCostPerTask": 100
     },
     "codingLight": {
-      "description": "Well-scoped, already-planned coding tasks done in volume (e.g. from an OpenSpec change or a larger model's plan). Cost and response time weigh most: a model at half the price may be 5 quality points weaker and still tie. Quality is engineering skill plus tool use.",
-      "quality": {
-        "engineeringIndex": 0.6,
-        "strategyAndOpsIndex": 0.4
-      },
+      "description": "The worker: well-scoped, already planned coding tasks done in volume. Best value overall, so cost and time weigh most.",
+      "quality": { "coding": 1 },
+      "taskSuite": "coding",
       "pointsPerCostDoubling": 5,
-      "pointsPerTimeDoubling": 3
+      "pointsPerTimeDoubling": 3,
+      "maxListPricePer1M": 4
     },
     "codeReview": {
-      "description": "Reviewing code written by a different model, reasoning about correctness and design in context rather than driving tools itself. Almost purely quality, from engineering skill and general reasoning; cost counts a little and waiting longer for a review barely counts.",
-      "quality": {
-        "engineeringIndex": 0.7,
-        "intelligenceIndex": 0.3
-      },
+      "description": "Reviewing code written by a different model. Almost purely quality, from coding skill and reasoning.",
+      "quality": { "coding": 0.6, "reasoning": 0.4 },
+      "taskSuite": "coding",
       "pointsPerCostDoubling": 1,
-      "pointsPerTimeDoubling": 0.5
+      "pointsPerTimeDoubling": 0.5,
+      "maxListPricePer1M": 4
     },
     "llmWiki": {
-      "description": "Maintaining an LLM-curated markdown knowledge base (Karpathy's LLM Wiki pattern): ingesting sources into cross-linked pages, answering from the wiki with citations, and linting it for contradictions and stale claims. Run repeatedly over a lot of text, so cost weighs heavily and response time little. Quality is half general reasoning, half the analysis, non-hallucination and tool-use skills measured by the finance and operations indexes.",
-      "quality": {
-        "intelligenceIndex": 0.5,
-        "financeAndAccountingIndex": 0.25,
-        "strategyAndOpsIndex": 0.25
-      },
+      "description": "Maintaining a markdown knowledge base: reading sources, writing cross-linked pages and answering with citations. Runs over a lot of text, so cost weighs heavily.",
+      "quality": { "research": 0.6, "data_analysis": 0.4 },
+      "taskSuite": "research",
       "pointsPerCostDoubling": 4,
-      "pointsPerTimeDoubling": 1
-    },
-    "financeWork": {
-      "description": "Finance and accounting tasks a developer does or automates alongside coding: building and auditing spreadsheets, reconciling and aggregating figures from exports, invoices and reports, budget and valuation models, and multi-step workflows across business apps. A wrong number costs more than a slow answer, so quality leads, mostly the finance index with some operations tool use; cost matters moderately and response time barely.",
-      "quality": {
-        "financeAndAccountingIndex": 0.7,
-        "strategyAndOpsIndex": 0.3
-      },
-      "pointsPerCostDoubling": 2,
-      "pointsPerTimeDoubling": 0.5
+      "pointsPerTimeDoubling": 1,
+      "maxListPricePer1M": 4
     }
   }
 }
