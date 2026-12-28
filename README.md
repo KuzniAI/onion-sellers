@@ -53,6 +53,8 @@ The parsers for all six sources need to be (re)written after the source switch t
 - `site/index.html` is published with the latest data to https://kuzniai.github.io/onion-sellers/, including the Artificial Analysis data's fetch date so a rate-limited run is visible.
 - If a pricing parser fails or a source download errors, the run fails before anything is committed or published, so the site keeps showing the last successful run untouched. Parser repair never runs in this workflow.
 
+`.github/workflows/verify.yml` runs `vp check`, `vp test` and a smoke test of the pipeline and site on pull requests (or on demand), using the [verification skill](.claude/skills/verify-onion-sellers/SKILL.md). It replays cached Artificial Analysis data but downloads pricing live, so a provider outage can fail it. Screenshots and logs are uploaded as the `verify-evidence` artifact.
+
 `.github/workflows/repair.yml` starts when the daily run fails. It finds the `[<id>] parser failed` lines in the failed run's log, runs `npm run repair -- <id>` for each source (skipping any with an open `parser-repair/<id>` PR), and opens a PR per repaired parser. Pi runs in a job with a read-only token that is never saved to disk; a separate job pushes the branch and opens the PR. It can also be run by hand from the Actions tab for one source, optionally with `force`. It needs the `OPENCODE_API_KEY` secret (or the key for the provider set in the `PI_REPAIR_PROVIDER` / `PI_REPAIR_MODEL` repository variables) and **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**. A 429 from Artificial Analysis is not fatal: the pipeline keeps the previous day's benchmark data and continues.
 
 One-time setup:
