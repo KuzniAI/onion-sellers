@@ -8,6 +8,7 @@ import { refreshPricingSource } from "./pricing/refresh.ts";
 import { pricingSources } from "./pricing/sources.ts";
 import { computeScores } from "./scoring/compute-scores.ts";
 
+const startedAt = Date.now();
 const totalSteps = pricingSources.length + 3;
 let step = 0;
 const logStep = (label: string) =>
@@ -34,7 +35,7 @@ try {
   await updateModelMapping();
 
   logStep("scoring models per category");
-  await computeScores();
+  await computeScores(startedAt);
 
   if (failedSources.length > 0) {
     console.error(

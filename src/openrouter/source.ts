@@ -6,6 +6,7 @@ import { parseOpenRouterModelsJson, type OpenRouterModelRow } from "./parser.ts"
 export const openRouterSource: PricingSource<OpenRouterModelRow> = {
   id: "openrouter",
   displayName: "OpenRouter",
+  docsUrl: "https://openrouter.ai/models",
   sourceUrl: "https://openrouter.ai/api/v1/models",
   format: "json",
   outFile: path.join("data", "openrouter", "models-pricing.json"),

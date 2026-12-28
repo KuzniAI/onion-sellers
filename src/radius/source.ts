@@ -6,6 +6,7 @@ import { parseRadiusPricingJson, type RadiusModelRow } from "./parser.ts";
 export const radiusSource: PricingSource<RadiusModelRow> = {
   id: "radius",
   displayName: "Radius",
+  docsUrl: "https://radius.earendil.com/pricing",
   sourceUrl: "https://radius.earendil.com/v1/model-pricing",
   format: "json",
   outFile: path.join("data", "radius", "models-pricing.json"),

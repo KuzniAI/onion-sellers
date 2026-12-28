@@ -6,6 +6,7 @@ import { parseOpenCodeGoPricingHtml, type OpenCodeGoModelRow } from "./parser.ts
 export const openCodeGoSource: PricingSource<OpenCodeGoModelRow> = {
   id: "opencode-go",
   displayName: "OpenCode Go",
+  docsUrl: "https://opencode.ai/docs/go/",
   sourceUrl: "https://opencode.ai/inference/go/v1/models",
   format: "json",
   outFile: path.join("data", "opencode-go", "models-pricing.json"),

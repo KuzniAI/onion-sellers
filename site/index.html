@@ -6,7 +6,7 @@
     <title>Agentic Onion Sellers</title>
     <meta
       name="description"
-      content="Daily model recommendations for OpenCode Go, OpenCode Zen, Grok Build, GitHub Copilot, ClinePass, OpenRouter, Radius and Mistral Vibe, per task — served bistro-style."
+      content="Compare daily AI model recommendations, pricing and response times across providers, per task — served bistro-style."
     />
     <link
       rel="icon"
@@ -50,7 +50,6 @@
       header,
       nav,
       .flex,
-      .sources li,
       .tools {
         display: flex;
         align-items: center;
@@ -72,9 +71,7 @@
         color: var(--wine);
       }
       small,
-      .note,
-      footer,
-      .muted {
+      footer {
         color: var(--dim);
         font-size: 13px;
       }
@@ -120,6 +117,8 @@
         right: 0;
         top: calc(100% + 6px);
         width: min(275px, 90vw);
+        max-height: 60dvh;
+        overflow-y: auto;
         border: 1px solid var(--line);
         background: var(--paper);
         padding: 16px;
@@ -276,15 +275,68 @@
         color: var(--wine);
         font-size: 15px;
       }
-      .sources {
+
+      #sources {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 20px;
+        margin: 12px 0;
+        color: var(--ink);
+        font-size: 14px;
+        overflow-wrap: anywhere;
+      }
+      #sources > .flex {
+        gap: 4px 16px;
+      }
+      #sources h2 {
+        font-size: 21px;
+      }
+      #sources .feed {
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+        margin-top: 12px;
+      }
+      #sources details {
+        padding: 10px 0 0;
+        border: none;
+      }
+      #directory {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(139px, 100%), 1fr));
+        gap: 4px 14px;
+        list-style: none;
         padding: 0;
+        margin: 10px 0 0;
       }
-      .sources li {
-        padding: 5px 0;
+      #directory a {
+        display: block;
+        padding: 7px 0;
+        text-underline-offset: 3px;
       }
-      .badge {
-        color: var(--wine);
-        margin-left: 6px;
+      #status {
+        color: var(--green);
+      }
+      #sources .alert,
+      #date .alert {
+        color: #833f06;
+        font-weight: 600;
+      }
+      #date a {
+        display: block;
+      }
+      #exceptions {
+        background: #ffedc9;
+        border-radius: 6px;
+        padding: 10px;
+        margin-top: 12px;
+      }
+      #exceptions p {
+        margin: 0;
+      }
+      #exceptions .flex {
+        gap: 3px 12px;
+        padding: 4px 0;
       }
       @container (max-width:720px) {
         th,
@@ -398,6 +450,7 @@
     <footer>
       <details>
         <summary>How ze dish is scored</summary>
+        <p id="metrics"></p>
         <p id="method"></p>
         <label
           >Highlight gaps up to
@@ -424,10 +477,23 @@
           row for the full breakdown.
         </p>
       </details>
-      <details>
-        <summary>Sources &amp; freshness</summary>
-        <ul class="sources" id="sources"></ul>
-      </details>
+      <section id="sources" aria-labelledby="sourceTitle" hidden>
+        <div class="flex">
+          <h2 id="sourceTitle">Data sources</h2>
+          <strong id="status"></strong>
+        </div>
+        <div class="alert" id="exceptions"></div>
+        <div class="flex feed">
+          <span
+            >Benchmarks · <a href="https://artificialanalysis.ai/">Artificial Analysis ↗</a></span
+          ><small id="benchmark"></small>
+        </div>
+        <div class="flex feed"><strong id="pricing"></strong><small id="pricingDate"></small></div>
+        <details>
+          <summary>Browse all pricing sources</summary>
+          <ul id="directory"></ul>
+        </details>
+      </section>
       <p>
         Inspired by René's onion-selling disguise in 'Allo 'Allo!. Built by
         <a href="https://github.com/KuzniAI/onion-sellers">KuźnAI</a>.
@@ -436,32 +502,7 @@
     </footer>
 
     <script>
-      const PROVIDERS = [
-        { id: "opencode-go", name: "OpenCode Go", docs: "https://opencode.ai/docs/go/" },
-        { id: "opencode-zen", name: "OpenCode Zen", docs: "https://opencode.ai/docs/zen/" },
-        {
-          id: "cursor",
-          name: "Grok Build",
-          docs: "https://docs.grok.com/build/agents-window/models-and-pricing",
-        },
-        {
-          id: "copilot",
-          name: "GitHub Copilot",
-          docs: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
-        },
-        {
-          id: "clinepass",
-          name: "ClinePass",
-          docs: "https://docs.cline.bot/getting-started/clinepass",
-        },
-        { id: "openrouter", name: "OpenRouter", docs: "https://openrouter.ai/models" },
-        { id: "radius", name: "Radius", docs: "https://radius.earendil.com/pricing" },
-        {
-          id: "mistral-vibe",
-          name: "Mistral Vibe",
-          docs: "https://docs.mistral.ai/inference/pricing",
-        },
-      ];
+      const providerNames = new Map();
       // One dish per category; anything new falls back to ze baguette.
       const CATEGORY_EMOJI = {
         codingHeavy: "🍷",
@@ -480,8 +521,6 @@
 
       const ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
       const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ESCAPES[c]);
-      const num = (value, digits = 1) =>
-        value == null ? "–" : value.toLocaleString(undefined, { maximumFractionDigits: digits });
       const fmtDate = (iso) =>
         new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
       const titleCase = (key) => {
@@ -497,40 +536,98 @@
         return res.json();
       }
 
-      function renderMeta(recs, aaData, pricing) {
-        const generatedAt = new Date(recs.generatedAt);
-        const staleBadge = (fetchedAt) =>
-          generatedAt - new Date(fetchedAt) > STALE_MS ? '<span class="badge">stale</span>' : "";
-        const source = (name, url, fetchedAt, note = "", lead = false) =>
-          `<li${lead ? ' class="lead"' : ""}><span><a href="${esc(url)}">${esc(name)}</a>${note}</span>` +
-          (fetchedAt
-            ? `<span><time datetime="${esc(fetchedAt)}">${esc(fmtDate(fetchedAt))}</time>${staleBadge(fetchedAt)}</span>`
-            : "<span>unavailable</span>") +
-          "</li>";
-        const cutoffNote =
-          recs.frontierPriceCutoffPer1M != null
-            ? ` <span class="note">under $${num(recs.frontierPriceCutoffPer1M, 2)}/1M AA list</span>`
-            : "";
-        const aaVersion =
-          (aaData?.intelligenceIndexVersion != null
-            ? ` <span class="note">Intelligence Index v${esc(aaData.intelligenceIndexVersion)}</span>`
+      // Older snapshots predate sources.json. Only these need individual source requests.
+      async function legacySources(recs) {
+        const ids = Object.keys(Object.values(recs.categories)[0]);
+        async function read(id, file) {
+          const raw = await getJson(`data/${encodeURIComponent(id)}/${file}.json`).catch(
+            () => null,
+          );
+          const fetchedAt = raw?.fetchedAt;
+          const age = Date.parse(recs.generatedAt) - Date.parse(fetchedAt);
+          if (!Number.isFinite(age) || age < 0) return { status: "unavailable" };
+          return { fetchedAt, docs: raw.sourceUrl, status: age > STALE_MS ? "cached" : "recent" };
+        }
+        const [benchmark, ...providers] = await Promise.all([
+          read("artificial-analysis", "language-models"),
+          ...ids.map(async (id) => {
+            const data = await read(id, "models-pricing");
+            const name =
+              id === "cursor" && data.docs?.includes("grok.com/")
+                ? "Grok Build"
+                : id
+                    .replace(/^opencode-/, "OpenCode ")
+                    .replace(/^copilot$/, "GitHub Copilot")
+                    .replace(/^clinepass$/, "ClinePass")
+                    .replace(/^openrouter$/, "OpenRouter")
+                    .replaceAll("-", " ")
+                    .replace(/\b\w/g, (c) => c.toUpperCase());
+            return { id, name, ...data };
+          }),
+        ]);
+        return { benchmark, providers };
+      }
+
+      function renderMeta(recs, { benchmark, providers }) {
+        const overdue = Date.now() - Date.parse(recs.generatedAt) > STALE_MS;
+        const current = (s) => s.status === "refreshed" || s.status === "recent";
+        const sorted = providers.toSorted((a, b) => a.name.localeCompare(b.name));
+        const recent = sorted.filter(current);
+        const issues = sorted.filter((p) => !current(p));
+        const count = issues.length + Number(!current(benchmark));
+        const warning = [
+          overdue ? "Rankings overdue" : "",
+          count === 1 ? "1 source needs attention" : count ? `${count} sources need attention` : "",
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        $("date").innerHTML =
+          "Ranked " +
+          esc(fmtDate(recs.generatedAt)) +
+          (recs.topNPerProvider ? " · Top " + esc(recs.topNPerProvider) + " per provider" : "") +
+          (warning ? `<a class="alert" href="#sources">${warning} ↓</a>` : "");
+        $("status").textContent = warning || "✓ All sources up to date";
+        $("status").classList.toggle("alert", Boolean(warning));
+        const stamp = (s) =>
+          s.fetchedAt
+            ? `<time datetime="${esc(s.fetchedAt)}">${esc(fmtDate(s.fetchedAt))}</time>`
+            : "Unavailable";
+        const describe = (s) => (s.status === "cached" ? "Cached · " : "") + stamp(s);
+        $("benchmark").innerHTML = describe(benchmark);
+        $("benchmark").classList.toggle("alert", !current(benchmark));
+        const link = (p) =>
+          /^https?:\/\//i.test(p.docs)
+            ? `<a href="${esc(p.docs)}">${esc(p.name)} ↗</a>`
+            : esc(p.name);
+        $("exceptions").innerHTML =
+          (overdue
+            ? "<p>Last ranking update was over 36 hours ago. Dates below refer to that snapshot.</p>"
             : "") +
-          ` <span class="note">${num(recs.candidatesConsidered, 0)} models scored</span>` +
-          cutoffNote;
-        const items = [
-          source(
-            "Artificial Analysis",
-            "https://artificialanalysis.ai/",
-            aaData?.fetchedAt,
-            aaVersion,
-            true,
-          ),
-          ...PROVIDERS.map((p, i) => source(p.name, p.docs, pricing[i]?.fetchedAt)),
-        ];
-        document.getElementById("sources").innerHTML = items.join("");
+          issues
+            .map((p) => `<div class="flex">${link(p)}<span>${describe(p)}</span></div>`)
+            .join("");
+        $("exceptions").hidden = !overdue && !issues.length;
+        $("pricing").textContent =
+          `Pricing · ${issues.length ? recent.length + " of " : ""}${sorted.length} providers`;
+        const dates = recent.map((p) => p.fetchedAt).sort();
+        $("pricingDate").textContent = [
+          ...new Set([dates[0], dates.at(-1)].filter(Boolean).map(fmtDate)),
+        ].join(" – ");
+        $("directory").innerHTML = sorted.map((p) => `<li>${link(p)}</li>`).join("");
+        $("metrics").textContent = [
+          recs.intelligenceIndexVersion != null
+            ? "Intelligence Index v" + recs.intelligenceIndexVersion
+            : "",
+          recs.candidatesConsidered + " models scored",
+          recs.frontierPriceCutoffPer1M != null
+            ? `Artificial Analysis list price below $${recs.frontierPriceCutoffPer1M}/1M blended tokens`
+            : "",
+        ]
+          .filter(Boolean)
+          .join(" · ");
       }
       const $ = (id) => document.getElementById(id);
-      const provider = (id) => PROVIDERS.find((p) => p.id === id)?.name ?? id;
+      const provider = (id) => providerNames.get(id) ?? id;
       const cost = (r) => r.breakdown.costPerTask;
       const seconds = (r) => r.breakdown.responseTimeSeconds;
       const quality = (r) => r.breakdown.quality;
@@ -570,10 +667,6 @@
           Math.min(4, Math.max(2, selected.length)),
         );
         const tabs = document.querySelectorAll(".tabs button");
-        $("date").textContent =
-          "Updated " +
-          fmtDate(recs.generatedAt) +
-          (recs.topNPerProvider ? " · Top " + recs.topNPerProvider + " per provider" : "");
         $("task").innerHTML = categories
           .map(
             (k) =>
@@ -755,13 +848,20 @@
       async function main() {
         const app = document.getElementById("app");
         try {
-          const [recs, config, aaData, ...pricing] = await Promise.all([
+          const [recs, config, manifest] = await Promise.all([
             getJson("data/recommendations.json"),
             getJson("categories.json").catch(() => ({ categories: {} })),
-            getJson("data/artificial-analysis/language-models.json").catch(() => null),
-            ...PROVIDERS.map((p) => getJson(`data/${p.id}/models-pricing.json`).catch(() => null)),
+            getJson("data/sources.json").catch(() => null),
           ]);
-          renderMeta(recs, aaData, pricing);
+          const sources =
+            manifest?.generatedAt === recs.generatedAt &&
+            Array.isArray(manifest?.providers) &&
+            manifest.benchmark
+              ? manifest
+              : await legacySources(recs);
+          for (const p of sources.providers) providerNames.set(p.id, p.name);
+          renderMeta(recs, sources);
+          $("sources").hidden = false;
           init(recs, config);
         } catch (err) {
           app.innerHTML = `<p class="error">Sacré bleu! Could not load recommendations (${esc(err.message)}).</p>`;

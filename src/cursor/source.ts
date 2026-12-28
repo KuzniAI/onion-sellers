@@ -6,6 +6,7 @@ import { parseCursorPricingMarkdown, type CursorModelRow } from "./parser.ts";
 export const cursorSource: PricingSource<CursorModelRow> = {
   id: "cursor",
   displayName: "Grok Build",
+  docsUrl: "https://docs.grok.com/build/agents-window/models-and-pricing",
   sourceUrl: "https://docs.grok.com/build/agents-window/models-and-pricing.md",
   format: "markdown",
   outFile: path.join("data", "cursor", "models-pricing.json"),

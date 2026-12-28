@@ -187,10 +187,17 @@ function dedupeCheapest(
   return [...byBase.values()];
 }
 
-export async function loadCandidates(): Promise<Candidate[]> {
+export function sourceStatus(fetchedAt: string | undefined, startedAt: number) {
+  if (!fetchedAt || !Number.isFinite(Date.parse(fetchedAt)))
+    return { fetchedAt: null, status: "unavailable" };
+  return { fetchedAt, status: Date.parse(fetchedAt) >= startedAt ? "refreshed" : "cached" };
+}
+
+export async function loadCandidates() {
+  const timestamps = new Map<string, string>();
   const candidates: Candidate[] = [];
   for (const source of pricingSources) {
-    let raw: { models: Record<string, unknown>[] };
+    let raw: { fetchedAt: string; models: Record<string, unknown>[] };
     try {
       raw = JSON.parse(await readFile(source.outFile, "utf8"));
     } catch (err) {
@@ -202,6 +209,7 @@ export async function loadCandidates(): Promise<Candidate[]> {
       continue;
     }
 
+    timestamps.set(source.id, raw.fetchedAt);
     const { input, output } = source.priceFields;
     const rows = dedupeCheapest(
       raw.models.map((m) => ({
@@ -212,7 +220,7 @@ export async function loadCandidates(): Promise<Candidate[]> {
     );
     candidates.push(...rows.map((r) => ({ provider: source.id, ...r })));
   }
-  return candidates;
+  return { candidates, timestamps };
 }
 
 // Fails loudly on config that no longer matches the data or the formula, instead of
@@ -356,7 +364,7 @@ function scoreVariant(
   };
 }
 
-export async function computeScores(): Promise<void> {
+export async function computeScores(startedAt: number): Promise<void> {
   const config: CategoriesConfig = JSON.parse(
     await readFile(path.join("config", "categories.json"), "utf8"),
   );
@@ -368,7 +376,7 @@ export async function computeScores(): Promise<void> {
   );
   validateConfig(config, aaData.intelligenceIndexVersion);
 
-  const allCandidates = await loadCandidates();
+  const { candidates: allCandidates, timestamps } = await loadCandidates();
 
   const candidates = allCandidates.filter((c) => {
     const hit = blacklist.find((b) => c.model.toLowerCase().includes(b.match.toLowerCase()));
@@ -455,13 +463,25 @@ export async function computeScores(): Promise<void> {
     );
   }
 
+  const generatedAt = new Date().toISOString();
+  const manifest = {
+    generatedAt,
+    benchmark: sourceStatus(aaData.fetchedAt, startedAt),
+    providers: pricingSources.map(({ id, displayName, docsUrl }) => ({
+      id,
+      name: displayName,
+      docs: docsUrl,
+      ...sourceStatus(timestamps.get(id), startedAt),
+    })),
+  };
   const outFile = path.join("data", "recommendations.json");
   await mkdir(path.dirname(outFile), { recursive: true });
+  await writeFile(path.join("data", "sources.json"), JSON.stringify(manifest, null, 2));
   await writeFile(
     outFile,
     JSON.stringify(
       {
-        generatedAt: new Date().toISOString(),
+        generatedAt,
         frontierPriceCutoffPer1M: config.frontierPriceCutoffPer1M,
         candidatesConsidered: modelsScored,
         variantsConsidered: variants.length,

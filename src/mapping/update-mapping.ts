@@ -65,7 +65,7 @@ function serialize(mapping: MappingEntry[]): string {
 }
 
 export async function updateModelMapping(): Promise<void> {
-  const candidates = await loadCandidates();
+  const { candidates } = await loadCandidates();
   const aaData = JSON.parse(
     await readFile(path.join("data", "artificial-analysis", "language-models.json"), "utf8"),
   );

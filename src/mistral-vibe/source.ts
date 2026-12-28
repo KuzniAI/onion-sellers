@@ -6,6 +6,7 @@ import { parseMistralVibePricingMarkdown, type MistralVibeModelRow } from "./par
 export const mistralVibeSource: PricingSource<MistralVibeModelRow> = {
   id: "mistral-vibe",
   displayName: "Mistral Vibe",
+  docsUrl: "https://docs.mistral.ai/inference/pricing",
   sourceUrl: "https://docs.mistral.ai/inference/pricing.md",
   format: "markdown",
   outFile: path.join("data", "mistral-vibe", "models-pricing.json"),

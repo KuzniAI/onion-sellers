@@ -13,6 +13,8 @@ Pricing comes from machine-readable sources, in this order:
 7. Radius https://radius.earendil.com/v1/model-pricing (JSON)
 8. Mistral Vibe https://docs.mistral.ai/inference/pricing.md (markdown)
 
+The site reads provider names, documentation links and refresh status from `data/sources.json`. The pipeline generates it alongside `recommendations.json` using the same timestamp. Register providers in `src/pricing/sources.ts` with a `docsUrl` in their source definition. A cached source predates the run. The site separately flags rankings older than 36 hours.
+
 ## Model mapping
 
 `config/model-mapping.json` links each provider model to its Artificial Analysis slug. Every run updates it:

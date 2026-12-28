@@ -2,6 +2,7 @@ import { expect, test } from "vite-plus/test";
 
 import {
   buildVariant,
+  sourceStatus,
   isWithinFrontierCutoff,
   validateConfig,
   type AaModel,
@@ -104,4 +105,13 @@ test("non-frontier model passes cutoff and keeps provider-scaled cost per task",
   expect(variant.aaPriceBlendedPer1M).toBeCloseTo(0.975);
   expect(isWithinFrontierCutoff(variant, 4)).toBe(true);
   expect(variant.costPerTask).toBeCloseTo(0.6);
+});
+
+test("source status distinguishes a cached fetch from this run even on the same day", () => {
+  const time = "2026-12-28T12:00:00.000Z";
+  const start = Date.parse(time);
+  expect(sourceStatus(time, start)).toEqual({ fetchedAt: time, status: "refreshed" });
+  expect(sourceStatus(time, start + 1)).toEqual({ fetchedAt: time, status: "cached" });
+  for (const missing of [undefined, "invalid"])
+    expect(sourceStatus(missing, start)).toEqual({ fetchedAt: null, status: "unavailable" });
 });

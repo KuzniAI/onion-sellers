@@ -6,6 +6,7 @@ import { parseOpenCodeZenPricingHtml, type OpenCodeZenModelRow } from "./parser.
 export const openCodeZenSource: PricingSource<OpenCodeZenModelRow> = {
   id: "opencode-zen",
   displayName: "OpenCode Zen",
+  docsUrl: "https://opencode.ai/docs/zen/",
   sourceUrl: "https://opencode.ai/zen/v1/models",
   format: "json",
   outFile: path.join("data", "opencode-zen", "models-pricing.json"),

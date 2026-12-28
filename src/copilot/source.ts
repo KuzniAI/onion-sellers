@@ -5,7 +5,8 @@ import { parseCopilotPricingHtml, type CopilotModelRow } from "./parser.ts";
 
 export const copilotSource: PricingSource<CopilotModelRow> = {
   id: "copilot",
-  displayName: "Copilot",
+  displayName: "GitHub Copilot",
+  docsUrl: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
   sourceUrl:
     "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
   format: "yaml",

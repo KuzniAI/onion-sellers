@@ -24,8 +24,6 @@ jobs:
       contents: write
     outputs:
       data_changed: ${{ steps.snapshot.outputs.data_changed }}
-    env:
-      PROVIDERS: opencode-go opencode-zen cursor copilot clinepass openrouter radius mistral-vibe
     steps:
       - uses: actions/checkout@v7
         with:
@@ -56,8 +54,11 @@ jobs:
       - name: Seed previous pricing data
         run: |
           mkdir -p data
-          for src in $PROVIDERS; do
-            if [ -d "data-branch/latest/$src" ]; then cp -r "data-branch/latest/$src" data/; fi
+          for file in data-branch/latest/*/models-pricing.json; do
+            [ -f "$file" ] || continue
+            src=$(basename "$(dirname "$file")")
+            mkdir -p "data/$src"
+            cp "$file" "data/$src/"
           done
           if [ -d "data-branch/latest/artificial-analysis" ]; then
             cp -r "data-branch/latest/artificial-analysis" data/
@@ -87,13 +88,14 @@ jobs:
         id: snapshot
         run: |
           day=$(date -u +%F)
+          providers=$(jq -er '.providers[].id' data/sources.json)
           for dest in latest "history/$day"; do
             mkdir -p "data-branch/$dest"
-            cp data/recommendations.json "data-branch/$dest/"
-            for src in $PROVIDERS; do
+            cp data/recommendations.json data/sources.json "data-branch/$dest/"
+            while IFS= read -r src; do
               mkdir -p "data-branch/$dest/$src"
               cp "data/$src/models-pricing.json" "data-branch/$dest/$src/"
-            done
+            done <<< "$providers"
             mkdir -p "data-branch/$dest/artificial-analysis"
             cp data/artificial-analysis/language-models.json "data-branch/$dest/artificial-analysis/"
           done

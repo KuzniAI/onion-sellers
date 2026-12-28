@@ -6,6 +6,7 @@ import { parseClinePassPricingHtml, type ClinePassModelRow } from "./parser.ts";
 export const clinePassSource: PricingSource<ClinePassModelRow> = {
   id: "clinepass",
   displayName: "ClinePass",
+  docsUrl: "https://docs.cline.bot/getting-started/clinepass",
   sourceUrl: "https://docs.cline.bot/getting-started/clinepass.md",
   format: "markdown",
   outFile: path.join("data", "clinepass", "models-pricing.json"),

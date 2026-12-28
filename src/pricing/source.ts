@@ -1,6 +1,7 @@
 export type PricingSource<Row> = {
   id: string;
   displayName: string;
+  docsUrl: string;
   sourceUrl: string;
   // What sourceUrl returns, so a repair agent knows how to parse it.
   format: "html" | "json" | "yaml" | "markdown";
