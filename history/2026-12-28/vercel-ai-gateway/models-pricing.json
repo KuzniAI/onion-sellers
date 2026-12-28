@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
-  "fetchedAt": "2026-12-28T21:36:02.252Z",
+  "fetchedAt": "2026-12-28T22:15:01.876Z",
   "notes": "Auto-generated from the Vercel AI Gateway /v1/models JSON endpoint. Pay-as-you-go; prices are USD per 1M tokens at the base context tier. Batch API variants are skipped, and regional and service-tier rates are not included.",
   "models": [
     {

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/index.md",
-  "fetchedAt": "2026-12-28T21:36:00.490Z",
+  "fetchedAt": "2026-12-28T22:14:59.612Z",
   "notes": "Auto-generated from the Cloudflare Workers AI pricing page (LLM model pricing table only). These are Cloudflare-hosted models, payable with a Workers Paid plan or AI Gateway credits (5% fee on credit purchases, not included). Prices are USD per 1M tokens; the free daily Neuron allocation is not applied.",
   "models": [
     {
