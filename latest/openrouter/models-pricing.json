@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-28T22:19:33.296Z",
+  "fetchedAt": "2026-12-29T13:34:18.280Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -186,17 +186,17 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1214",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "priceInput": 0.02,
-      "priceOutput": 0.1,
-      "priceCachedRead": 0.018,
+      "priceInput": 0.015,
+      "priceOutput": 0.06,
+      "priceCachedRead": 0.0003,
       "priceCachedWrite": null
     },
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "priceInput": 0.023,
+      "priceInput": 0.038,
       "priceOutput": 0.135,
-      "priceCachedRead": 0.001,
+      "priceCachedRead": 0.002,
       "priceCachedWrite": null
     },
     {
@@ -602,9 +602,9 @@
     {
       "modelId": "thinkingmachines/inkling-2-small",
       "model": "Thinking Machines: Inkling 2 Small",
-      "priceInput": 0.15,
-      "priceOutput": 0.5,
-      "priceCachedRead": 0.03,
+      "priceInput": 0.19,
+      "priceOutput": 1.5,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {
@@ -823,9 +823,9 @@
     {
       "modelId": "minimax/minimax-m3.1-flash",
       "model": "MiniMax: MiniMax M3.1 Flash",
-      "priceInput": 0.075,
-      "priceOutput": 0.3,
-      "priceCachedRead": 0.0075,
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
     {
@@ -1261,9 +1261,9 @@
     {
       "modelId": "~deepseek/deepseek-flash-latest",
       "model": "DeepSeek: DeepSeek Flash Latest",
-      "priceInput": 0.02,
-      "priceOutput": 0.1,
-      "priceCachedRead": 0.018,
+      "priceInput": 0.015,
+      "priceOutput": 0.06,
+      "priceCachedRead": 0.0003,
       "priceCachedWrite": null
     },
     {
@@ -2370,8 +2370,8 @@
     {
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
-      "priceInput": 0.85866,
-      "priceOutput": 1.5217,
+      "priceInput": 0.89,
+      "priceOutput": 1.5069,
       "priceCachedRead": 0.2,
       "priceCachedWrite": null
     },
@@ -2445,9 +2445,9 @@
     {
       "modelId": "google/gemma-4-26b-a4b-it",
       "model": "Google: Gemma 4 26B A4B ",
-      "priceInput": 0.06375,
-      "priceOutput": 0.19125,
-      "priceCachedRead": 0.031875,
+      "priceInput": 0.075,
+      "priceOutput": 0.225,
+      "priceCachedRead": 0.0375,
       "priceCachedWrite": null
     },
     {
@@ -2469,9 +2469,9 @@
     {
       "modelId": "google/gemma-4-31b-it",
       "model": "Google: Gemma 4 31B",
-      "priceInput": 0.2,
-      "priceOutput": 0.4,
-      "priceCachedRead": null,
+      "priceInput": 0.083,
+      "priceOutput": 0.139,
+      "priceCachedRead": 0.042,
       "priceCachedWrite": null
     },
     {
@@ -3391,9 +3391,9 @@
     {
       "modelId": "qwen/qwen3-235b-a22b-2507",
       "model": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "priceInput": 0.14,
-      "priceOutput": 0.8,
-      "priceCachedRead": 0.05,
+      "priceInput": 0.09,
+      "priceOutput": 0.55,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {

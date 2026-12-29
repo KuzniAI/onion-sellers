@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:19:33.839Z",
+  "generatedAt": "2026-12-29T13:34:18.925Z",
   "modelsRated": 33,
   "categories": {
     "codingHeavy": {
@@ -2404,15 +2404,15 @@
             "quality": 52.2,
             "costAdjustment": 3,
             "timeAdjustment": -1.28,
-            "costPerTask": 0.0644,
+            "costPerTask": 0.0435,
             "timePerTaskSeconds": 1459,
             "suites": {
               "long_agentic": 45.8,
               "coding": 67.3
             }
           },
-          "priceInput": 0.02,
-          "priceOutput": 0.1
+          "priceInput": 0.015,
+          "priceOutput": 0.06
         },
         {
           "provider": "openrouter",
@@ -2663,25 +2663,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "Thinking Machines: Inkling 2 Small",
-          "benchmarkModel": "inkling-2-small",
-          "score": 38.7,
-          "breakdown": {
-            "quality": 41.1,
-            "costAdjustment": -0.19,
-            "timeAdjustment": -2.16,
-            "costPerTask": 1.0939,
-            "timePerTaskSeconds": 2687,
-            "suites": {
-              "long_agentic": 28.8,
-              "coding": 69.8
-            }
-          },
-          "priceInput": 0.15,
-          "priceOutput": 0.5
-        },
-        {
-          "provider": "openrouter",
           "model": "MoonshotAI: Kimi K3.1 Pro",
           "benchmarkModel": "kimi-k3.1-pro",
           "score": 38.3,
@@ -2698,6 +2679,25 @@
           },
           "priceInput": 0.3,
           "priceOutput": 8
+        },
+        {
+          "provider": "openrouter",
+          "model": "Thinking Machines: Inkling 2 Small",
+          "benchmarkModel": "inkling-2-small",
+          "score": 37.2,
+          "breakdown": {
+            "quality": 41.1,
+            "costAdjustment": -1.69,
+            "timeAdjustment": -2.16,
+            "costPerTask": 2.1878,
+            "timePerTaskSeconds": 2687,
+            "suites": {
+              "long_agentic": 28.8,
+              "coding": 69.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1
         },
         {
           "provider": "openrouter",
@@ -2777,25 +2777,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "MiniMax: MiniMax M3.1 Flash",
-          "benchmarkModel": "minimax-m3.1-flash",
-          "score": 33.3,
-          "breakdown": {
-            "quality": 34.1,
-            "costAdjustment": 0.93,
-            "timeAdjustment": -1.75,
-            "costPerTask": 0.6493,
-            "timePerTaskSeconds": 2022,
-            "suites": {
-              "long_agentic": 25.7,
-              "coding": 53.7
-            }
-          },
-          "priceInput": 0.075,
-          "priceOutput": 0.3
-        },
-        {
-          "provider": "openrouter",
           "model": "Z.ai: GLM 5.3 Flash",
           "benchmarkModel": "glm-5.3-flash",
           "score": 32.4,
@@ -2812,6 +2793,25 @@
           },
           "priceInput": 0.075,
           "priceOutput": 0.25
+        },
+        {
+          "provider": "openrouter",
+          "model": "MiniMax: MiniMax M3.1 Flash",
+          "benchmarkModel": "minimax-m3.1-flash",
+          "score": 31.8,
+          "breakdown": {
+            "quality": 34.1,
+            "costAdjustment": -0.57,
+            "timeAdjustment": -1.75,
+            "costPerTask": 1.2987,
+            "timePerTaskSeconds": 2022,
+            "suites": {
+              "long_agentic": 25.7,
+              "coding": 53.7
+            }
+          },
+          "priceInput": 0.15,
+          "priceOutput": 0.6
         },
         {
           "provider": "openrouter",
@@ -4972,14 +4972,14 @@
             "quality": 67.3,
             "costAdjustment": 10,
             "timeAdjustment": 1.95,
-            "costPerTask": 0.021,
+            "costPerTask": 0.0147,
             "timePerTaskSeconds": 382,
             "suites": {
               "coding": 67.3
             }
           },
-          "priceInput": 0.02,
-          "priceOutput": 0.1
+          "priceInput": 0.015,
+          "priceOutput": 0.06
         },
         {
           "provider": "openrouter",
@@ -5016,24 +5016,6 @@
           },
           "priceInput": 0.084,
           "priceOutput": 0.24
-        },
-        {
-          "provider": "openrouter",
-          "model": "Thinking Machines: Inkling 2 Small",
-          "benchmarkModel": "inkling-2-small",
-          "score": 74.4,
-          "breakdown": {
-            "quality": 69.8,
-            "costAdjustment": 6.3,
-            "timeAdjustment": -1.74,
-            "costPerTask": 0.4173,
-            "timePerTaskSeconds": 897,
-            "suites": {
-              "coding": 69.8
-            }
-          },
-          "priceInput": 0.15,
-          "priceOutput": 0.5
         },
         {
           "provider": "openrouter",
@@ -5109,6 +5091,24 @@
         },
         {
           "provider": "openrouter",
+          "model": "Thinking Machines: Inkling 2 Small",
+          "benchmarkModel": "inkling-2-small",
+          "score": 69.4,
+          "breakdown": {
+            "quality": 69.8,
+            "costAdjustment": 1.3,
+            "timeAdjustment": -1.74,
+            "costPerTask": 0.8345,
+            "timePerTaskSeconds": 897,
+            "suites": {
+              "coding": 69.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1
+        },
+        {
+          "provider": "openrouter",
           "model": "OpenAI: GPT-6 Luna",
           "benchmarkModel": "gpt-6-luna",
           "score": 67.5,
@@ -5145,24 +5145,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "MiniMax: MiniMax M3.1 Flash",
-          "benchmarkModel": "minimax-m3.1-flash",
-          "score": 61.9,
-          "breakdown": {
-            "quality": 53.7,
-            "costAdjustment": 10,
-            "timeAdjustment": -1.83,
-            "costPerTask": 0.176,
-            "timePerTaskSeconds": 917,
-            "suites": {
-              "coding": 53.7
-            }
-          },
-          "priceInput": 0.075,
-          "priceOutput": 0.3
-        },
-        {
-          "provider": "openrouter",
           "model": "Anthropic: Claude Haiku 5.5",
           "benchmarkModel": "claude-haiku-5.5",
           "score": 60.6,
@@ -5196,6 +5178,24 @@
           },
           "priceInput": 0.3,
           "priceOutput": 1.2
+        },
+        {
+          "provider": "openrouter",
+          "model": "MiniMax: MiniMax M3.1 Flash",
+          "benchmarkModel": "minimax-m3.1-flash",
+          "score": 59.4,
+          "breakdown": {
+            "quality": 53.7,
+            "costAdjustment": 7.53,
+            "timeAdjustment": -1.83,
+            "costPerTask": 0.352,
+            "timePerTaskSeconds": 917,
+            "suites": {
+              "coding": 53.7
+            }
+          },
+          "priceInput": 0.15,
+          "priceOutput": 0.6
         },
         {
           "provider": "openrouter",
@@ -6963,15 +6963,15 @@
             "quality": 76.8,
             "costAdjustment": 2,
             "timeAdjustment": 0.32,
-            "costPerTask": 0.021,
+            "costPerTask": 0.0147,
             "timePerTaskSeconds": 382,
             "suites": {
               "coding": 67.3,
               "reasoning": 91.1
             }
           },
-          "priceInput": 0.02,
-          "priceOutput": 0.1
+          "priceInput": 0.015,
+          "priceOutput": 0.06
         },
         {
           "provider": "openrouter",
@@ -7015,20 +7015,20 @@
           "provider": "openrouter",
           "model": "Thinking Machines: Inkling 2 Small",
           "benchmarkModel": "inkling-2-small",
-          "score": 77.7,
+          "score": 76.7,
           "breakdown": {
             "quality": 76.7,
-            "costAdjustment": 1.26,
+            "costAdjustment": 0.26,
             "timeAdjustment": -0.29,
-            "costPerTask": 0.4173,
+            "costPerTask": 0.8345,
             "timePerTaskSeconds": 897,
             "suites": {
               "coding": 69.8,
               "reasoning": 87.1
             }
           },
-          "priceInput": 0.15,
-          "priceOutput": 0.5
+          "priceInput": 0.3,
+          "priceOutput": 1
         },
         {
           "provider": "openrouter",
@@ -7224,20 +7224,20 @@
           "provider": "openrouter",
           "model": "MiniMax: MiniMax M3.1 Flash",
           "benchmarkModel": "minimax-m3.1-flash",
-          "score": 67.1,
+          "score": 66.6,
           "breakdown": {
             "quality": 65.4,
-            "costAdjustment": 2,
+            "costAdjustment": 1.51,
             "timeAdjustment": -0.31,
-            "costPerTask": 0.176,
+            "costPerTask": 0.352,
             "timePerTaskSeconds": 917,
             "suites": {
               "coding": 53.7,
               "reasoning": 82.9
             }
           },
-          "priceInput": 0.075,
-          "priceOutput": 0.3
+          "priceInput": 0.15,
+          "priceOutput": 0.6
         },
         {
           "provider": "openrouter",
@@ -9013,25 +9013,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "Thinking Machines: Inkling 2 Small",
-          "benchmarkModel": "inkling-2-small",
-          "score": 92,
-          "breakdown": {
-            "quality": 84.4,
-            "costAdjustment": 8,
-            "timeAdjustment": -0.37,
-            "costPerTask": 0.2028,
-            "timePerTaskSeconds": 775,
-            "suites": {
-              "research": 88.5,
-              "data_analysis": 78.2
-            }
-          },
-          "priceInput": 0.15,
-          "priceOutput": 0.5
-        },
-        {
-          "provider": "openrouter",
           "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
           "benchmarkModel": "deepseek-v4.1-flash-1214",
           "score": 89.5,
@@ -9039,15 +9020,15 @@
             "quality": 81.2,
             "costAdjustment": 8,
             "timeAdjustment": 0.35,
-            "costPerTask": 0.024,
+            "costPerTask": 0.0165,
             "timePerTaskSeconds": 472,
             "suites": {
               "research": 82.4,
               "data_analysis": 79.4
             }
           },
-          "priceInput": 0.02,
-          "priceOutput": 0.1
+          "priceInput": 0.015,
+          "priceOutput": 0.06
         },
         {
           "provider": "openrouter",
@@ -9067,6 +9048,25 @@
           },
           "priceInput": 0.05,
           "priceOutput": 0.24
+        },
+        {
+          "provider": "openrouter",
+          "model": "Thinking Machines: Inkling 2 Small",
+          "benchmarkModel": "inkling-2-small",
+          "score": 89.2,
+          "breakdown": {
+            "quality": 84.4,
+            "costAdjustment": 5.21,
+            "timeAdjustment": -0.37,
+            "costPerTask": 0.4055,
+            "timePerTaskSeconds": 775,
+            "suites": {
+              "research": 88.5,
+              "data_analysis": 78.2
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1
         },
         {
           "provider": "openrouter",
@@ -9203,25 +9203,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "MiniMax: MiniMax M3.1 Flash",
-          "benchmarkModel": "minimax-m3.1-flash",
-          "score": 81.9,
-          "breakdown": {
-            "quality": 74.6,
-            "costAdjustment": 8,
-            "timeAdjustment": -0.72,
-            "costPerTask": 0.145,
-            "timePerTaskSeconds": 985,
-            "suites": {
-              "research": 76.7,
-              "data_analysis": 71.4
-            }
-          },
-          "priceInput": 0.075,
-          "priceOutput": 0.3
-        },
-        {
-          "provider": "openrouter",
           "model": "Amazon Ergo",
           "benchmarkModel": "ergo-1.0",
           "score": 81.4,
@@ -9257,6 +9238,25 @@
           },
           "priceInput": 0.042,
           "priceOutput": 0.12
+        },
+        {
+          "provider": "openrouter",
+          "model": "MiniMax: MiniMax M3.1 Flash",
+          "benchmarkModel": "minimax-m3.1-flash",
+          "score": 81,
+          "breakdown": {
+            "quality": 74.6,
+            "costAdjustment": 7.14,
+            "timeAdjustment": -0.72,
+            "costPerTask": 0.29,
+            "timePerTaskSeconds": 985,
+            "suites": {
+              "research": 76.7,
+              "data_analysis": 71.4
+            }
+          },
+          "priceInput": 0.15,
+          "priceOutput": 0.6
         },
         {
           "provider": "openrouter",

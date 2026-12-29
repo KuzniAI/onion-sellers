@@ -1,0 +1,294 @@
+{
+  "sourceUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/index.md",
+  "fetchedAt": "2026-12-29T13:34:17.790Z",
+  "notes": "Auto-generated from the Cloudflare Workers AI pricing page (LLM model pricing table only). These are Cloudflare-hosted models, payable with a Workers Paid plan or AI Gateway credits (5% fee on credit purchases, not included). Prices are USD per 1M tokens; the free daily Neuron allocation is not applied.",
+  "models": [
+    {
+      "modelId": "@cf/meta/llama-3.2-1b-instruct",
+      "model": "llama-3.2-1b-instruct",
+      "priceInput": 0.027,
+      "priceOutput": 0.201,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.2-3b-instruct",
+      "model": "llama-3.2-3b-instruct",
+      "priceInput": 0.051,
+      "priceOutput": 0.335,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+      "model": "llama-3.1-8b-instruct-fp8-fast",
+      "priceInput": 0.045,
+      "priceOutput": 0.384,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.2-11b-vision-instruct",
+      "model": "llama-3.2-11b-vision-instruct",
+      "priceInput": 0.049,
+      "priceOutput": 0.676,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.1-70b-instruct-fp8-fast",
+      "model": "llama-3.1-70b-instruct-fp8-fast",
+      "priceInput": 0.293,
+      "priceOutput": 2.253,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "model": "llama-3.3-70b-instruct-fp8-fast",
+      "priceInput": 0.293,
+      "priceOutput": 2.253,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+      "model": "deepseek-r1-distill-qwen-32b",
+      "priceInput": 0.497,
+      "priceOutput": 4.881,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/deepseek-ai/deepseek-v4-flash-0731",
+      "model": "deepseek-v4-flash-0731",
+      "priceInput": 0.44,
+      "priceOutput": 1.32,
+      "priceCachedRead": 0.014
+    },
+    {
+      "modelId": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "model": "deepseek-v4.1-flash-1017",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.006
+    },
+    {
+      "modelId": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+      "model": "deepseek-v4.1-flash-1214",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.006
+    },
+    {
+      "modelId": "@cf/deepseek-ai/deepseek-v4-pro-0813",
+      "model": "deepseek-v4-pro-0813",
+      "priceInput": 1.32,
+      "priceOutput": 3.96,
+      "priceCachedRead": 0.044
+    },
+    {
+      "modelId": "@cf/mistral/mistral-7b-instruct-v0.1",
+      "model": "mistral-7b-instruct-v0.1",
+      "priceInput": 0.11,
+      "priceOutput": 0.19,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "model": "mistral-small-3.1-24b-instruct",
+      "priceInput": 0.351,
+      "priceOutput": 0.555,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.1-8b-instruct",
+      "model": "llama-3.1-8b-instruct",
+      "priceInput": 0.282,
+      "priceOutput": 0.827,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.1-8b-instruct-fp8",
+      "model": "llama-3.1-8b-instruct-fp8",
+      "priceInput": 0.152,
+      "priceOutput": 0.287,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3.1-8b-instruct-awq",
+      "model": "llama-3.1-8b-instruct-awq",
+      "priceInput": 0.123,
+      "priceOutput": 0.266,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3-8b-instruct",
+      "model": "llama-3-8b-instruct",
+      "priceInput": 0.282,
+      "priceOutput": 0.827,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-3-8b-instruct-awq",
+      "model": "llama-3-8b-instruct-awq",
+      "priceInput": 0.123,
+      "priceOutput": 0.266,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-2-7b-chat-fp16",
+      "model": "llama-2-7b-chat-fp16",
+      "priceInput": 0.556,
+      "priceOutput": 6.667,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-guard-3-8b",
+      "model": "llama-guard-3-8b",
+      "priceInput": 0.484,
+      "priceOutput": 0.03,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "model": "llama-4-scout-17b-16e-instruct",
+      "priceInput": 0.27,
+      "priceOutput": 0.85,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/google/gemma-3-12b-it",
+      "model": "gemma-3-12b-it",
+      "priceInput": 0.345,
+      "priceOutput": 0.556,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/qwen/qwq-32b",
+      "model": "qwq-32b",
+      "priceInput": 0.66,
+      "priceOutput": 1,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/qwen/qwen2.5-coder-32b-instruct",
+      "model": "qwen2.5-coder-32b-instruct",
+      "priceInput": 0.66,
+      "priceOutput": 1,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "model": "qwen3-30b-a3b-fp8",
+      "priceInput": 0.051,
+      "priceOutput": 0.335,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/qwen/qwen3.8-27b",
+      "model": "qwen3.8-27b",
+      "priceInput": 0.45,
+      "priceOutput": 3.2,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/openai/gpt-oss-120b",
+      "model": "gpt-oss-120b",
+      "priceInput": 0.35,
+      "priceOutput": 0.75,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/openai/gpt-oss-20b",
+      "model": "gpt-oss-20b",
+      "priceInput": 0.2,
+      "priceOutput": 0.3,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "model": "gemma-sea-lion-v4-27b-it",
+      "priceInput": 0.351,
+      "priceOutput": 0.555,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/ibm-granite/granite-4.0-h-micro",
+      "model": "granite-4.0-h-micro",
+      "priceInput": 0.017,
+      "priceOutput": 0.112,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/zai-org/glm-4.7-flash",
+      "model": "glm-4.7-flash",
+      "priceInput": 0.06,
+      "priceOutput": 0.4,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/zai-org/glm-5.2",
+      "model": "glm-5.2",
+      "priceInput": 1.4,
+      "priceOutput": 4.4,
+      "priceCachedRead": 0.26
+    },
+    {
+      "modelId": "@cf/zai-org/glm-5.3",
+      "model": "glm-5.3",
+      "priceInput": 1.4,
+      "priceOutput": 4.4,
+      "priceCachedRead": 0.26
+    },
+    {
+      "modelId": "@cf/zai-org/glm-5.3-flash",
+      "model": "glm-5.3-flash",
+      "priceInput": 0.15,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "@cf/nvidia/nemotron-3-120b-a12b",
+      "model": "nemotron-3-120b-a12b",
+      "priceInput": 0.5,
+      "priceOutput": 1.5,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/moonshotai/kimi-k2.5",
+      "model": "kimi-k2.5",
+      "priceInput": 0.6,
+      "priceOutput": 3,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "@cf/moonshotai/kimi-k2.6",
+      "model": "kimi-k2.6",
+      "priceInput": 0.95,
+      "priceOutput": 4,
+      "priceCachedRead": 0.16
+    },
+    {
+      "modelId": "@cf/moonshotai/kimi-k2.7-code",
+      "model": "kimi-k2.7-code",
+      "priceInput": 0.95,
+      "priceOutput": 4,
+      "priceCachedRead": 0.19
+    },
+    {
+      "modelId": "@cf/google/gemma-4-26b-a4b-it",
+      "model": "gemma-4-26b-a4b-it",
+      "priceInput": 0.1,
+      "priceOutput": 0.3,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/daily-co/phonellm-mini-alpha-2",
+      "model": "phonellm-mini-alpha-2",
+      "priceInput": 0.06,
+      "priceOutput": 0.24,
+      "priceCachedRead": null
+    },
+    {
+      "modelId": "@cf/thinkingmachines/inkling-2-small",
+      "model": "inkling-2-small",
+      "priceInput": 0.3,
+      "priceOutput": 1,
+      "priceCachedRead": 0.1
+    }
+  ]
+}

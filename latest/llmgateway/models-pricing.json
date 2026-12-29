@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://api.llmgateway.io/v1/models",
-  "fetchedAt": "2026-12-28T22:19:32.904Z",
+  "fetchedAt": "2026-12-29T13:34:18.066Z",
   "notes": "Auto-generated from the LLM Gateway /v1/models JSON endpoint. Prices are USD per 1M tokens from the cheapest provider per model, after its discount; routing may pick a pricier one. Time-of-day peak rates and higher context tiers are not included. Neither the 5% pay-as-you-go platform fee nor the DevPass subscription allowance is applied.",
   "models": [
     {
@@ -1803,13 +1803,6 @@
       "priceCachedRead": 0.6
     },
     {
-      "modelId": "deepseek-v4.1-flash-1214-abliterated",
-      "model": "DeepSeek V4.1 Flash 1214 Abliterated",
-      "priceInput": 0.25,
-      "priceOutput": 0.65,
-      "priceCachedRead": 0.002
-    },
-    {
       "modelId": "deepseek-v4.1-flash-1214-uncensored",
       "model": "DeepSeek V4.1 Flash 1214 Uncensored (HeimdaLLM)",
       "priceInput": 0.25,
@@ -1822,6 +1815,13 @@
       "priceInput": 0.18,
       "priceOutput": 0.65,
       "priceCachedRead": 0.005
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1214-abliterated",
+      "model": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "priceInput": 0.25,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.002
     },
     {
       "modelId": "ergo-1.0-abliterated",
