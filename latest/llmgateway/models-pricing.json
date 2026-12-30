@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://api.llmgateway.io/v1/models",
-  "fetchedAt": "2026-12-29T13:34:18.066Z",
+  "fetchedAt": "2026-12-30T12:52:33.132Z",
   "notes": "Auto-generated from the LLM Gateway /v1/models JSON endpoint. Prices are USD per 1M tokens from the cheapest provider per model, after its discount; routing may pick a pricier one. Time-of-day peak rates and higher context tiers are not included. Neither the 5% pay-as-you-go platform fee nor the DevPass subscription allowance is applied.",
   "models": [
     {
@@ -879,6 +879,34 @@
       "priceCachedRead": 0.007
     },
     {
+      "modelId": "deepseek-v4.1-flash-1214-abliterated",
+      "model": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "priceInput": 0.25,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-abliterated-latest",
+      "model": "DeepSeek V4.1 Flash Abliterated Latest",
+      "priceInput": 0.25,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1214-cyber",
+      "model": "DeepSeek V4.1 Flash 1214 Cyber",
+      "priceInput": 0.3,
+      "priceOutput": 1,
+      "priceCachedRead": 0.007
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-cyber-latest",
+      "model": "DeepSeek V4.1 Flash Cyber Latest",
+      "priceInput": 0.3,
+      "priceOutput": 1,
+      "priceCachedRead": 0.007
+    },
+    {
       "modelId": "mistral-large-latest",
       "model": "Mistral Large Latest",
       "priceInput": 0.7,
@@ -1504,9 +1532,9 @@
     {
       "modelId": "hy3",
       "model": "Hy3",
-      "priceInput": 0.132,
-      "priceOutput": 0.528,
-      "priceCachedRead": 0.033
+      "priceInput": 0.14,
+      "priceOutput": 0.58,
+      "priceCachedRead": 0.035
     },
     {
       "modelId": "hy-mt2-plus",
@@ -1817,27 +1845,6 @@
       "priceCachedRead": 0.005
     },
     {
-      "modelId": "deepseek-v4.1-flash-1214-abliterated",
-      "model": "DeepSeek V4.1 Flash 1214 Abliterated",
-      "priceInput": 0.25,
-      "priceOutput": 0.65,
-      "priceCachedRead": 0.002
-    },
-    {
-      "modelId": "ergo-1.0-abliterated",
-      "model": "Amazon Ergo Abliterated",
-      "priceInput": 2,
-      "priceOutput": 6,
-      "priceCachedRead": 0.06
-    },
-    {
-      "modelId": "glm-5.3-fast",
-      "model": "GLM 5.3 Fast",
-      "priceInput": 2.8,
-      "priceOutput": 8.8,
-      "priceCachedRead": 0.56
-    },
-    {
       "modelId": "kimi-k3.1-pro-abliterated",
       "model": "Kimi K3.1 Pro Abliterated",
       "priceInput": 5,
@@ -1852,11 +1859,25 @@
       "priceCachedRead": 0.01
     },
     {
+      "modelId": "glm-5.3-fast",
+      "model": "GLM 5.3 Fast",
+      "priceInput": 2.8,
+      "priceOutput": 8.8,
+      "priceCachedRead": 0.56
+    },
+    {
       "modelId": "qwen3.6-27b",
       "model": "Qwen3.6 27B",
       "priceInput": 0.12,
       "priceOutput": 1.08,
       "priceCachedRead": 0
+    },
+    {
+      "modelId": "ergo-1.0-abliterated",
+      "model": "Amazon Ergo Abliterated",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.06
     },
     {
       "modelId": "deepseek-v4-pro-0813",
@@ -1866,18 +1887,18 @@
       "priceCachedRead": 0.018
     },
     {
-      "modelId": "deepseek-v4.1-flash-abliterated",
-      "model": "DeepSeek V4.1 Flash Abliterated",
-      "priceInput": 0.3,
-      "priceOutput": 1.2,
-      "priceCachedRead": 0.03
-    },
-    {
       "modelId": "reka-edge-2603",
       "model": "Reka Edge 2603",
       "priceInput": 0.1,
       "priceOutput": 0.1,
       "priceCachedRead": 0
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-abliterated",
+      "model": "DeepSeek V4.1 Flash Abliterated",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.03
     },
     {
       "modelId": "glm-5.2-fast",

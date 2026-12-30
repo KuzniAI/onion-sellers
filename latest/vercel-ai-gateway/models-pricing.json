@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
-  "fetchedAt": "2026-12-29T13:34:18.715Z",
+  "fetchedAt": "2026-12-30T12:52:34.138Z",
   "notes": "Auto-generated from the Vercel AI Gateway /v1/models JSON endpoint. Pay-as-you-go; prices are USD per 1M tokens at the base context tier. Batch API variants are skipped, and regional and service-tier rates are not included.",
   "models": [
     {
@@ -1201,7 +1201,7 @@
       "priceInput": 0.3,
       "priceOutput": 1.2,
       "priceCachedRead": 0.006,
-      "priceCachedWrite": 0.3
+      "priceCachedWrite": null
     },
     {
       "modelId": "morph/morph-v3-fast",

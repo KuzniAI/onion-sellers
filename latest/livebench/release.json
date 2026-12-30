@@ -1,6 +1,6 @@
 {
   "release": "20261216",
-  "fetchedAt": "2026-12-29T13:34:18.909Z",
+  "fetchedAt": "2026-12-30T12:52:34.541Z",
   "sourceUrl": "https://livebench.ai/data/20261216",
   "license": "LiveBench (https://livebench.ai), CC BY 4.0. Costs split into input and output.",
   "models": [
@@ -852,6 +852,43 @@
           "inputCost": 0.00627328000000002,
           "outputCost": 0.210806,
           "seconds": 13013.2
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "listPriceInput": 0.3,
+      "listPriceOutput": 1.2,
+      "suites": {
+        "long_agentic": {
+          "score": 38.7,
+          "inputCost": 1.1112937777777778,
+          "outputCost": 0.454434,
+          "seconds": 2634
+        },
+        "coding": {
+          "score": 71.8,
+          "inputCost": 0.36259265454545453,
+          "outputCost": 0.11180280000000001,
+          "seconds": 698.7
+        },
+        "reasoning": {
+          "score": 90.1,
+          "inputCost": 0.00035419267326732527,
+          "outputCost": 0.01541904,
+          "seconds": 4577.1
+        },
+        "research": {
+          "score": 92.6,
+          "inputCost": 0.7522634181818182,
+          "outputCost": 0.2271684,
+          "seconds": 1355.3
+        },
+        "data_analysis": {
+          "score": 80.2,
+          "inputCost": 0.001094013333333331,
+          "outputCost": 0.03343704,
+          "seconds": 7660.4
         }
       }
     },

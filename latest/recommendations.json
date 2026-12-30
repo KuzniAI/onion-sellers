@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T13:34:18.925Z",
-  "modelsRated": 33,
+  "generatedAt": "2026-12-30T12:52:34.553Z",
+  "modelsRated": 34,
   "categories": {
     "codingHeavy": {
       "clinepass": [
@@ -1173,6 +1173,25 @@
         },
         {
           "provider": "llmgateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 45.5,
+          "breakdown": {
+            "quality": 48.6,
+            "costAdjustment": -0.97,
+            "timeAdjustment": -2.13,
+            "costPerTask": 1.5657,
+            "timePerTaskSeconds": 2634,
+            "suites": {
+              "long_agentic": 38.7,
+              "coding": 71.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "llmgateway",
           "model": "Ergo 1.0",
           "benchmarkModel": "ergo-1.0",
           "score": 45.3,
@@ -1649,6 +1668,25 @@
           },
           "priceInput": 0.07,
           "priceOutput": 0.35
+        },
+        {
+          "provider": "opencode-go",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 45.5,
+          "breakdown": {
+            "quality": 48.6,
+            "costAdjustment": -0.97,
+            "timeAdjustment": -2.13,
+            "costPerTask": 1.5657,
+            "timePerTaskSeconds": 2634,
+            "suites": {
+              "long_agentic": 38.7,
+              "coding": 71.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
         },
         {
           "provider": "opencode-go",
@@ -2397,25 +2435,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
-          "benchmarkModel": "deepseek-v4.1-flash-1214",
-          "score": 54,
-          "breakdown": {
-            "quality": 52.2,
-            "costAdjustment": 3,
-            "timeAdjustment": -1.28,
-            "costPerTask": 0.0435,
-            "timePerTaskSeconds": 1459,
-            "suites": {
-              "long_agentic": 45.8,
-              "coding": 67.3
-            }
-          },
-          "priceInput": 0.015,
-          "priceOutput": 0.06
-        },
-        {
-          "provider": "openrouter",
           "model": "DeepSeek: DeepSeek V4.1 Flash",
           "benchmarkModel": "deepseek-v4.1-flash-1214",
           "score": 54,
@@ -2432,6 +2451,25 @@
           },
           "priceInput": 0.05,
           "priceOutput": 0.24
+        },
+        {
+          "provider": "openrouter",
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "benchmarkModel": "deepseek-v4.1-flash-1214",
+          "score": 52.8,
+          "breakdown": {
+            "quality": 52.2,
+            "costAdjustment": 1.8,
+            "timeAdjustment": -1.28,
+            "costPerTask": 0.4348,
+            "timePerTaskSeconds": 1459,
+            "suites": {
+              "long_agentic": 45.8,
+              "coding": 67.3
+            }
+          },
+          "priceInput": 0.15,
+          "priceOutput": 0.6
         },
         {
           "provider": "openrouter",
@@ -2546,6 +2584,25 @@
           },
           "priceInput": 0.04,
           "priceOutput": 0.3
+        },
+        {
+          "provider": "openrouter",
+          "model": "MoonshotAI: Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 45.5,
+          "breakdown": {
+            "quality": 48.6,
+            "costAdjustment": -0.97,
+            "timeAdjustment": -2.13,
+            "costPerTask": 1.5657,
+            "timePerTaskSeconds": 2634,
+            "suites": {
+              "long_agentic": 38.7,
+              "coding": 71.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
         },
         {
           "provider": "openrouter",
@@ -3579,6 +3636,25 @@
         },
         {
           "provider": "vercel-ai-gateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 45.5,
+          "breakdown": {
+            "quality": 48.6,
+            "costAdjustment": -0.97,
+            "timeAdjustment": -2.13,
+            "costPerTask": 1.5657,
+            "timePerTaskSeconds": 2634,
+            "suites": {
+              "long_agentic": 38.7,
+              "coding": 71.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "vercel-ai-gateway",
           "model": "Ergo 1.0",
           "benchmarkModel": "ergo-1.0",
           "score": 44.7,
@@ -4219,6 +4295,24 @@
         },
         {
           "provider": "llmgateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 76.5,
+          "breakdown": {
+            "quality": 71.8,
+            "costAdjustment": 5.38,
+            "timeAdjustment": -0.66,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
+            "suites": {
+              "coding": 71.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "llmgateway",
           "model": "Inkling 2 Small",
           "benchmarkModel": "inkling-2-small",
           "score": 74.4,
@@ -4673,6 +4767,24 @@
         },
         {
           "provider": "opencode-go",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 76.5,
+          "breakdown": {
+            "quality": 71.8,
+            "costAdjustment": 5.38,
+            "timeAdjustment": -0.66,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
+            "suites": {
+              "coding": 71.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "opencode-go",
           "model": "GLM-5.3-Flash",
           "benchmarkModel": "glm-5.3-flash",
           "score": 71.7,
@@ -4965,24 +5077,6 @@
       "openrouter": [
         {
           "provider": "openrouter",
-          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
-          "benchmarkModel": "deepseek-v4.1-flash-1214",
-          "score": 79.2,
-          "breakdown": {
-            "quality": 67.3,
-            "costAdjustment": 10,
-            "timeAdjustment": 1.95,
-            "costPerTask": 0.0147,
-            "timePerTaskSeconds": 382,
-            "suites": {
-              "coding": 67.3
-            }
-          },
-          "priceInput": 0.015,
-          "priceOutput": 0.06
-        },
-        {
-          "provider": "openrouter",
           "model": "DeepSeek: DeepSeek V4.1 Flash",
           "benchmarkModel": "deepseek-v4.1-flash-1214",
           "score": 79.2,
@@ -5001,6 +5095,24 @@
         },
         {
           "provider": "openrouter",
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "benchmarkModel": "deepseek-v4.1-flash-1214",
+          "score": 79.2,
+          "breakdown": {
+            "quality": 67.3,
+            "costAdjustment": 10,
+            "timeAdjustment": 1.95,
+            "costPerTask": 0.147,
+            "timePerTaskSeconds": 382,
+            "suites": {
+              "coding": 67.3
+            }
+          },
+          "priceInput": 0.15,
+          "priceOutput": 0.6
+        },
+        {
+          "provider": "openrouter",
           "model": "Mistral: Mistral 5 Flash",
           "benchmarkModel": "mistral-5-flash",
           "score": 77.9,
@@ -5016,6 +5128,24 @@
           },
           "priceInput": 0.084,
           "priceOutput": 0.24
+        },
+        {
+          "provider": "openrouter",
+          "model": "MoonshotAI: Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 76.5,
+          "breakdown": {
+            "quality": 71.8,
+            "costAdjustment": 5.38,
+            "timeAdjustment": -0.66,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
+            "suites": {
+              "coding": 71.8
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
         },
         {
           "provider": "openrouter",
@@ -5502,6 +5632,24 @@
             "timePerTaskSeconds": 382,
             "suites": {
               "coding": 67.3
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "vercel-ai-gateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 76.5,
+          "breakdown": {
+            "quality": 71.8,
+            "costAdjustment": 5.38,
+            "timeAdjustment": -0.66,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
+            "suites": {
+              "coding": 71.8
             }
           },
           "priceInput": 0.3,
@@ -6131,6 +6279,25 @@
       "llmgateway": [
         {
           "provider": "llmgateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 80.1,
+          "breakdown": {
+            "quality": 79.1,
+            "costAdjustment": 1.08,
+            "timeAdjustment": -0.11,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
+            "suites": {
+              "coding": 71.8,
+              "reasoning": 90.1
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "llmgateway",
           "model": "DeepSeek V4.1 Flash 1214",
           "benchmarkModel": "deepseek-v4.1-flash-1214",
           "score": 79.1,
@@ -6629,6 +6796,25 @@
       "opencode-go": [
         {
           "provider": "opencode-go",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 80.1,
+          "breakdown": {
+            "quality": 79.1,
+            "costAdjustment": 1.08,
+            "timeAdjustment": -0.11,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
+            "suites": {
+              "coding": 71.8,
+              "reasoning": 90.1
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "opencode-go",
           "model": "DeepSeek V4.1 Flash 1214",
           "benchmarkModel": "deepseek-v4.1-flash-1214",
           "score": 79.1,
@@ -6956,22 +7142,22 @@
       "openrouter": [
         {
           "provider": "openrouter",
-          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
-          "benchmarkModel": "deepseek-v4.1-flash-1214",
-          "score": 79.1,
+          "model": "MoonshotAI: Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 80.1,
           "breakdown": {
-            "quality": 76.8,
-            "costAdjustment": 2,
-            "timeAdjustment": 0.32,
-            "costPerTask": 0.0147,
-            "timePerTaskSeconds": 382,
+            "quality": 79.1,
+            "costAdjustment": 1.08,
+            "timeAdjustment": -0.11,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
             "suites": {
-              "coding": 67.3,
-              "reasoning": 91.1
+              "coding": 71.8,
+              "reasoning": 90.1
             }
           },
-          "priceInput": 0.015,
-          "priceOutput": 0.06
+          "priceInput": 0.3,
+          "priceOutput": 1.2
         },
         {
           "provider": "openrouter",
@@ -6991,6 +7177,25 @@
           },
           "priceInput": 0.05,
           "priceOutput": 0.24
+        },
+        {
+          "provider": "openrouter",
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "benchmarkModel": "deepseek-v4.1-flash-1214",
+          "score": 79.1,
+          "breakdown": {
+            "quality": 76.8,
+            "costAdjustment": 2,
+            "timeAdjustment": 0.32,
+            "costPerTask": 0.147,
+            "timePerTaskSeconds": 382,
+            "suites": {
+              "coding": 67.3,
+              "reasoning": 91.1
+            }
+          },
+          "priceInput": 0.15,
+          "priceOutput": 0.6
         },
         {
           "provider": "openrouter",
@@ -7490,6 +7695,25 @@
         }
       ],
       "vercel-ai-gateway": [
+        {
+          "provider": "vercel-ai-gateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 80.1,
+          "breakdown": {
+            "quality": 79.1,
+            "costAdjustment": 1.08,
+            "timeAdjustment": -0.11,
+            "costPerTask": 0.4744,
+            "timePerTaskSeconds": 699,
+            "suites": {
+              "coding": 71.8,
+              "reasoning": 90.1
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
         {
           "provider": "vercel-ai-gateway",
           "model": "DeepSeek V4.1 Flash 1214",
@@ -8264,6 +8488,25 @@
         },
         {
           "provider": "llmgateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 86.6,
+          "breakdown": {
+            "quality": 87.6,
+            "costAdjustment": 0.12,
+            "timeAdjustment": -1.18,
+            "costPerTask": 0.9794,
+            "timePerTaskSeconds": 1355,
+            "suites": {
+              "research": 92.6,
+              "data_analysis": 80.2
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "llmgateway",
           "model": "MiMo V2.6 Pro",
           "benchmarkModel": "mimo-v2.6-pro",
           "score": 86.3,
@@ -8705,6 +8948,25 @@
         },
         {
           "provider": "opencode-go",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 86.6,
+          "breakdown": {
+            "quality": 87.6,
+            "costAdjustment": 0.12,
+            "timeAdjustment": -1.18,
+            "costPerTask": 0.9794,
+            "timePerTaskSeconds": 1355,
+            "suites": {
+              "research": 92.6,
+              "data_analysis": 80.2
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "opencode-go",
           "model": "MiMo-V2.6-Pro",
           "benchmarkModel": "mimo-v2.6-pro",
           "score": 86.3,
@@ -9013,25 +9275,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
-          "benchmarkModel": "deepseek-v4.1-flash-1214",
-          "score": 89.5,
-          "breakdown": {
-            "quality": 81.2,
-            "costAdjustment": 8,
-            "timeAdjustment": 0.35,
-            "costPerTask": 0.0165,
-            "timePerTaskSeconds": 472,
-            "suites": {
-              "research": 82.4,
-              "data_analysis": 79.4
-            }
-          },
-          "priceInput": 0.015,
-          "priceOutput": 0.06
-        },
-        {
-          "provider": "openrouter",
           "model": "DeepSeek: DeepSeek V4.1 Flash",
           "benchmarkModel": "deepseek-v4.1-flash-1214",
           "score": 89.5,
@@ -9048,6 +9291,25 @@
           },
           "priceInput": 0.05,
           "priceOutput": 0.24
+        },
+        {
+          "provider": "openrouter",
+          "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "benchmarkModel": "deepseek-v4.1-flash-1214",
+          "score": 89.5,
+          "breakdown": {
+            "quality": 81.2,
+            "costAdjustment": 8,
+            "timeAdjustment": 0.35,
+            "costPerTask": 0.1647,
+            "timePerTaskSeconds": 472,
+            "suites": {
+              "research": 82.4,
+              "data_analysis": 79.4
+            }
+          },
+          "priceInput": 0.15,
+          "priceOutput": 0.6
         },
         {
           "provider": "openrouter",
@@ -9105,6 +9367,25 @@
           },
           "priceInput": 0.04,
           "priceOutput": 0.3
+        },
+        {
+          "provider": "openrouter",
+          "model": "MoonshotAI: Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 86.6,
+          "breakdown": {
+            "quality": 87.6,
+            "costAdjustment": 0.12,
+            "timeAdjustment": -1.18,
+            "costPerTask": 0.9794,
+            "timePerTaskSeconds": 1355,
+            "suites": {
+              "research": 92.6,
+              "data_analysis": 80.2
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
         },
         {
           "provider": "openrouter",
@@ -9599,6 +9880,25 @@
             "suites": {
               "research": 82.4,
               "data_analysis": 79.4
+            }
+          },
+          "priceInput": 0.3,
+          "priceOutput": 1.2
+        },
+        {
+          "provider": "vercel-ai-gateway",
+          "model": "Kimi K3.2 Flash",
+          "benchmarkModel": "kimi-k3.2-flash",
+          "score": 86.6,
+          "breakdown": {
+            "quality": 87.6,
+            "costAdjustment": 0.12,
+            "timeAdjustment": -1.18,
+            "costPerTask": 0.9794,
+            "timePerTaskSeconds": 1355,
+            "suites": {
+              "research": 92.6,
+              "data_analysis": 80.2
             }
           },
           "priceInput": 0.3,
