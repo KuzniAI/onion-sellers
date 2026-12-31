@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-30T12:52:33.769Z",
+  "fetchedAt": "2026-12-31T13:09:31.191Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -314,8 +314,8 @@
     {
       "modelId": "amazon/ergo-1.0:batch",
       "model": "Amazon Ergo (batch)",
-      "priceInput": 0.496,
-      "priceOutput": 1.451,
+      "priceInput": 0.468,
+      "priceOutput": 1.403,
       "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
@@ -863,9 +863,9 @@
     {
       "modelId": "reflection/beam-1.0-501b-a23b",
       "model": "Reflection: Beam 1.0 501B A23B",
-      "priceInput": 0.125,
-      "priceOutput": 0.4,
-      "priceCachedRead": 0.015,
+      "priceInput": 0.26,
+      "priceOutput": 1,
+      "priceCachedRead": 0.04,
       "priceCachedWrite": null
     },
     {
@@ -1343,7 +1343,7 @@
       "model": "DeepSeek: DeepSeek V4.1 Flash",
       "priceInput": 0.05,
       "priceOutput": 0.24,
-      "priceCachedRead": 0.018,
+      "priceCachedRead": 0.024,
       "priceCachedWrite": null
     },
     {
@@ -1599,9 +1599,9 @@
     {
       "modelId": "qwen/qwen3.8-27b:batch",
       "model": "Qwen: Qwen3.8 27B (batch)",
-      "priceInput": 0.16,
-      "priceOutput": 2,
-      "priceCachedRead": 0.04,
+      "priceInput": 0.12,
+      "priceOutput": 1.5,
+      "priceCachedRead": 0.03,
       "priceCachedWrite": null
     },
     {
@@ -2370,9 +2370,9 @@
     {
       "modelId": "deepseek/deepseek-v4-pro",
       "model": "DeepSeek: DeepSeek V4 Pro 0423",
-      "priceInput": 0.9,
-      "priceOutput": 1.7,
-      "priceCachedRead": 0.08,
+      "priceInput": 1.3,
+      "priceOutput": 2.6,
+      "priceCachedRead": 0.1,
       "priceCachedWrite": null
     },
     {
@@ -2469,9 +2469,9 @@
     {
       "modelId": "google/gemma-4-31b-it",
       "model": "Google: Gemma 4 31B",
-      "priceInput": 0.061,
-      "priceOutput": 0.103,
-      "priceCachedRead": 0.031,
+      "priceInput": 0.059,
+      "priceOutput": 0.098,
+      "priceCachedRead": 0.029,
       "priceCachedWrite": null
     },
     {
@@ -3280,7 +3280,7 @@
       "model": "OpenAI: gpt-oss-120b (batch)",
       "priceInput": 0.0296,
       "priceOutput": 0.136,
-      "priceCachedRead": null,
+      "priceCachedRead": 0.0148,
       "priceCachedWrite": null
     },
     {
@@ -3304,7 +3304,7 @@
       "model": "OpenAI: gpt-oss-20b (batch)",
       "priceInput": 0.024,
       "priceOutput": 0.112,
-      "priceCachedRead": null,
+      "priceCachedRead": 0.012,
       "priceCachedWrite": null
     },
     {
@@ -3317,22 +3317,6 @@
       "notes": "1h cache write $30 per 1M tokens"
     },
     {
-      "modelId": "mistralai/codestral-2508",
-      "model": "Mistral: Codestral 2508",
-      "priceInput": 0.3,
-      "priceOutput": 0.9,
-      "priceCachedRead": 0.03,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "mistralai/codestral-2508:batch",
-      "model": "Mistral: Codestral 2508 (batch)",
-      "priceInput": 0.15,
-      "priceOutput": 0.45,
-      "priceCachedRead": 0.015,
-      "priceCachedWrite": null
-    },
-    {
       "modelId": "qwen/qwen3-coder-30b-a3b-instruct",
       "model": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "priceInput": 0.07,
@@ -3343,9 +3327,9 @@
     {
       "modelId": "qwen/qwen3-30b-a3b-instruct-2507",
       "model": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "priceInput": 0.09,
-      "priceOutput": 0.3,
-      "priceCachedRead": null,
+      "priceInput": 0.1,
+      "priceOutput": 0.32,
+      "priceCachedRead": 0.05,
       "priceCachedWrite": null
     },
     {
@@ -3559,9 +3543,9 @@
     {
       "modelId": "google/gemma-3-4b-it",
       "model": "Google: Gemma 3 4B",
-      "priceInput": 0.05,
-      "priceOutput": 0.1,
-      "priceCachedRead": null,
+      "priceInput": 0.04,
+      "priceOutput": 0.05,
+      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {
@@ -3665,14 +3649,6 @@
       "model": "Perplexity: Sonar",
       "priceInput": 1,
       "priceOutput": 1,
-      "priceCachedRead": null,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "microsoft/phi-4",
-      "model": "Microsoft: Phi 4",
-      "priceInput": 0.07,
-      "priceOutput": 0.14,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },

@@ -1,0 +1,1918 @@
+{
+  "sourceUrl": "https://api.llmgateway.io/v1/models",
+  "fetchedAt": "2026-12-31T13:09:30.818Z",
+  "notes": "Auto-generated from the LLM Gateway /v1/models JSON endpoint. Prices are USD per 1M tokens from the cheapest provider per model, after its discount; routing may pick a pricier one. Time-of-day peak rates and higher context tiers are not included. Neither the 5% pay-as-you-go platform fee nor the DevPass subscription allowance is applied.",
+  "models": [
+    {
+      "modelId": "gpt-4o-mini",
+      "model": "GPT-4o Mini",
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "gpt-4o",
+      "model": "GPT-4o",
+      "priceInput": 2.5,
+      "priceOutput": 10,
+      "priceCachedRead": 1.25
+    },
+    {
+      "modelId": "gpt-4.1",
+      "model": "GPT-4.1",
+      "priceInput": 2,
+      "priceOutput": 8,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "gpt-4.1-mini",
+      "model": "GPT-4.1 Mini",
+      "priceInput": 0.4,
+      "priceOutput": 1.6,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "gpt-4.1-nano",
+      "model": "GPT-4.1 Nano",
+      "priceInput": 0.1,
+      "priceOutput": 0.4,
+      "priceCachedRead": 0.025
+    },
+    {
+      "modelId": "gpt-oss-120b",
+      "model": "GPT OSS 120B",
+      "priceInput": 0.0291,
+      "priceOutput": 0.1649,
+      "priceCachedRead": 0.004365
+    },
+    {
+      "modelId": "gpt-oss-20b",
+      "model": "GPT OSS 20B",
+      "priceInput": 0.04,
+      "priceOutput": 0.19,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "gpt-5",
+      "model": "GPT-5",
+      "priceInput": 1.25,
+      "priceOutput": 10,
+      "priceCachedRead": 0.125
+    },
+    {
+      "modelId": "gpt-5-mini",
+      "model": "GPT-5 Mini",
+      "priceInput": 0.25,
+      "priceOutput": 2,
+      "priceCachedRead": 0.025
+    },
+    {
+      "modelId": "gpt-5-nano",
+      "model": "GPT-5 Nano",
+      "priceInput": 0.05,
+      "priceOutput": 0.4,
+      "priceCachedRead": 0.005
+    },
+    {
+      "modelId": "gpt-5.1",
+      "model": "GPT-5.1",
+      "priceInput": 1.25,
+      "priceOutput": 10,
+      "priceCachedRead": 0.125
+    },
+    {
+      "modelId": "gpt-5-pro",
+      "model": "GPT-5 Pro",
+      "priceInput": 15,
+      "priceOutput": 120,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gpt-5.1-codex",
+      "model": "GPT-5.1 Codex",
+      "priceInput": 1.25,
+      "priceOutput": 10,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gpt-5.1-codex-mini",
+      "model": "GPT-5.1 Codex mini",
+      "priceInput": 0.25,
+      "priceOutput": 2,
+      "priceCachedRead": 0.025
+    },
+    {
+      "modelId": "gpt-5.2",
+      "model": "GPT-5.2",
+      "priceInput": 1.75,
+      "priceOutput": 14,
+      "priceCachedRead": 0.175
+    },
+    {
+      "modelId": "gpt-5.2-pro",
+      "model": "GPT-5.2 Pro",
+      "priceInput": 21,
+      "priceOutput": 168,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gpt-5.4",
+      "model": "GPT-5.4",
+      "priceInput": 2.5,
+      "priceOutput": 15,
+      "priceCachedRead": 0.25
+    },
+    {
+      "modelId": "gpt-5.4-pro",
+      "model": "GPT-5.4 Pro",
+      "priceInput": 30,
+      "priceOutput": 180,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gpt-5.4-mini",
+      "model": "GPT-5.4 Mini",
+      "priceInput": 0.75,
+      "priceOutput": 4.5,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "gpt-5.4-nano",
+      "model": "GPT-5.4 Nano",
+      "priceInput": 0.2,
+      "priceOutput": 1.25,
+      "priceCachedRead": 0.02
+    },
+    {
+      "modelId": "gpt-5.5",
+      "model": "GPT-5.5",
+      "priceInput": 5,
+      "priceOutput": 30,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "gpt-5.5-pro",
+      "model": "GPT-5.5 Pro",
+      "priceInput": 30,
+      "priceOutput": 180,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gpt-5.6-sol",
+      "model": "GPT-5.6 Sol",
+      "priceInput": 5,
+      "priceOutput": 30,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "gpt-5.6-terra",
+      "model": "GPT-5.6 Terra",
+      "priceInput": 2,
+      "priceOutput": 12,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "gpt-5.6-luna",
+      "model": "GPT-5.6 Luna",
+      "priceInput": 0.2,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.02
+    },
+    {
+      "modelId": "gpt-6-astra",
+      "model": "GPT-6 Astra",
+      "priceInput": 10,
+      "priceOutput": 50,
+      "priceCachedRead": 1
+    },
+    {
+      "modelId": "gpt-6-sol",
+      "model": "GPT-6 Sol",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "gpt-6.1-sol",
+      "model": "GPT-6.1 Sol",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "gpt-6.1-terra",
+      "model": "GPT-6.1 Terra",
+      "priceInput": 1,
+      "priceOutput": 5,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "gpt-6.2-sol",
+      "model": "GPT-6.2 Sol",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "gpt-6.2-astra",
+      "model": "GPT-6.2 Astra",
+      "priceInput": 8,
+      "priceOutput": 40,
+      "priceCachedRead": 0.4
+    },
+    {
+      "modelId": "gpt-6.3-astra",
+      "model": "GPT-6.3 Astra",
+      "priceInput": 8,
+      "priceOutput": 40,
+      "priceCachedRead": 0.4
+    },
+    {
+      "modelId": "gpt-6-luna",
+      "model": "GPT-6 Luna",
+      "priceInput": 0.1,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "gpt-5.2-codex",
+      "model": "GPT-5.2 Codex",
+      "priceInput": 1.75,
+      "priceOutput": 14,
+      "priceCachedRead": 0.175
+    },
+    {
+      "modelId": "gpt-5.3-codex",
+      "model": "GPT-5.3 Codex",
+      "priceInput": 1.75,
+      "priceOutput": 14,
+      "priceCachedRead": 0.175
+    },
+    {
+      "modelId": "gpt-realtime",
+      "model": "GPT Realtime",
+      "priceInput": 4,
+      "priceOutput": 16,
+      "priceCachedRead": 0.4
+    },
+    {
+      "modelId": "gpt-realtime-mini",
+      "model": "GPT Realtime Mini",
+      "priceInput": 0.6,
+      "priceOutput": 2.4,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "gpt-realtime-2.1",
+      "model": "GPT Realtime 2.1",
+      "priceInput": 4,
+      "priceOutput": 24,
+      "priceCachedRead": 0.4
+    },
+    {
+      "modelId": "gpt-realtime-2.1-mini",
+      "model": "GPT Realtime 2.1 Mini",
+      "priceInput": 0.6,
+      "priceOutput": 2.4,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "gpt-live-1.2",
+      "model": "GPT-Live 1.2",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "claude-fable-5-2",
+      "model": "Claude Fable 5.2",
+      "priceInput": 8,
+      "priceOutput": 40,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "claude-fable-5-1",
+      "model": "Claude Fable 5.1",
+      "priceInput": 10,
+      "priceOutput": 50,
+      "priceCachedRead": 0.25
+    },
+    {
+      "modelId": "claude-fable-5",
+      "model": "Claude Fable 5",
+      "priceInput": 10,
+      "priceOutput": 50,
+      "priceCachedRead": 1
+    },
+    {
+      "modelId": "claude-sonnet-4-5",
+      "model": "Claude Sonnet 4.5",
+      "priceInput": 3,
+      "priceOutput": 15,
+      "priceCachedRead": 0.3
+    },
+    {
+      "modelId": "claude-sonnet-4-5-20250929",
+      "model": "Claude Sonnet 4.5 (2025-09-29)",
+      "priceInput": 3,
+      "priceOutput": 15,
+      "priceCachedRead": 0.3
+    },
+    {
+      "modelId": "claude-sonnet-4-6",
+      "model": "Claude Sonnet 4.6",
+      "priceInput": 3,
+      "priceOutput": 15,
+      "priceCachedRead": 0.3
+    },
+    {
+      "modelId": "claude-sonnet-5",
+      "model": "Claude Sonnet 5",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "claude-sonnet-5-6",
+      "model": "Claude Sonnet 5.6",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "claude-sonnet-5-5",
+      "model": "Claude Sonnet 5.5",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "claude-haiku-5-5",
+      "model": "Claude Haiku 5.5",
+      "priceInput": 0.1,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "claude-haiku-4-5",
+      "model": "Claude Haiku 4.5",
+      "priceInput": 1,
+      "priceOutput": 5,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "claude-haiku-4-5-20251001",
+      "model": "Claude Haiku 4.5 (2025-10-01)",
+      "priceInput": 1,
+      "priceOutput": 5,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "claude-opus-4-5-20251101",
+      "model": "Claude Opus 4.5",
+      "priceInput": 5,
+      "priceOutput": 25,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "claude-opus-4-6",
+      "model": "Claude Opus 4.6",
+      "priceInput": 5,
+      "priceOutput": 25,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "claude-opus-4-7",
+      "model": "Claude Opus 4.7",
+      "priceInput": 5,
+      "priceOutput": 25,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "claude-opus-4-8",
+      "model": "Claude Opus 4.8",
+      "priceInput": 5,
+      "priceOutput": 25,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "claude-opus-5-6",
+      "model": "Claude Opus 5.6",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "claude-opus-5-5",
+      "model": "Claude Opus 5.5",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "claude-opus-5",
+      "model": "Claude Opus 5",
+      "priceInput": 5,
+      "priceOutput": 25,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "gemini-pro-latest",
+      "model": "Gemini Pro Latest",
+      "priceInput": 2,
+      "priceOutput": 12,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "gemini-3.1-pro-preview",
+      "model": "Gemini 3.1 Pro (Preview)",
+      "priceInput": 2,
+      "priceOutput": 12,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "gemini-3.1-flash-lite",
+      "model": "Gemini 3.1 Flash Lite",
+      "priceInput": 0.25,
+      "priceOutput": 1.5,
+      "priceCachedRead": 0.025
+    },
+    {
+      "modelId": "gemini-3.1-flash-lite-image",
+      "model": "Gemini 3.1 Flash Lite Image",
+      "priceInput": 0.25,
+      "priceOutput": 1.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemini-3.5-flash",
+      "model": "Gemini 3.5 Flash",
+      "priceInput": 1.5,
+      "priceOutput": 9,
+      "priceCachedRead": 0.15
+    },
+    {
+      "modelId": "gemini-3.5-flash-lite",
+      "model": "Gemini 3.5 Flash Lite",
+      "priceInput": 0.3,
+      "priceOutput": 2.5,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "gemini-3.6-flash",
+      "model": "Gemini 3.6 Flash",
+      "priceInput": 0.75,
+      "priceOutput": 3.75,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "gemini-3.7-flash",
+      "model": "Gemini 3.7 Flash",
+      "priceInput": 0.75,
+      "priceOutput": 3.75,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "gemini-3.8-flash",
+      "model": "Gemini 3.8 Flash",
+      "priceInput": 0.75,
+      "priceOutput": 3.75,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "gemini-4-argon",
+      "model": "Gemini 4 Argon",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "gemini-4-carbon",
+      "model": "Gemini 4 Carbon",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "gemini-4-hydrogen",
+      "model": "Gemini 4 Hydrogen",
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "gemini-4-neon",
+      "model": "Gemini 4 Neon",
+      "priceInput": 3,
+      "priceOutput": 15,
+      "priceCachedRead": 0.15
+    },
+    {
+      "modelId": "gemini-helium",
+      "model": "Gemini Helium",
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "gemini-nano-banana-3",
+      "model": "Gemini Nano Banana 3",
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemini-nano-banana-2.1",
+      "model": "Gemini Nano Banana 2.1",
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemini-3.1-flash-image",
+      "model": "Gemini 3.1 Flash Image",
+      "priceInput": 0.5,
+      "priceOutput": 3,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemini-3.1-flash-image-preview",
+      "model": "Gemini 3.1 Flash Image (Preview)",
+      "priceInput": 0.5,
+      "priceOutput": 3,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemini-3-flash-preview",
+      "model": "Gemini 3 Flash (Preview)",
+      "priceInput": 0.5,
+      "priceOutput": 3,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "gemini-2.5-flash-image",
+      "model": "Gemini 2.5 Flash Image",
+      "priceInput": 0.3,
+      "priceOutput": 2.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemini-3-pro-image",
+      "model": "Gemini 3 Pro Image",
+      "priceInput": 2,
+      "priceOutput": 12,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemini-3-pro-image-preview",
+      "model": "Gemini 3 Pro Image (Preview)",
+      "priceInput": 2,
+      "priceOutput": 12,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "gemma-4-31b-it",
+      "model": "Gemma 4 31B IT",
+      "priceInput": 0.1,
+      "priceOutput": 0.25,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "gemma-4-26b-a4b-it",
+      "model": "Gemma 4 26B A4B IT",
+      "priceInput": 0.08,
+      "priceOutput": 0.24,
+      "priceCachedRead": 0.04
+    },
+    {
+      "modelId": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "model": "Gemini 2.5 Flash Native Audio Preview (12-2025)",
+      "priceInput": 0.5,
+      "priceOutput": 2,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "gemini-3.1-flash-live-preview",
+      "model": "Gemini 3.1 Flash Live Preview",
+      "priceInput": 0.75,
+      "priceOutput": 4.5,
+      "priceCachedRead": 0.75
+    },
+    {
+      "modelId": "gemini-3.8-live",
+      "model": "Gemini 3.8 Live",
+      "priceInput": 0.75,
+      "priceOutput": 4.5,
+      "priceCachedRead": 0.75
+    },
+    {
+      "modelId": "ling-3.0-flash",
+      "model": "Ling 3.0 Flash",
+      "priceInput": 0.06,
+      "priceOutput": 0.18,
+      "priceCachedRead": 0.012
+    },
+    {
+      "modelId": "ling-3.1-flash",
+      "model": "Ling 3.1 Flash",
+      "priceInput": 0.3,
+      "priceOutput": 0.9,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "ling-3.2-flash",
+      "model": "Ling 3.2 Flash",
+      "priceInput": 0.3,
+      "priceOutput": 0.9,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "ling-3.3-flash",
+      "model": "Ling 3.3 Flash",
+      "priceInput": 0.3,
+      "priceOutput": 0.9,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "sonar",
+      "model": "Sonar",
+      "priceInput": 0.25,
+      "priceOutput": 2.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "grok-4",
+      "model": "Grok 4",
+      "priceInput": 3,
+      "priceOutput": 15,
+      "priceCachedRead": 0.75
+    },
+    {
+      "modelId": "grok-4-1-fast-reasoning",
+      "model": "Grok 4.1 Fast Reasoning",
+      "priceInput": 0.2,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "grok-4-20-beta-0309-reasoning",
+      "model": "Grok 4.20 Beta Reasoning (0309)",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "grok-4-20-beta-0309-non-reasoning",
+      "model": "Grok 4.20 Beta Non-Reasoning (0309)",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "grok-4-20-reasoning",
+      "model": "Grok 4.20 Reasoning",
+      "priceInput": 1.25,
+      "priceOutput": 2.5,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "grok-4-20-non-reasoning",
+      "model": "Grok 4.20 Non-Reasoning",
+      "priceInput": 1.25,
+      "priceOutput": 2.5,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "grok-4-3",
+      "model": "Grok 4.3",
+      "priceInput": 1.25,
+      "priceOutput": 2.5,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "grok-4-5",
+      "model": "Grok 4.5",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.3
+    },
+    {
+      "modelId": "grok-4-6",
+      "model": "Grok 4.6",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "grok-4-7",
+      "model": "Grok 4.7",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "grok-voice-3-0",
+      "model": "Grok Voice 3.0",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "mimo-v2.6-pro",
+      "model": "MiMo V2.6 Pro",
+      "priceInput": 0.435,
+      "priceOutput": 0.87,
+      "priceCachedRead": 0.0036
+    },
+    {
+      "modelId": "mimo-v2.6-pro-ultraspeed",
+      "model": "MiMo V2.6 Pro UltraSpeed",
+      "priceInput": 4.35,
+      "priceOutput": 8.7,
+      "priceCachedRead": 0.036
+    },
+    {
+      "modelId": "mimo-v2.6-flash",
+      "model": "MiMo V2.6 Flash",
+      "priceInput": 0.1358,
+      "priceOutput": 0.2716,
+      "priceCachedRead": 0.002813
+    },
+    {
+      "modelId": "muse-wonder-1.0",
+      "model": "Muse Wonder 1.0",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "muse-ember-1.1",
+      "model": "Muse Ember 1.1",
+      "priceInput": 0.07,
+      "priceOutput": 0.35,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "muse-ember-1.0",
+      "model": "Muse Ember 1.0",
+      "priceInput": 0.1,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.004
+    },
+    {
+      "modelId": "muse-spark-1.3",
+      "model": "Muse Spark 1.3",
+      "priceInput": 1.25,
+      "priceOutput": 4.25,
+      "priceCachedRead": 0.15
+    },
+    {
+      "modelId": "muse-spark-1.2",
+      "model": "Muse Spark 1.2",
+      "priceInput": 1.25,
+      "priceOutput": 4.25,
+      "priceCachedRead": 0.15
+    },
+    {
+      "modelId": "muse-spark-1.1",
+      "model": "Muse Spark 1.1",
+      "priceInput": 1.25,
+      "priceOutput": 4.25,
+      "priceCachedRead": 0.15
+    },
+    {
+      "modelId": "muse-spark-open",
+      "model": "Muse Spark Open",
+      "priceInput": 1.25,
+      "priceOutput": 4.25,
+      "priceCachedRead": 0.15
+    },
+    {
+      "modelId": "muse-glimmer-1.5",
+      "model": "Muse Glimmer 1.5",
+      "priceInput": 0.291,
+      "priceOutput": 1.164,
+      "priceCachedRead": 0.0388
+    },
+    {
+      "modelId": "muse-glimmer-30b",
+      "model": "Muse Glimmer 30B",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.04
+    },
+    {
+      "modelId": "deepseek-v3.2",
+      "model": "DeepSeek V3.2",
+      "priceInput": 0.26,
+      "priceOutput": 0.38,
+      "priceCachedRead": 0.13
+    },
+    {
+      "modelId": "deepseek-v4-pro",
+      "model": "DeepSeek V4 Pro",
+      "priceInput": 0.66,
+      "priceOutput": 1.98,
+      "priceCachedRead": 0.022
+    },
+    {
+      "modelId": "deepseek-v4-flash",
+      "model": "DeepSeek V4 Flash",
+      "priceInput": 0.076,
+      "priceOutput": 0.153,
+      "priceCachedRead": 0.014
+    },
+    {
+      "modelId": "deepseek-v4-flash-0731",
+      "model": "DeepSeek V4 Flash 0731",
+      "priceInput": 0.08,
+      "priceOutput": 0.18,
+      "priceCachedRead": 0.016
+    },
+    {
+      "modelId": "deepseek-v4-flash-vision-exp",
+      "model": "DeepSeek V4 Flash Vision Exp",
+      "priceInput": 0.44,
+      "priceOutput": 1.32,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "deepseek-v4.1-flash",
+      "model": "DeepSeek V4.1 Flash",
+      "priceInput": 0.1,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1017",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "priceInput": 0.04365,
+      "priceOutput": 0.2619,
+      "priceCachedRead": 0.00291
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1214",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "priceInput": 0.09,
+      "priceOutput": 0.35,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-latest",
+      "model": "DeepSeek V4.1 Flash Latest",
+      "priceInput": 0.09,
+      "priceOutput": 0.35,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1017-ultrafast",
+      "model": "DeepSeek V4.1 Flash 1017 Ultra-fast",
+      "priceInput": 1.2,
+      "priceOutput": 4.8,
+      "priceCachedRead": 0.024
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-cyber",
+      "model": "DeepSeek V4.1 Flash Cyber",
+      "priceInput": 0.3,
+      "priceOutput": 1,
+      "priceCachedRead": 0.007
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1214-abliterated",
+      "model": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "priceInput": 0.25,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-abliterated-latest",
+      "model": "DeepSeek V4.1 Flash Abliterated Latest",
+      "priceInput": 0.25,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1214-cyber",
+      "model": "DeepSeek V4.1 Flash 1214 Cyber",
+      "priceInput": 0.3,
+      "priceOutput": 1,
+      "priceCachedRead": 0.007
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-cyber-latest",
+      "model": "DeepSeek V4.1 Flash Cyber Latest",
+      "priceInput": 0.3,
+      "priceOutput": 1,
+      "priceCachedRead": 0.007
+    },
+    {
+      "modelId": "mistral-large-latest",
+      "model": "Mistral Large Latest",
+      "priceInput": 0.7,
+      "priceOutput": 2.1,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "pixtral-large-2502",
+      "model": "Pixtral Large 25.02",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "mistral-large-2512",
+      "model": "Mistral Large 3",
+      "priceInput": 0.5,
+      "priceOutput": 1.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "mistral-small-2506",
+      "model": "Mistral Small 3.2",
+      "priceInput": 0.1,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "mistral-nemo",
+      "model": "Mistral Nemo",
+      "priceInput": 0.029,
+      "priceOutput": 0.03,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "ministral-14b-2512",
+      "model": "Ministral 14B",
+      "priceInput": 0.2,
+      "priceOutput": 0.2,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "ministral-8b-2512",
+      "model": "Ministral 8B",
+      "priceInput": 0.15,
+      "priceOutput": 0.15,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "ministral-3b-2512",
+      "model": "Ministral 3B",
+      "priceInput": 0.1,
+      "priceOutput": 0.1,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "codestral-2508",
+      "model": "Codestral",
+      "priceInput": 0.3,
+      "priceOutput": 0.9,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "devstral-2512",
+      "model": "Devstral 2",
+      "priceInput": 0.4,
+      "priceOutput": 2,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "mistral-small-2603",
+      "model": "Mistral Small 4",
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "mistral-medium-3-5",
+      "model": "Mistral Medium 3.5",
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "mistral-5-nano",
+      "model": "Mistral 5 Nano",
+      "priceInput": 0.105,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0.0125
+    },
+    {
+      "modelId": "mistral-large-4",
+      "model": "Mistral Large 4",
+      "priceInput": 1.36,
+      "priceOutput": 4.18,
+      "priceCachedRead": 0.14
+    },
+    {
+      "modelId": "mistral-5-flash",
+      "model": "Mistral 5 Flash",
+      "priceInput": 0.21,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.025
+    },
+    {
+      "modelId": "minimax-m4",
+      "model": "MiniMax M4",
+      "priceInput": 0.8,
+      "priceOutput": 3.1,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "minimax-m3.1-flash",
+      "model": "MiniMax M3.1 Flash",
+      "priceInput": 0.1,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.005
+    },
+    {
+      "modelId": "minimax-m3",
+      "model": "MiniMax M3",
+      "priceInput": 0.28,
+      "priceOutput": 1.1,
+      "priceCachedRead": 0.056
+    },
+    {
+      "modelId": "minimax-m2.7",
+      "model": "MiniMax M2.7",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "minimax-m2.7-highspeed",
+      "model": "MiniMax M2.7 Highspeed",
+      "priceInput": 0.6,
+      "priceOutput": 2.4,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "minimax-m2.5",
+      "model": "MiniMax M2.5",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "minimax-m2.5-highspeed",
+      "model": "MiniMax M2.5 Highspeed",
+      "priceInput": 0.6,
+      "priceOutput": 2.4,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "minimax-m2",
+      "model": "MiniMax M2",
+      "priceInput": 0.2,
+      "priceOutput": 1,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "minimax-m2.1",
+      "model": "MiniMax M2.1",
+      "priceInput": 0.27,
+      "priceOutput": 1.1,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "minimax-m2.1-lightning",
+      "model": "MiniMax M2.1 Lightning",
+      "priceInput": 0.12,
+      "priceOutput": 0.48,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "kimi-k2.8-preview",
+      "model": "Kimi K2.8 Preview",
+      "priceInput": 1,
+      "priceOutput": 4,
+      "priceCachedRead": 0.25
+    },
+    {
+      "modelId": "kimi-k2",
+      "model": "Kimi K2",
+      "priceInput": 0.57,
+      "priceOutput": 2.3,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "kimi-k2.5",
+      "model": "Kimi K2.5",
+      "priceInput": 0.574,
+      "priceOutput": 3.011,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "kimi-k2.6",
+      "model": "Kimi K2.6",
+      "priceInput": 0.8,
+      "priceOutput": 3.4,
+      "priceCachedRead": 0.16
+    },
+    {
+      "modelId": "kimi-k2.7-code",
+      "model": "Kimi K2.7 Code",
+      "priceInput": 0.63,
+      "priceOutput": 2.6,
+      "priceCachedRead": 0.13
+    },
+    {
+      "modelId": "kimi-k2.7-code-highspeed",
+      "model": "Kimi K2.7 Code Highspeed",
+      "priceInput": 1.9,
+      "priceOutput": 8,
+      "priceCachedRead": 0.38
+    },
+    {
+      "modelId": "kimi-k3",
+      "model": "Kimi K3",
+      "priceInput": 2.4,
+      "priceOutput": 12,
+      "priceCachedRead": 0.24
+    },
+    {
+      "modelId": "kimi-k3-fast",
+      "model": "Kimi K3 Fast",
+      "priceInput": 4.5,
+      "priceOutput": 22.5,
+      "priceCachedRead": 0.45
+    },
+    {
+      "modelId": "kimi-k3.1-pro",
+      "model": "Kimi K3.1 Pro",
+      "priceInput": 1.8,
+      "priceOutput": 9,
+      "priceCachedRead": 0.18
+    },
+    {
+      "modelId": "kimi-k3.2-flash",
+      "model": "Kimi K3.2 Flash",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.006
+    },
+    {
+      "modelId": "kimi-k3.1-pro-highspeed",
+      "model": "Kimi K3.1 Pro Highspeed",
+      "priceInput": 3.8,
+      "priceOutput": 19,
+      "priceCachedRead": 0.19
+    },
+    {
+      "modelId": "kimi-k3.1-pro-prime",
+      "model": "Kimi K3.1 Pro Prime",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "kimi-k3.1-pro-cyber",
+      "model": "Kimi K3.1 Pro Cyber",
+      "priceInput": 2,
+      "priceOutput": 10,
+      "priceCachedRead": 0.2
+    },
+    {
+      "modelId": "qwen-max",
+      "model": "Qwen Max",
+      "priceInput": 1.6,
+      "priceOutput": 6.4,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen-plus",
+      "model": "Qwen Plus",
+      "priceInput": 0.4,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.08
+    },
+    {
+      "modelId": "qwen-plus-latest",
+      "model": "Qwen Plus Latest",
+      "priceInput": 0.4,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.08
+    },
+    {
+      "modelId": "qwen-flash",
+      "model": "Qwen Flash",
+      "priceInput": 0.05,
+      "priceOutput": 0.4,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "qwen3-14b",
+      "model": "Qwen3 14B",
+      "priceInput": 0.0608,
+      "priceOutput": 0.1824,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen3.5-9b",
+      "model": "Qwen3.5 9B",
+      "priceInput": 0.085,
+      "priceOutput": 0.125,
+      "priceCachedRead": 0.0765
+    },
+    {
+      "modelId": "qwen3-32b",
+      "model": "Qwen3 32B",
+      "priceInput": 0.36,
+      "priceOutput": 0.87,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen3-30b-a3b",
+      "model": "Qwen3 30B A3B",
+      "priceInput": 0.076,
+      "priceOutput": 0.228,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen3.7-max",
+      "model": "Qwen3.7 Max",
+      "priceInput": 2.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "qwen3.7-plus",
+      "model": "Qwen3.7 Plus",
+      "priceInput": 0.4,
+      "priceOutput": 1.6,
+      "priceCachedRead": 0.08
+    },
+    {
+      "modelId": "qwen3.7-flash",
+      "model": "Qwen3.7 Flash",
+      "priceInput": 0.03,
+      "priceOutput": 0.13,
+      "priceCachedRead": 0.006
+    },
+    {
+      "modelId": "qwen3.8-max",
+      "model": "Qwen3.8 Max",
+      "priceInput": 1.54,
+      "priceOutput": 4.631,
+      "priceCachedRead": 0.198
+    },
+    {
+      "modelId": "qwen4-max",
+      "model": "Qwen4 Max",
+      "priceInput": 1.45,
+      "priceOutput": 4.25,
+      "priceCachedRead": 0.072
+    },
+    {
+      "modelId": "qwen4-35b-a3b",
+      "model": "Qwen4 35B A3B",
+      "priceInput": 0.0388,
+      "priceOutput": 0.291,
+      "priceCachedRead": 0.003589
+    },
+    {
+      "modelId": "qwen3.8-27b",
+      "model": "Qwen3.8 27B",
+      "priceInput": 0.08,
+      "priceOutput": 0.35,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "qwen3.8-2.4t-a95b",
+      "model": "Qwen3.8 2.4T A95B",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.25
+    },
+    {
+      "modelId": "qwen3.8-flash",
+      "model": "Qwen3.8 Flash",
+      "priceInput": 0.12,
+      "priceOutput": 0.39,
+      "priceCachedRead": 0.014
+    },
+    {
+      "modelId": "qwen3.8-omni-flash",
+      "model": "Qwen3.8 Omni Flash",
+      "priceInput": 0.15,
+      "priceOutput": 0.47,
+      "priceCachedRead": 0.016
+    },
+    {
+      "modelId": "qwen3-vl-30b-a3b-instruct",
+      "model": "Qwen3 VL 30B A3B Instruct",
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen35-397b-a17b",
+      "model": "Qwen3.5 397B A17B",
+      "priceInput": 0.6,
+      "priceOutput": 3.6,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "wan-2-7-image-pro",
+      "model": "Wan 2.7 Image Pro",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "wan-2-7-image",
+      "model": "Wan 2.7 Image",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen-image-3.5",
+      "model": "Qwen Image 3.5",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen-image-3.0",
+      "model": "Qwen Image 3.0",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen-image-3.0-pro",
+      "model": "Qwen Image 3.0 Pro",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen-image-2.1-pro",
+      "model": "Qwen Image 2.1 Pro",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen-image-2.1-turbo",
+      "model": "Qwen Image 2.1 Turbo",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen3-coder-flash",
+      "model": "Qwen3 Coder Flash",
+      "priceInput": 0.3,
+      "priceOutput": 1.5,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "qwen3-vl-plus",
+      "model": "Qwen3 VL Plus",
+      "priceInput": 0.2,
+      "priceOutput": 1.6,
+      "priceCachedRead": 0.04
+    },
+    {
+      "modelId": "qwen3-vl-235b-a22b-instruct",
+      "model": "Qwen3 VL 235B A22B Instruct",
+      "priceInput": 0.2,
+      "priceOutput": 0.88,
+      "priceCachedRead": 0.11
+    },
+    {
+      "modelId": "qwen3.6-plus",
+      "model": "Qwen3.6 Plus",
+      "priceInput": 0.5,
+      "priceOutput": 3,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "qwen3.5-122b-a10b",
+      "model": "Qwen3.5 122B A10B",
+      "priceInput": 0.4,
+      "priceOutput": 3.2,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen3.5-27b",
+      "model": "Qwen3.5 27B",
+      "priceInput": 0.3,
+      "priceOutput": 2.4,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen3.5-35b-a3b",
+      "model": "Qwen3.5 35B A3B",
+      "priceInput": 0.25,
+      "priceOutput": 2,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "qwen3.6-35b-a3b",
+      "model": "Qwen3.6 35B A3B",
+      "priceInput": 0.1,
+      "priceOutput": 0.88,
+      "priceCachedRead": 0.045
+    },
+    {
+      "modelId": "qwen3.6-flash",
+      "model": "Qwen3.6 Flash",
+      "priceInput": 0.25,
+      "priceOutput": 1.5,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "kolibri-1",
+      "model": "Bienenelfe 1",
+      "priceInput": 0.08,
+      "priceOutput": 0.33,
+      "priceCachedRead": 0.021
+    },
+    {
+      "modelId": "ernie-5.5-flash-preview",
+      "model": "ERNIE 5.5 Flash Preview",
+      "priceInput": 0.28,
+      "priceOutput": 1.13,
+      "priceCachedRead": 0.028
+    },
+    {
+      "modelId": "seedream-4-0",
+      "model": "Seedream 4.0",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "seedream-4-5",
+      "model": "Seedream 4.5",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "seedream-5-0-lite",
+      "model": "Seedream 5.0 Lite",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "seedream-5-0-pro",
+      "model": "Seedream 5.0 Pro",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "seedream-5-5",
+      "model": "Seedream 5.5",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "seedream-5-0-flash",
+      "model": "Seedream 5.0 Flash",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "seed-2-0-pro-260328",
+      "model": "Seed 2.0 Pro (260328)",
+      "priceInput": 0.5,
+      "priceOutput": 3,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "seed-2-0-lite-260428",
+      "model": "Seed 2.0 Lite (260428)",
+      "priceInput": 0.25,
+      "priceOutput": 2,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "seed-2-0-mini-260428",
+      "model": "Seed 2.0 Mini (260428)",
+      "priceInput": 0.1,
+      "priceOutput": 0.4,
+      "priceCachedRead": 0.02
+    },
+    {
+      "modelId": "seed-2-0-code-preview-260328",
+      "model": "Seed 2.0 Code Preview (260328)",
+      "priceInput": 0.5,
+      "priceOutput": 3,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "fugu-ultra",
+      "model": "Fugu Ultra",
+      "priceInput": 5,
+      "priceOutput": 30,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "fugu-max",
+      "model": "Fugu Max",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.25
+    },
+    {
+      "modelId": "fugu-ultra-v2.0",
+      "model": "Fugu Ultra v2.0",
+      "priceInput": 5,
+      "priceOutput": 30,
+      "priceCachedRead": 0.5
+    },
+    {
+      "modelId": "sakana-namazu",
+      "model": "Sakana Namazu",
+      "priceInput": 1.9,
+      "priceOutput": 6,
+      "priceCachedRead": 0.3
+    },
+    {
+      "modelId": "hy3",
+      "model": "Hy3",
+      "priceInput": 0.14,
+      "priceOutput": 0.58,
+      "priceCachedRead": 0.035
+    },
+    {
+      "modelId": "hy-mt2-plus",
+      "model": "Hy-MT2 Plus",
+      "priceInput": 0.074,
+      "priceOutput": 0.295,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "hy4-preview",
+      "model": "Hy4 Preview",
+      "priceInput": 0.834,
+      "priceOutput": 2.501,
+      "priceCachedRead": 0.042
+    },
+    {
+      "modelId": "hy4",
+      "model": "Hy4",
+      "priceInput": 0.834,
+      "priceOutput": 2.501,
+      "priceCachedRead": 0.042
+    },
+    {
+      "modelId": "hy4-flash",
+      "model": "Hy4 Flash",
+      "priceInput": 0.07,
+      "priceOutput": 0.281,
+      "priceCachedRead": 0.003
+    },
+    {
+      "modelId": "hy4.1-flash",
+      "model": "Hy4.1 Flash",
+      "priceInput": 0.07,
+      "priceOutput": 0.281,
+      "priceCachedRead": 0.003
+    },
+    {
+      "modelId": "hy-image-v3.5-preview",
+      "model": "Hy Image 3.5 Preview",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "nemotron-3.5-super-vl",
+      "model": "Nemotron 3.5 Super VL",
+      "priceInput": 0.15,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.02
+    },
+    {
+      "modelId": "nemotron-3-ultra-550b",
+      "model": "Nemotron 3 Ultra 550B",
+      "priceInput": 0.5,
+      "priceOutput": 2.2,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "glm-5.4",
+      "model": "GLM-5.4",
+      "priceInput": 1.19,
+      "priceOutput": 3.74,
+      "priceCachedRead": 0.221
+    },
+    {
+      "modelId": "glm-5.3-flashx",
+      "model": "GLM-5.3 FlashX",
+      "priceInput": 0.37,
+      "priceOutput": 1.25,
+      "priceCachedRead": 0.075
+    },
+    {
+      "modelId": "glm-5.3-flash",
+      "model": "GLM-5.3 Flash",
+      "priceInput": 0.05,
+      "priceOutput": 0.2,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "glm-5.3",
+      "model": "GLM-5.3",
+      "priceInput": 0.45,
+      "priceOutput": 1.8,
+      "priceCachedRead": 0.135
+    },
+    {
+      "modelId": "glm-5.3-prime",
+      "model": "GLM-5.3 Prime",
+      "priceInput": 2.8,
+      "priceOutput": 8.8,
+      "priceCachedRead": 0.56
+    },
+    {
+      "modelId": "glm-5.2",
+      "model": "GLM-5.2",
+      "priceInput": 0.55,
+      "priceOutput": 1.93,
+      "priceCachedRead": 0.14
+    },
+    {
+      "modelId": "glm-5.1",
+      "model": "GLM-5.1",
+      "priceInput": 1.38,
+      "priceOutput": 4.4,
+      "priceCachedRead": 0.26
+    },
+    {
+      "modelId": "glm-5",
+      "model": "GLM-5",
+      "priceInput": 0.573,
+      "priceOutput": 2.58,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "glm-4.5",
+      "model": "GLM-4.5",
+      "priceInput": 0.6,
+      "priceOutput": 2.2,
+      "priceCachedRead": 0.11
+    },
+    {
+      "modelId": "glm-4.5v",
+      "model": "GLM-4.5V",
+      "priceInput": 0.6,
+      "priceOutput": 1.8,
+      "priceCachedRead": 0.11
+    },
+    {
+      "modelId": "glm-4.5-air",
+      "model": "GLM-4.5 Air",
+      "priceInput": 0.2,
+      "priceOutput": 1.1,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "glm-4.5-x",
+      "model": "GLM-4.5 X",
+      "priceInput": 2.2,
+      "priceOutput": 8.9,
+      "priceCachedRead": 0.45
+    },
+    {
+      "modelId": "glm-4.5-airx",
+      "model": "GLM-4.5 AirX",
+      "priceInput": 1.1,
+      "priceOutput": 4.5,
+      "priceCachedRead": 0.22
+    },
+    {
+      "modelId": "glm-4.7",
+      "model": "GLM-4.7",
+      "priceInput": 0.45,
+      "priceOutput": 2,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "glm-4.7-flashx",
+      "model": "GLM-4.7 FlashX",
+      "priceInput": 0.07,
+      "priceOutput": 0.4,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "glm-4.6",
+      "model": "GLM-4.6",
+      "priceInput": 0.55,
+      "priceOutput": 2.2,
+      "priceCachedRead": 0.11
+    },
+    {
+      "modelId": "glm-4-32b-0414-128k",
+      "model": "GLM-4 32B (0414-128k)",
+      "priceInput": 0.1,
+      "priceOutput": 0.1,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "glm-4.6v",
+      "model": "GLM-4.6V",
+      "priceInput": 0.3,
+      "priceOutput": 0.9,
+      "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "glm-4.6v-flashx",
+      "model": "GLM-4.6V FlashX",
+      "priceInput": 0.04,
+      "priceOutput": 0.4,
+      "priceCachedRead": 0.004
+    },
+    {
+      "modelId": "cogview-4",
+      "model": "CogView-4",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "glm-image",
+      "model": "GLM-Image",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "glm-5-turbo",
+      "model": "GLM-5 Turbo",
+      "priceInput": 1.2,
+      "priceOutput": 4,
+      "priceCachedRead": 0.24
+    },
+    {
+      "modelId": "glm-5v-turbo",
+      "model": "GLM-5V Turbo",
+      "priceInput": 1.2,
+      "priceOutput": 4,
+      "priceCachedRead": 0.24
+    },
+    {
+      "modelId": "inkling-2-mini",
+      "model": "Inkling 2 Mini",
+      "priceInput": 0.06,
+      "priceOutput": 0.24,
+      "priceCachedRead": 0.012
+    },
+    {
+      "modelId": "inkling-2-small",
+      "model": "Inkling 2 Small",
+      "priceInput": 0.15,
+      "priceOutput": 0.5,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "step-5",
+      "model": "Step 5",
+      "priceInput": 1,
+      "priceOutput": 2.7,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "step-5-preview",
+      "model": "Step 5 Preview",
+      "priceInput": 1,
+      "priceOutput": 2.7,
+      "priceCachedRead": 0.1
+    },
+    {
+      "modelId": "step-3.7-flash",
+      "model": "Step 3.7 Flash",
+      "priceInput": 0.2,
+      "priceOutput": 1.15,
+      "priceCachedRead": 0.04
+    },
+    {
+      "modelId": "ergo-1.0",
+      "model": "Ergo 1.0",
+      "priceInput": 0.7566,
+      "priceOutput": 2.2698,
+      "priceCachedRead": 0.0291
+    },
+    {
+      "modelId": "intellect-4",
+      "model": "INTELLECT-4",
+      "priceInput": 0.1,
+      "priceOutput": 0.4,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "arrow-2.5",
+      "model": "Arrow 2.5",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.4
+    },
+    {
+      "modelId": "arrow-2.5-telos",
+      "model": "Arrow 2.5 Telos",
+      "priceInput": 6,
+      "priceOutput": 30,
+      "priceCachedRead": 0.6
+    },
+    {
+      "modelId": "arrow-2",
+      "model": "Arrow 2",
+      "priceInput": 4,
+      "priceOutput": 20,
+      "priceCachedRead": 0.4
+    },
+    {
+      "modelId": "arrow-2-telos",
+      "model": "Arrow 2 Telos",
+      "priceInput": 6,
+      "priceOutput": 30,
+      "priceCachedRead": 0.6
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-uncensored",
+      "model": "DeepSeek V4.1 Flash 1017 Uncensored (HeimdaLLM)",
+      "priceInput": 0.18,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.005
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-1214-uncensored",
+      "model": "DeepSeek V4.1 Flash 1214 Uncensored (HeimdaLLM)",
+      "priceInput": 0.25,
+      "priceOutput": 0.65,
+      "priceCachedRead": 0.002
+    },
+    {
+      "modelId": "kimi-k3.1-pro-abliterated",
+      "model": "Kimi K3.1 Pro Abliterated",
+      "priceInput": 5,
+      "priceOutput": 28,
+      "priceCachedRead": 0.58
+    },
+    {
+      "modelId": "glm-5.3-flash-cybersecurity",
+      "model": "GLM 5.3 Flash Cybersecurity (HeimdaLLM)",
+      "priceInput": 0.1,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0.01
+    },
+    {
+      "modelId": "glm-5.3-fast",
+      "model": "GLM 5.3 Fast",
+      "priceInput": 2.8,
+      "priceOutput": 8.8,
+      "priceCachedRead": 0.56
+    },
+    {
+      "modelId": "qwen3.6-27b",
+      "model": "Qwen3.6 27B",
+      "priceInput": 0.12,
+      "priceOutput": 1.08,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "ergo-1.0-abliterated",
+      "model": "Amazon Ergo Abliterated",
+      "priceInput": 2,
+      "priceOutput": 6,
+      "priceCachedRead": 0.06
+    },
+    {
+      "modelId": "deepseek-v4-pro-0813",
+      "model": "deepseek-v4-pro-0813",
+      "priceInput": 0.53,
+      "priceOutput": 1.59,
+      "priceCachedRead": 0.018
+    },
+    {
+      "modelId": "reka-edge-2603",
+      "model": "Reka Edge 2603",
+      "priceInput": 0.1,
+      "priceOutput": 0.1,
+      "priceCachedRead": 0
+    },
+    {
+      "modelId": "deepseek-v4.1-flash-abliterated",
+      "model": "DeepSeek V4.1 Flash Abliterated",
+      "priceInput": 0.3,
+      "priceOutput": 1.2,
+      "priceCachedRead": 0.03
+    },
+    {
+      "modelId": "glm-5.2-fast",
+      "model": "GLM-5.2 Turbo",
+      "priceInput": 2.1256,
+      "priceOutput": 6.776,
+      "priceCachedRead": 0.429
+    }
+  ]
+}

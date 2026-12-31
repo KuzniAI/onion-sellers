@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
-  "fetchedAt": "2026-12-30T12:52:34.138Z",
+  "fetchedAt": "2026-12-31T13:09:31.880Z",
   "notes": "Auto-generated from the Vercel AI Gateway /v1/models JSON endpoint. Pay-as-you-go; prices are USD per 1M tokens at the base context tier. Batch API variants are skipped, and regional and service-tier rates are not included.",
   "models": [
     {
@@ -1886,7 +1886,7 @@
     {
       "modelId": "scaledown/toolcall",
       "model": "Toolcall",
-      "priceInput": 0,
+      "priceInput": 0.05,
       "priceOutput": 0,
       "priceCachedRead": null,
       "priceCachedWrite": null

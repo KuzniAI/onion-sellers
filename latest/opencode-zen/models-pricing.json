@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/zen/v1/models",
-  "fetchedAt": "2026-12-30T12:52:33.668Z",
+  "fetchedAt": "2026-12-31T13:09:31.113Z",
   "notes": "Auto-generated from the OpenCode Zen /v1/models JSON endpoint. OpenCode Zen is pay-as-you-go; all prices are USD per 1M tokens. Free models have 0 prices and are not scored. Context-threshold variants of the same model (e.g. \"(≤ 272K tokens)\") appear as separate rows, matching the source page.",
   "models": [
     {
@@ -787,20 +787,6 @@
       "priceCachedWrite": null
     },
     {
-      "model": "GLM-5.3 Fast",
-      "priceInput": 2.8,
-      "priceOutput": 8.8,
-      "priceCachedRead": 0.52,
-      "priceCachedWrite": null
-    },
-    {
-      "model": "Kimi K3.1 Pro Fast",
-      "priceInput": 4,
-      "priceOutput": 20,
-      "priceCachedRead": 0.4,
-      "priceCachedWrite": 4
-    },
-    {
       "model": "MiniMax M3.1 Flash",
       "priceInput": 0.15,
       "priceOutput": 0.6,
@@ -836,6 +822,13 @@
       "priceCachedRead": 0.1,
       "priceCachedWrite": 2.5,
       "notes": "batch enabled: 0.5x text"
+    },
+    {
+      "model": "Crux-Alpha Free",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0,
+      "priceCachedWrite": null
     }
   ]
 }

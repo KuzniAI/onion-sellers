@@ -1,0 +1,1414 @@
+{
+  "release": "20261216",
+  "fetchedAt": "2026-12-31T13:09:31.986Z",
+  "sourceUrl": "https://livebench.ai/data/20261216",
+  "license": "LiveBench (https://livebench.ai), CC BY 4.0. Costs split into input and output.",
+  "models": [
+    {
+      "id": "claude-fable-5.2",
+      "listPriceInput": 8,
+      "listPriceOutput": 40,
+      "suites": {
+        "long_agentic": {
+          "score": 82.9,
+          "inputCost": 104.79179111111111,
+          "outputCost": 56.13612,
+          "seconds": 14933.9
+        },
+        "coding": {
+          "score": 79.2,
+          "inputCost": 17.25589727272727,
+          "outputCost": 7.09068,
+          "seconds": 1871
+        },
+        "reasoning": {
+          "score": 88.8,
+          "inputCost": 0.016530277227722795,
+          "outputCost": 0.147524,
+          "seconds": 1647.5
+        },
+        "research": {
+          "score": 94.5,
+          "inputCost": 8.73939090909091,
+          "outputCost": 4.5282,
+          "seconds": 1183.9
+        },
+        "data_analysis": {
+          "score": 81.5,
+          "inputCost": 0.04032522666666666,
+          "outputCost": 0.457976,
+          "seconds": 4627.1
+        }
+      }
+    },
+    {
+      "id": "claude-haiku-5.5",
+      "listPriceInput": 0.1,
+      "listPriceOutput": 0.5,
+      "suites": {
+        "long_agentic": {
+          "score": 47.9,
+          "inputCost": 14.640228611111112,
+          "outputCost": 1.6083325,
+          "seconds": 14449.9
+        },
+        "coding": {
+          "score": 68.8,
+          "inputCost": 2.176455136363636,
+          "outputCost": 0.1110085,
+          "seconds": 994.9
+        },
+        "reasoning": {
+          "score": 82.4,
+          "inputCost": 0.00020661089108910818,
+          "outputCost": 0.0203943,
+          "seconds": 8049.6
+        },
+        "research": {
+          "score": 84.3,
+          "inputCost": 1.9038917727272726,
+          "outputCost": 0.1248355,
+          "seconds": 1179.3
+        },
+        "data_analysis": {
+          "score": 53.1,
+          "inputCost": 0.0005040800000000005,
+          "outputCost": 0.030967900000000003,
+          "seconds": 11074
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5.5",
+      "listPriceInput": 4,
+      "listPriceOutput": 20,
+      "suites": {
+        "long_agentic": {
+          "score": 72.8,
+          "inputCost": 62.430235555555555,
+          "outputCost": 21.48752,
+          "seconds": 10374
+        },
+        "coding": {
+          "score": 79.3,
+          "inputCost": 9.527247272727273,
+          "outputCost": 2.50368,
+          "seconds": 1263.2
+        },
+        "reasoning": {
+          "score": 92.2,
+          "inputCost": 0.006645603960396013,
+          "outputCost": 0.24559,
+          "seconds": null
+        },
+        "research": {
+          "score": 88.9,
+          "inputCost": 6.377429090909091,
+          "outputCost": 2.73448,
+          "seconds": 1422.3
+        },
+        "data_analysis": {
+          "score": 80.3,
+          "inputCost": 0.016087546666666674,
+          "outputCost": 0.798472,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5.6",
+      "listPriceInput": 4,
+      "listPriceOutput": 20,
+      "suites": {
+        "long_agentic": {
+          "score": 80,
+          "inputCost": 43.58782333333333,
+          "outputCost": 14.81536,
+          "seconds": 5945.1
+        },
+        "coding": {
+          "score": 88.5,
+          "inputCost": 16.41819363636364,
+          "outputCost": 4.85722,
+          "seconds": 1972.5
+        },
+        "reasoning": {
+          "score": 92.1,
+          "inputCost": 0.008265297029702967,
+          "outputCost": 0.086916,
+          "seconds": 1574.6
+        },
+        "research": {
+          "score": 93.4,
+          "inputCost": 11.233595454545453,
+          "outputCost": 2.8795,
+          "seconds": 1128.7
+        },
+        "data_analysis": {
+          "score": 84.9,
+          "inputCost": 0.019704639999999995,
+          "outputCost": 0.196266,
+          "seconds": 3345.5
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5.5",
+      "listPriceInput": 2,
+      "listPriceOutput": 10,
+      "suites": {
+        "long_agentic": {
+          "score": 62.5,
+          "inputCost": 42.85126888888889,
+          "outputCost": 27.03682,
+          "seconds": 21582.9
+        },
+        "coding": {
+          "score": 68.7,
+          "inputCost": 7.611685454545453,
+          "outputCost": 1.97606,
+          "seconds": 1529.6
+        },
+        "reasoning": {
+          "score": 91.6,
+          "inputCost": 0.0033230990099009927,
+          "outputCost": 0.20574,
+          "seconds": null
+        },
+        "research": {
+          "score": 88,
+          "inputCost": 6.402795454545455,
+          "outputCost": 2.63725,
+          "seconds": 2010.7
+        },
+        "data_analysis": {
+          "score": 59.5,
+          "inputCost": 0.00807327999999996,
+          "outputCost": 0.522561,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5.6",
+      "listPriceInput": 2,
+      "listPriceOutput": 10,
+      "suites": {
+        "long_agentic": {
+          "score": 75.5,
+          "inputCost": 25.72504666666667,
+          "outputCost": 6.03297,
+          "seconds": 3877
+        },
+        "coding": {
+          "score": 88.1,
+          "inputCost": 6.674084545454544,
+          "outputCost": 1.58742,
+          "seconds": 1057
+        },
+        "reasoning": {
+          "score": 89.2,
+          "inputCost": 0.004131985148514858,
+          "outputCost": 0.07404,
+          "seconds": 2009.2
+        },
+        "research": {
+          "score": 86.3,
+          "inputCost": 7.583352727272727,
+          "outputCost": 1.79292,
+          "seconds": 1133
+        },
+        "data_analysis": {
+          "score": 75.7,
+          "inputCost": 0.010081840000000009,
+          "outputCost": 0.152204,
+          "seconds": 3820.5
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "listPriceInput": 0.3,
+      "listPriceOutput": 1.2,
+      "suites": {
+        "long_agentic": {
+          "score": 38.8,
+          "inputCost": 0.9190941333333333,
+          "outputCost": 0.4988892,
+          "seconds": 2771.2
+        },
+        "coding": {
+          "score": 64.1,
+          "inputCost": 0.2753400727272728,
+          "outputCost": 0.1107372,
+          "seconds": 928.7
+        },
+        "reasoning": {
+          "score": 89.1,
+          "inputCost": 0.0003299005940593999,
+          "outputCost": 0.023891040000000002,
+          "seconds": null
+        },
+        "research": {
+          "score": 78.6,
+          "inputCost": 0.24087599999999998,
+          "outputCost": 0.162474,
+          "seconds": 746.5
+        },
+        "data_analysis": {
+          "score": 79.5,
+          "inputCost": 0.0011154999999999984,
+          "outputCost": 0.03204456,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "listPriceInput": 0.3,
+      "listPriceOutput": 1.2,
+      "suites": {
+        "long_agentic": {
+          "score": 45.8,
+          "inputCost": 0.48418288888888894,
+          "outputCost": 0.385506,
+          "seconds": 1459
+        },
+        "coding": {
+          "score": 67.3,
+          "inputCost": 0.20881658181818186,
+          "outputCost": 0.0852516,
+          "seconds": 382.4
+        },
+        "reasoning": {
+          "score": 91.1,
+          "inputCost": 0.0003262120792079208,
+          "outputCost": 0.01751508,
+          "seconds": 3513.8
+        },
+        "research": {
+          "score": 82.4,
+          "inputCost": 0.20535323636363637,
+          "outputCost": 0.12401039999999999,
+          "seconds": 472.2
+        },
+        "data_analysis": {
+          "score": 79.4,
+          "inputCost": 0.0011155466666666683,
+          "outputCost": 0.02633472,
+          "seconds": 3571.9
+        }
+      }
+    },
+    {
+      "id": "ergo-1.0",
+      "listPriceInput": 1,
+      "listPriceOutput": 3,
+      "suites": {
+        "long_agentic": {
+          "score": 43.9,
+          "inputCost": 5.193120777777779,
+          "outputCost": 1.173657,
+          "seconds": 1999.6
+        },
+        "coding": {
+          "score": 65.6,
+          "inputCost": 1.5202490909090907,
+          "outputCost": 0.30516,
+          "seconds": 921.1
+        },
+        "reasoning": {
+          "score": 87.7,
+          "inputCost": 0.0014241148514851504,
+          "outputCost": 0.045902399999999996,
+          "seconds": 2142.2
+        },
+        "research": {
+          "score": 81.7,
+          "inputCost": 0.7997725454545455,
+          "outputCost": 0.190332,
+          "seconds": 369.2
+        },
+        "data_analysis": {
+          "score": 79.1,
+          "inputCost": 0.006896059999999982,
+          "outputCost": 0.08967720000000001,
+          "seconds": 3592
+        }
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "listPriceInput": 4,
+      "listPriceOutput": 20,
+      "suites": {
+        "long_agentic": {
+          "score": 71.8,
+          "inputCost": 11.908982222222225,
+          "outputCost": 6.20074,
+          "seconds": 4101.2
+        },
+        "coding": {
+          "score": 83.3,
+          "inputCost": 14.770859090909092,
+          "outputCost": 2.4029,
+          "seconds": 3048.4
+        },
+        "reasoning": {
+          "score": 90.6,
+          "inputCost": 0.03376164356435646,
+          "outputCost": 0.43282,
+          "seconds": 12353.7
+        },
+        "research": {
+          "score": 92.5,
+          "inputCost": 7.670174545454545,
+          "outputCost": 2.33658,
+          "seconds": 2557.9
+        },
+        "data_analysis": {
+          "score": 86.5,
+          "inputCost": 0.2905757866666665,
+          "outputCost": 1.120678,
+          "seconds": 28126.4
+        }
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "listPriceInput": 1.5,
+      "listPriceOutput": 7.5,
+      "suites": {
+        "long_agentic": {
+          "score": 61.8,
+          "inputCost": 4.84982,
+          "outputCost": 2.30253,
+          "seconds": 1784.5
+        },
+        "coding": {
+          "score": 68.6,
+          "inputCost": 10.051957954545454,
+          "outputCost": 1.2228375,
+          "seconds": 1270
+        },
+        "reasoning": {
+          "score": 88.6,
+          "inputCost": 0.007736757425742563,
+          "outputCost": 0.190062,
+          "seconds": 5849.8
+        },
+        "research": {
+          "score": 86.8,
+          "inputCost": 4.0823054545454545,
+          "outputCost": 0.90669,
+          "seconds": 917.5
+        },
+        "data_analysis": {
+          "score": 83.2,
+          "inputCost": 0.07498249999999995,
+          "outputCost": 0.516942,
+          "seconds": 12664.7
+        }
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "listPriceInput": 3,
+      "listPriceOutput": 15,
+      "suites": {
+        "long_agentic": {
+          "score": 82.6,
+          "inputCost": 8.441909444444445,
+          "outputCost": 4.678635,
+          "seconds": 2995.3
+        },
+        "coding": {
+          "score": 79,
+          "inputCost": 8.016222727272728,
+          "outputCost": 2.24265,
+          "seconds": 1698.3
+        },
+        "reasoning": {
+          "score": 89.6,
+          "inputCost": 0.010858381188118826,
+          "outputCost": 0.327009,
+          "seconds": 13386.6
+        },
+        "research": {
+          "score": 94.5,
+          "inputCost": 5.253172272727273,
+          "outputCost": 1.642305,
+          "seconds": 1345.1
+        },
+        "data_analysis": {
+          "score": 85.3,
+          "inputCost": 0.13614880000000007,
+          "outputCost": 0.9421185,
+          "seconds": 21338.4
+        }
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "listPriceInput": 1.5,
+      "listPriceOutput": 7.5,
+      "suites": {
+        "long_agentic": {
+          "score": 72,
+          "inputCost": 3.3182730555555557,
+          "outputCost": 1.8701325,
+          "seconds": 1021.7
+        },
+        "coding": {
+          "score": 73.8,
+          "inputCost": 1.7538861363636362,
+          "outputCost": 0.6431775,
+          "seconds": 401.3
+        },
+        "reasoning": {
+          "score": 90.2,
+          "inputCost": 0.007762923267326749,
+          "outputCost": 0.18502425,
+          "seconds": 4559.9
+        },
+        "research": {
+          "score": 91.4,
+          "inputCost": 1.9275872727272727,
+          "outputCost": 0.60249,
+          "seconds": 401.7
+        },
+        "data_analysis": {
+          "score": 81.9,
+          "inputCost": 0.0651383233333333,
+          "outputCost": 0.44371875,
+          "seconds": 8057.2
+        }
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "listPriceInput": 0.15,
+      "listPriceOutput": 0.5,
+      "suites": {
+        "long_agentic": {
+          "score": 20.7,
+          "inputCost": 1.373008888888889,
+          "outputCost": 0.11828,
+          "seconds": 1991.1
+        },
+        "coding": {
+          "score": 63.4,
+          "inputCost": 0.29946231818181823,
+          "outputCost": 0.0149195,
+          "seconds": 601
+        },
+        "reasoning": {
+          "score": 77.6,
+          "inputCost": 0.00016740396039604047,
+          "outputCost": 0.0136142,
+          "seconds": null
+        },
+        "research": {
+          "score": 73.9,
+          "inputCost": 0.19531536363636365,
+          "outputCost": 0.035021,
+          "seconds": 793.3
+        },
+        "data_analysis": {
+          "score": 76.4,
+          "inputCost": 0.0005962133333333314,
+          "outputCost": 0.0236794,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "listPriceInput": 1.4,
+      "listPriceOutput": 4.4,
+      "suites": {
+        "long_agentic": {
+          "score": 41.3,
+          "inputCost": 14.07186488888889,
+          "outputCost": 1.290124,
+          "seconds": 2872.9
+        },
+        "coding": {
+          "score": 60.4,
+          "inputCost": 3.6441791636363634,
+          "outputCost": 0.24645720000000002,
+          "seconds": 1030.2
+        },
+        "reasoning": {
+          "score": 85.2,
+          "inputCost": 0.0015695471287128643,
+          "outputCost": 0.07230124,
+          "seconds": 8839.6
+        },
+        "research": {
+          "score": 86,
+          "inputCost": 2.9726654545454547,
+          "outputCost": 0.44088000000000005,
+          "seconds": 1012.3
+        },
+        "data_analysis": {
+          "score": 72.2,
+          "inputCost": 0.0055583200000000055,
+          "outputCost": 0.077539,
+          "seconds": 7244.9
+        }
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "listPriceInput": 0.1,
+      "listPriceOutput": 0.5,
+      "suites": {
+        "long_agentic": {
+          "score": 24.7,
+          "inputCost": 0.5398198888888889,
+          "outputCost": 0.127119,
+          "seconds": 2569.9
+        },
+        "coding": {
+          "score": 58.1,
+          "inputCost": 0.1066624090909091,
+          "outputCost": 0.0352285,
+          "seconds": 692.4
+        },
+        "reasoning": {
+          "score": 81.8,
+          "inputCost": 0.00009067524752475603,
+          "outputCost": 0.021314299999999998,
+          "seconds": null
+        },
+        "research": {
+          "score": 48.5,
+          "inputCost": 0.3050094090909091,
+          "outputCost": 0.1210815,
+          "seconds": 2474.6
+        },
+        "data_analysis": {
+          "score": 73.4,
+          "inputCost": 0.00036919333333333346,
+          "outputCost": 0.0162363,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "listPriceInput": 1,
+      "listPriceOutput": 5,
+      "suites": {
+        "long_agentic": {
+          "score": 55.3,
+          "inputCost": 4.765499444444444,
+          "outputCost": 1.380445,
+          "seconds": 3769.1
+        },
+        "coding": {
+          "score": 77.7,
+          "inputCost": 1.3327895454545455,
+          "outputCost": 0.349965,
+          "seconds": 1239
+        },
+        "reasoning": {
+          "score": 88.7,
+          "inputCost": 0.001285396039603967,
+          "outputCost": 0.039011,
+          "seconds": 4399.6
+        },
+        "research": {
+          "score": 79.1,
+          "inputCost": 1.264928181818182,
+          "outputCost": 0.19709,
+          "seconds": 638.8
+        },
+        "data_analysis": {
+          "score": 82.3,
+          "inputCost": 0.004589220000000012,
+          "outputCost": 0.0582575,
+          "seconds": 6468.6
+        }
+      }
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "listPriceInput": 2,
+      "listPriceOutput": 10,
+      "suites": {
+        "long_agentic": {
+          "score": 63.6,
+          "inputCost": 2.862697777777778,
+          "outputCost": 1.21143,
+          "seconds": 1625.3
+        },
+        "coding": {
+          "score": 77.8,
+          "inputCost": 1.4263163636363636,
+          "outputCost": 0.52342,
+          "seconds": 804.9
+        },
+        "reasoning": {
+          "score": 90.6,
+          "inputCost": 0.00257109900990099,
+          "outputCost": 0.028631,
+          "seconds": 1642.7
+        },
+        "research": {
+          "score": 90.1,
+          "inputCost": 1.7269527272727276,
+          "outputCost": 0.34807,
+          "seconds": 523.5
+        },
+        "data_analysis": {
+          "score": 81.1,
+          "inputCost": 0.009178773333333334,
+          "outputCost": 0.08928,
+          "seconds": 4964.7
+        }
+      }
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "listPriceInput": 8,
+      "listPriceOutput": 40,
+      "suites": {
+        "long_agentic": {
+          "score": 74.4,
+          "inputCost": 16.15025888888889,
+          "outputCost": 7.43428,
+          "seconds": 3212.3
+        },
+        "coding": {
+          "score": 88.6,
+          "inputCost": 8.890131818181818,
+          "outputCost": 7.3588,
+          "seconds": 3150.9
+        },
+        "reasoning": {
+          "score": 90.1,
+          "inputCost": 0.010283965346534654,
+          "outputCost": 0.084868,
+          "seconds": 1507.5
+        },
+        "research": {
+          "score": 86.8,
+          "inputCost": 8.705926363636364,
+          "outputCost": 2.73896,
+          "seconds": 1299.6
+        },
+        "data_analysis": {
+          "score": 82.9,
+          "inputCost": 0.036623946666666685,
+          "outputCost": 0.300416,
+          "seconds": 4941.7
+        }
+      }
+    },
+    {
+      "id": "grok-4.7",
+      "listPriceInput": 2,
+      "listPriceOutput": 6,
+      "suites": {
+        "long_agentic": {
+          "score": 45.3,
+          "inputCost": 32.64546555555555,
+          "outputCost": 1.56159,
+          "seconds": 3955.9
+        },
+        "coding": {
+          "score": 50.3,
+          "inputCost": 12.155200363636363,
+          "outputCost": 0.612486,
+          "seconds": 1586.6
+        },
+        "reasoning": {
+          "score": 82.7,
+          "inputCost": 0.00245687920792087,
+          "outputCost": 0.38261519999999993,
+          "seconds": null
+        },
+        "research": {
+          "score": 89.5,
+          "inputCost": 5.846756363636364,
+          "outputCost": 0.51318,
+          "seconds": 1363.3
+        },
+        "data_analysis": {
+          "score": 76.9,
+          "inputCost": 0.007102333333333433,
+          "outputCost": 0.48086339999999994,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "inkling-2-mini",
+      "listPriceInput": 0.15,
+      "listPriceOutput": 0.5,
+      "suites": {
+        "long_agentic": {
+          "score": 18.9,
+          "inputCost": 0.7321417222222222,
+          "outputCost": 0.1120805,
+          "seconds": 1951.7
+        },
+        "coding": {
+          "score": 46.4,
+          "inputCost": 0.3248657727272727,
+          "outputCost": 0.0390615,
+          "seconds": 1004.9
+        },
+        "reasoning": {
+          "score": 78.9,
+          "inputCost": 0.00016992970297029578,
+          "outputCost": 0.0157021,
+          "seconds": 15964.6
+        },
+        "research": {
+          "score": 71.8,
+          "inputCost": 0.14445890909090908,
+          "outputCost": 0.036882,
+          "seconds": 663.7
+        },
+        "data_analysis": {
+          "score": 71.6,
+          "inputCost": 0.0005572766666666652,
+          "outputCost": 0.02083975,
+          "seconds": 14402
+        }
+      }
+    },
+    {
+      "id": "inkling-2-small",
+      "listPriceInput": 0.3,
+      "listPriceOutput": 1,
+      "suites": {
+        "long_agentic": {
+          "score": 28.8,
+          "inputCost": 1.9181153333333332,
+          "outputCost": 0.269718,
+          "seconds": 2687.2
+        },
+        "coding": {
+          "score": 69.8,
+          "inputCost": 0.7454254545454545,
+          "outputCost": 0.08912,
+          "seconds": 896.7
+        },
+        "reasoning": {
+          "score": 87.1,
+          "inputCost": 0.00034001980198019796,
+          "outputCost": 0.0244525,
+          "seconds": 12565
+        },
+        "research": {
+          "score": 88.5,
+          "inputCost": 0.3281312727272727,
+          "outputCost": 0.077396,
+          "seconds": 774.9
+        },
+        "data_analysis": {
+          "score": 78.2,
+          "inputCost": 0.0011142466666666587,
+          "outputCost": 0.0419544,
+          "seconds": 17972
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "listPriceInput": 2,
+      "listPriceOutput": 10,
+      "suites": {
+        "long_agentic": {
+          "score": 38.7,
+          "inputCost": 4.880606666666667,
+          "outputCost": 1.21331,
+          "seconds": 4483.3
+        },
+        "coding": {
+          "score": 51,
+          "inputCost": 1.4226290909090908,
+          "outputCost": 0.25298,
+          "seconds": 854.8
+        },
+        "reasoning": {
+          "score": 91.1,
+          "inputCost": 0.0020362970297029825,
+          "outputCost": 0.154046,
+          "seconds": 10678.5
+        },
+        "research": {
+          "score": 82.1,
+          "inputCost": 2.84675,
+          "outputCost": 0.55325,
+          "seconds": 1205.2
+        },
+        "data_analysis": {
+          "score": 79.1,
+          "inputCost": 0.00627328000000002,
+          "outputCost": 0.210806,
+          "seconds": 13013.2
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "listPriceInput": 0.3,
+      "listPriceOutput": 1.2,
+      "suites": {
+        "long_agentic": {
+          "score": 38.7,
+          "inputCost": 1.1112937777777778,
+          "outputCost": 0.454434,
+          "seconds": 2634
+        },
+        "coding": {
+          "score": 71.8,
+          "inputCost": 0.36259265454545453,
+          "outputCost": 0.11180280000000001,
+          "seconds": 698.7
+        },
+        "reasoning": {
+          "score": 90.1,
+          "inputCost": 0.00035419267326732527,
+          "outputCost": 0.01541904,
+          "seconds": 4577.1
+        },
+        "research": {
+          "score": 92.6,
+          "inputCost": 0.7522634181818182,
+          "outputCost": 0.2271684,
+          "seconds": 1355.3
+        },
+        "data_analysis": {
+          "score": 80.2,
+          "inputCost": 0.001094013333333331,
+          "outputCost": 0.03343704,
+          "seconds": 7660.4
+        }
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "listPriceInput": 0.435,
+      "listPriceOutput": 0.87,
+      "suites": {
+        "long_agentic": {
+          "score": 36.4,
+          "inputCost": 0.6048035322222223,
+          "outputCost": 0.28186869,
+          "seconds": 4839.4
+        },
+        "coding": {
+          "score": 42,
+          "inputCost": 0.25789145090909094,
+          "outputCost": 0.09271764,
+          "seconds": 2800.2
+        },
+        "reasoning": {
+          "score": 79.6,
+          "inputCost": 0.00047618355445544144,
+          "outputCost": 0.023255361000000002,
+          "seconds": null
+        },
+        "research": {
+          "score": 84.8,
+          "inputCost": 0.11110321636363635,
+          "outputCost": 0.06261042,
+          "seconds": 1708.8
+        },
+        "data_analysis": {
+          "score": 72.3,
+          "inputCost": 0.0023266663333333312,
+          "outputCost": 0.036237327,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "listPriceInput": 0.15,
+      "listPriceOutput": 0.6,
+      "suites": {
+        "long_agentic": {
+          "score": 25.7,
+          "inputCost": 1.0542931333333334,
+          "outputCost": 0.24439019999999997,
+          "seconds": 2022.4
+        },
+        "coding": {
+          "score": 53.7,
+          "inputCost": 0.3003648545454546,
+          "outputCost": 0.0516306,
+          "seconds": 916.6
+        },
+        "reasoning": {
+          "score": 82.9,
+          "inputCost": 0.00016777108910891007,
+          "outputCost": 0.01090512,
+          "seconds": 8899.2
+        },
+        "research": {
+          "score": 76.7,
+          "inputCost": 0.21816185454545456,
+          "outputCost": 0.07188359999999999,
+          "seconds": 985.1
+        },
+        "data_analysis": {
+          "score": 71.4,
+          "inputCost": 0.000554660000000002,
+          "outputCost": 0.011779199999999998,
+          "seconds": 8060.9
+        }
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "listPriceInput": 0.8,
+      "listPriceOutput": 3.1,
+      "suites": {
+        "long_agentic": {
+          "score": 50.9,
+          "inputCost": 3.0678177333333334,
+          "outputCost": 1.1342156,
+          "seconds": 2894.8
+        },
+        "coding": {
+          "score": 60.2,
+          "inputCost": 0.8479253272727272,
+          "outputCost": 0.2165474,
+          "seconds": 730
+        },
+        "reasoning": {
+          "score": 85.8,
+          "inputCost": 0.0007432014851485175,
+          "outputCost": 0.04689215,
+          "seconds": 7913.2
+        },
+        "research": {
+          "score": 86.8,
+          "inputCost": 0.777305,
+          "outputCost": 0.271095,
+          "seconds": 739.5
+        },
+        "data_analysis": {
+          "score": 78.8,
+          "inputCost": 0.0023601933333333297,
+          "outputCost": 0.07435660000000001,
+          "seconds": 9136.9
+        }
+      }
+    },
+    {
+      "id": "mistral-5-flash",
+      "listPriceInput": 0.21,
+      "listPriceOutput": 0.6,
+      "suites": {
+        "long_agentic": {
+          "score": 46.3,
+          "inputCost": 1.2057006666666665,
+          "outputCost": 0.134166,
+          "seconds": 1320.3
+        },
+        "coding": {
+          "score": 66.3,
+          "inputCost": 0.3992180727272727,
+          "outputCost": 0.0331092,
+          "seconds": 411.2
+        },
+        "reasoning": {
+          "score": 91.6,
+          "inputCost": 0.00024018811881188103,
+          "outputCost": 0.011478,
+          "seconds": 4508.9
+        },
+        "research": {
+          "score": 76.5,
+          "inputCost": 0.5072716363636364,
+          "outputCost": 0.049992,
+          "seconds": 498.7
+        },
+        "data_analysis": {
+          "score": 81.6,
+          "inputCost": 0.0007779599999999977,
+          "outputCost": 0.01790394,
+          "seconds": 6114.7
+        }
+      }
+    },
+    {
+      "id": "mistral-5-nano",
+      "listPriceInput": 0.105,
+      "listPriceOutput": 0.3,
+      "suites": {
+        "long_agentic": {
+          "score": 39.5,
+          "inputCost": 0.7178837555555556,
+          "outputCost": 0.0793218,
+          "seconds": 1095.2
+        },
+        "coding": {
+          "score": 61.5,
+          "inputCost": 0.22745497272727275,
+          "outputCost": 0.0189723,
+          "seconds": 322.2
+        },
+        "reasoning": {
+          "score": 90.1,
+          "inputCost": 0.00012032247524752532,
+          "outputCost": 0.007241429999999999,
+          "seconds": 3508.2
+        },
+        "research": {
+          "score": 68.4,
+          "inputCost": 0.33325086363636364,
+          "outputCost": 0.0299355,
+          "seconds": 422.1
+        },
+        "data_analysis": {
+          "score": 78.6,
+          "inputCost": 0.00038897999999999884,
+          "outputCost": 0.011253,
+          "seconds": 5024.9
+        }
+      }
+    },
+    {
+      "id": "mistral-large-4-0",
+      "listPriceInput": 0.7,
+      "listPriceOutput": 2.1,
+      "suites": {
+        "long_agentic": {
+          "score": 24.7,
+          "inputCost": 3.423167811111111,
+          "outputCost": 0.43674330000000006,
+          "seconds": 2400.7
+        },
+        "coding": {
+          "score": 56,
+          "inputCost": 0.686255418181818,
+          "outputCost": 0.08102640000000001,
+          "seconds": 737.5
+        },
+        "reasoning": {
+          "score": 85.2,
+          "inputCost": 0.0008018104950494945,
+          "outputCost": 0.05341014000000001,
+          "seconds": 9075.6
+        },
+        "research": {
+          "score": 80.3,
+          "inputCost": 0.6811713454545454,
+          "outputCost": 0.1973832,
+          "seconds": 718
+        },
+        "data_analysis": {
+          "score": 76.6,
+          "inputCost": 0.0025950333333333367,
+          "outputCost": 0.06067068,
+          "seconds": 9196.9
+        }
+      }
+    },
+    {
+      "id": "muse-ember-1.1",
+      "listPriceInput": 0.07,
+      "listPriceOutput": 0.35,
+      "suites": {
+        "long_agentic": {
+          "score": 40.1,
+          "inputCost": 0.1366970777777778,
+          "outputCost": 0.08183069999999999,
+          "seconds": 885
+        },
+        "coding": {
+          "score": 56.8,
+          "inputCost": 0.04757292727272727,
+          "outputCost": 0.0162498,
+          "seconds": 299.8
+        },
+        "reasoning": {
+          "score": 90.6,
+          "inputCost": 0.00007773133663366467,
+          "outputCost": 0.006638134999999999,
+          "seconds": 2371.7
+        },
+        "research": {
+          "score": 90.9,
+          "inputCost": 0.035171886363636364,
+          "outputCost": 0.014841749999999999,
+          "seconds": 185.8
+        },
+        "data_analysis": {
+          "score": 80,
+          "inputCost": 0.00025658333333333436,
+          "outputCost": 0.009307969999999999,
+          "seconds": 2796.3
+        }
+      }
+    },
+    {
+      "id": "muse-glimmer-1.5",
+      "listPriceInput": 0.3,
+      "listPriceOutput": 1.2,
+      "suites": {
+        "long_agentic": {
+          "score": 37,
+          "inputCost": 1.40437,
+          "outputCost": 0.14223,
+          "seconds": 960.1
+        },
+        "coding": {
+          "score": 55.6,
+          "inputCost": 0.5284304,
+          "outputCost": 0.0329196,
+          "seconds": 552.8
+        },
+        "reasoning": {
+          "score": 86.9,
+          "inputCost": 0.00036261821782178523,
+          "outputCost": 0.014908559999999998,
+          "seconds": 7151.9
+        },
+        "research": {
+          "score": 81.3,
+          "inputCost": 0.5440914545454545,
+          "outputCost": 0.039054,
+          "seconds": 574
+        },
+        "data_analysis": {
+          "score": 77.2,
+          "inputCost": 0.0011124866666666622,
+          "outputCost": 0.018882720000000002,
+          "seconds": 7445.9
+        }
+      }
+    },
+    {
+      "id": "muse-spark-1.3",
+      "listPriceInput": 1.25,
+      "listPriceOutput": 4.25,
+      "suites": {
+        "long_agentic": {
+          "score": 47.9,
+          "inputCost": 10.128827305555555,
+          "outputCost": 1.13172825,
+          "seconds": 2219
+        },
+        "coding": {
+          "score": 64,
+          "inputCost": 4.316329954545455,
+          "outputCost": 0.1482655,
+          "seconds": 637.9
+        },
+        "reasoning": {
+          "score": 89.7,
+          "inputCost": 0.001335799999999998,
+          "outputCost": 0.1343867,
+          "seconds": null
+        },
+        "research": {
+          "score": 82.5,
+          "inputCost": 2.9192075909090907,
+          "outputCost": 0.2045015,
+          "seconds": 502.5
+        },
+        "data_analysis": {
+          "score": 79.6,
+          "inputCost": 0.004548973333333345,
+          "outputCost": 0.1648796,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "muse-wonder-1.0",
+      "listPriceInput": 4,
+      "listPriceOutput": 20,
+      "suites": {
+        "long_agentic": {
+          "score": 46.2,
+          "inputCost": 12.800746666666667,
+          "outputCost": 3.63592,
+          "seconds": 1815.9
+        },
+        "coding": {
+          "score": 56.9,
+          "inputCost": 6.284072727272727,
+          "outputCost": 0.7439,
+          "seconds": 548.7
+        },
+        "reasoning": {
+          "score": 90.6,
+          "inputCost": 0.004308896039603993,
+          "outputCost": 0.294054,
+          "seconds": null
+        },
+        "research": {
+          "score": 93,
+          "inputCost": 3.5655390909090907,
+          "outputCost": 0.62532,
+          "seconds": 338.3
+        },
+        "data_analysis": {
+          "score": 81.6,
+          "inputCost": 0.014408500000000046,
+          "outputCost": 0.351328,
+          "seconds": null
+        }
+      }
+    },
+    {
+      "id": "nemotron-super-vl-3.5-nvfp4",
+      "listPriceInput": 0.15,
+      "listPriceOutput": 0.5,
+      "suites": {
+        "long_agentic": {
+          "score": 11,
+          "inputCost": 0.8472644444444445,
+          "outputCost": 0.09683,
+          "seconds": 1029.4
+        },
+        "coding": {
+          "score": 16.7,
+          "inputCost": 0.17027577272727273,
+          "outputCost": 0.0302015,
+          "seconds": 867.7
+        },
+        "reasoning": {
+          "score": 71.7,
+          "inputCost": 0.00017176386138613962,
+          "outputCost": 0.01186835,
+          "seconds": 15278.4
+        },
+        "research": {
+          "score": 67.4,
+          "inputCost": 0.10496063636363637,
+          "outputCost": 0.029553,
+          "seconds": 337.3
+        },
+        "data_analysis": {
+          "score": 65.7,
+          "inputCost": 0.0008274266666666655,
+          "outputCost": 0.0160151,
+          "seconds": 13286.5
+        }
+      }
+    },
+    {
+      "id": "nemotron-super-vl-3.5",
+      "listPriceInput": 0.225,
+      "listPriceOutput": 0.575,
+      "suites": {
+        "long_agentic": {
+          "score": 12,
+          "inputCost": 1.5480329277777778,
+          "outputCost": 0.10584484999999999,
+          "seconds": 950.1
+        },
+        "coding": {
+          "score": 33.7,
+          "inputCost": 0.40744856363636356,
+          "outputCost": 0.0319378,
+          "seconds": 772.5
+        },
+        "reasoning": {
+          "score": 74.6,
+          "inputCost": 0.0002616288861386172,
+          "outputCost": 0.0206247325,
+          "seconds": 30032
+        },
+        "research": {
+          "score": 67.1,
+          "inputCost": 0.359608175,
+          "outputCost": 0.035391824999999995,
+          "seconds": 1079.7
+        },
+        "data_analysis": {
+          "score": 64.6,
+          "inputCost": 0.0012411741666666712,
+          "outputCost": 0.020752152499999996,
+          "seconds": 22625.9
+        }
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "listPriceInput": 0.057,
+      "listPriceOutput": 0.339,
+      "suites": {
+        "long_agentic": {
+          "score": 24.7,
+          "inputCost": 0.22247968422222225,
+          "outputCost": 0.108392538,
+          "seconds": 2482.9
+        },
+        "coding": {
+          "score": 53.1,
+          "inputCost": 0.04773829763636364,
+          "outputCost": 0.018948066000000003,
+          "seconds": 701.4
+        },
+        "reasoning": {
+          "score": 75.8,
+          "inputCost": 0.00005856429108910908,
+          "outputCost": 0.0050678466,
+          "seconds": 4470.1
+        },
+        "research": {
+          "score": 77.5,
+          "inputCost": 0.046891347090909086,
+          "outputCost": 0.03869956200000001,
+          "seconds": 706.5
+        },
+        "data_analysis": {
+          "score": 74.2,
+          "inputCost": 0.0002585337333333316,
+          "outputCost": 0.009822999600000002,
+          "seconds": 7853.7
+        }
+      }
+    },
+    {
+      "id": "qwen4-max",
+      "listPriceInput": 1.413,
+      "listPriceOutput": 4.24,
+      "suites": {
+        "long_agentic": {
+          "score": 46.6,
+          "inputCost": 4.407594924444444,
+          "outputCost": 1.2208995200000001,
+          "seconds": 5464.7
+        },
+        "coding": {
+          "score": 47.1,
+          "inputCost": 1.0338402327272727,
+          "outputCost": 0.21293704000000002,
+          "seconds": 1106.4
+        },
+        "reasoning": {
+          "score": 92.2,
+          "inputCost": 0.0016723596435643528,
+          "outputCost": 0.027930576000000002,
+          "seconds": 5799.5
+        },
+        "research": {
+          "score": 84.7,
+          "inputCost": 1.056688261818182,
+          "outputCost": 0.43632992000000004,
+          "seconds": 1895.4
+        },
+        "data_analysis": {
+          "score": 83.4,
+          "inputCost": 0.007628791999999995,
+          "outputCost": 0.136308368,
+          "seconds": 23914.3
+        }
+      }
+    }
+  ]
+}

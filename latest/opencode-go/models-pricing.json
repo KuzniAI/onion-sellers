@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://opencode.ai/inference/go/v1/models",
-  "fetchedAt": "2026-12-30T12:52:33.496Z",
+  "fetchedAt": "2026-12-31T13:09:31.082Z",
   "notes": "Auto-generated from the OpenCode Go /v1/models JSON endpoint. OpenCode Go is a flat $10/mo subscription; monthlyLimitUsd is each model's per-month usage cap under that subscription, not a separate charge. Reference a model in config as \"opencode-go/<modelId>\". Peak/off-peak and context-threshold variants of the same model share one modelId and appear as separate rows, matching the source page. Prices are USD per 1M tokens.",
   "models": [
     {
@@ -103,7 +103,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "Grok 4.7 (> 200K tokens)",
@@ -120,7 +120,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "GLM-5.3-Flash",
@@ -188,7 +188,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Cache write by TTL: 30m $0.125, 12h $0.25 (priceCachedWrite is the shortest TTL); Additional go fields: featured=true"
+      "notes": "Cache write by TTL: 30m $0.125, 12h $0.25 (priceCachedWrite is the shortest TTL); Additional go fields: unavailable_in_region=false, featured=true"
     },
     {
       "model": "GPT-6 Luna (> 272K tokens)",
@@ -205,7 +205,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Cache write by TTL: 30m $0.25, 12h $0.5 (priceCachedWrite is the shortest TTL); Additional go fields: featured=true"
+      "notes": "Cache write by TTL: 30m $0.25, 12h $0.5 (priceCachedWrite is the shortest TTL); Additional go fields: unavailable_in_region=false, featured=true"
     },
     {
       "model": "Claude Haiku 5.5 (≤ 100K tokens)",
@@ -469,9 +469,9 @@
       "priceOutput": 2.501,
       "priceCachedRead": 0.042,
       "priceCachedWrite": null,
-      "monthlyLimitUsd": 60,
-      "monthlyLimitGoPlusUsd": 240,
-      "monthlyLimitGoTeamsUsd": 65,
+      "monthlyLimitUsd": 15,
+      "monthlyLimitGoPlusUsd": 60,
+      "monthlyLimitGoTeamsUsd": 20,
       "training": false,
       "zdr": true,
       "limitedRegions": false,
@@ -545,7 +545,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/systemone/v1",
       "aiSdkPackage": "@ai-sdk/typesafe-ai",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "Gemini Decision 1",
@@ -579,7 +579,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/systemone/v1",
       "aiSdkPackage": "@ai-sdk/typesafe-ai",
-      "notes": "Cache write by TTL: 30m $0.125, 12h $0.25 (priceCachedWrite is the shortest TTL); Additional go fields: featured=false"
+      "notes": "Cache write by TTL: 30m $0.125, 12h $0.25 (priceCachedWrite is the shortest TTL); Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "GPT-6 Luna Decision (> 272K tokens)",
@@ -596,7 +596,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/systemone/v1",
       "aiSdkPackage": "@ai-sdk/typesafe-ai",
-      "notes": "Cache write by TTL: 30m $0.25, 12h $0.5 (priceCachedWrite is the shortest TTL); Additional go fields: featured=false"
+      "notes": "Cache write by TTL: 30m $0.25, 12h $0.5 (priceCachedWrite is the shortest TTL); Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "text-embedding-3-small",
@@ -613,7 +613,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/embeddings",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "Qwen3 Embedding 8B",
@@ -681,7 +681,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "GLM-5.4",
@@ -732,7 +732,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "DeepSeek V4.1 Flash 1214 Fast (Off-peak)",
@@ -786,7 +786,7 @@
       "notes": "Additional go fields: featured=false"
     },
     {
-      "model": "Jev 1.16",
+      "model": "Jev 1.16 (Off-peak)",
       "modelId": "jev-1.16",
       "priceInput": 0.021,
       "priceOutput": 0,
@@ -800,41 +800,24 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/systemone/v1",
       "aiSdkPackage": "@ai-sdk/typesafe-ai",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Off-peak; peak is 2x from 2027-01-01; Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
-      "model": "GLM-5.3 Fast",
-      "modelId": "glm-5.3-fast",
-      "priceInput": 2.8,
-      "priceOutput": 8.8,
-      "priceCachedRead": 0.52,
+      "model": "Jev 1.16 (Peak)",
+      "modelId": "jev-1.16",
+      "priceInput": 0.042,
+      "priceOutput": 0,
+      "priceCachedRead": null,
       "priceCachedWrite": null,
-      "monthlyLimitUsd": 20,
-      "monthlyLimitGoPlusUsd": 80,
-      "monthlyLimitGoTeamsUsd": 25,
+      "monthlyLimitUsd": 10,
+      "monthlyLimitGoPlusUsd": 40,
+      "monthlyLimitGoTeamsUsd": 15,
       "training": false,
       "zdr": true,
-      "limitedRegions": false,
-      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
-      "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=false"
-    },
-    {
-      "model": "Kimi K3.1 Pro Fast",
-      "modelId": "kimi-k3.1-pro-fast",
-      "priceInput": 4,
-      "priceOutput": 20,
-      "priceCachedRead": 0.4,
-      "priceCachedWrite": 4,
-      "monthlyLimitUsd": 20,
-      "monthlyLimitGoPlusUsd": 80,
-      "monthlyLimitGoTeamsUsd": 25,
-      "training": false,
-      "zdr": true,
-      "limitedRegions": false,
-      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
-      "aiSdkPackage": "@ai-sdk/openai-compatible",
-      "notes": "Additional go fields: featured=false"
+      "limitedRegions": true,
+      "endpoint": "https://opencode.ai/inference/go/systemone/v1",
+      "aiSdkPackage": "@ai-sdk/typesafe-ai",
+      "notes": "Peak 2x from 2027-01-01; Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "Kimi K3.2 Flash",
@@ -868,7 +851,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Additional go fields: featured=false"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=false"
     },
     {
       "model": "SubQ Savant 1.5",
@@ -885,7 +868,7 @@
       "limitedRegions": true,
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "aiSdkPackage": "@ai-sdk/openai",
-      "notes": "Additional go fields: featured=true"
+      "notes": "Additional go fields: unavailable_in_region=false, featured=true"
     }
   ]
 }
