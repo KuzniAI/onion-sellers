@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2027-01-01T13:41:52.690Z",
+  "benchmark": {
+    "release": "20261216",
+    "fetchedAt": "2027-01-01T13:41:52.678Z",
+    "status": "refreshed"
+  },
+  "providers": [
+    {
+      "id": "clinepass",
+      "name": "ClinePass",
+      "docs": "https://docs.cline.bot/getting-started/clinepass",
+      "fetchedAt": "2027-01-01T13:41:50.709Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "docs": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "fetchedAt": "2027-01-01T13:41:50.783Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "docs": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+      "fetchedAt": "2027-01-01T13:41:50.915Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "cursor",
+      "name": "Grok Build",
+      "docs": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "fetchedAt": "2027-01-01T13:41:51.045Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "llmgateway",
+      "name": "LLM Gateway",
+      "docs": "https://llmgateway.io/models",
+      "fetchedAt": "2027-01-01T13:41:51.511Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "mistral-vibe",
+      "name": "Mistral Vibe",
+      "docs": "https://docs.mistral.ai/inference/pricing",
+      "fetchedAt": "2027-01-01T13:41:51.638Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "opencode-go",
+      "name": "OpenCode Go",
+      "docs": "https://opencode.ai/docs/go/",
+      "fetchedAt": "2027-01-01T13:41:51.842Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "opencode-zen",
+      "name": "OpenCode Zen",
+      "docs": "https://opencode.ai/docs/zen/",
+      "fetchedAt": "2027-01-01T13:41:52.054Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "docs": "https://openrouter.ai/models",
+      "fetchedAt": "2027-01-01T13:41:52.125Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "radius",
+      "name": "Radius",
+      "docs": "https://radius.earendil.com/pricing",
+      "fetchedAt": "2027-01-01T13:41:52.267Z",
+      "status": "refreshed"
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "docs": "https://vercel.com/ai-gateway/models",
+      "fetchedAt": "2027-01-01T13:41:52.415Z",
+      "status": "refreshed"
+    }
+  ]
+}

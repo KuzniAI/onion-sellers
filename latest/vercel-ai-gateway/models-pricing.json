@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ai-gateway.vercel.sh/v1/models",
-  "fetchedAt": "2026-12-31T13:09:31.880Z",
+  "fetchedAt": "2027-01-01T13:41:52.415Z",
   "notes": "Auto-generated from the Vercel AI Gateway /v1/models JSON endpoint. Pay-as-you-go; prices are USD per 1M tokens at the base context tier. Batch API variants are skipped, and regional and service-tier rates are not included.",
   "models": [
     {
@@ -670,25 +670,25 @@
     {
       "modelId": "google/gemini-3.6-flash",
       "model": "Gemini 3.6 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075,
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15,
       "priceCachedWrite": null
     },
     {
       "modelId": "google/gemini-3.7-flash",
       "model": "Gemini 3.7 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075,
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15,
       "priceCachedWrite": null
     },
     {
       "modelId": "google/gemini-3.8-flash",
       "model": "Gemini 3.8 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075,
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15,
       "priceCachedWrite": null
     },
     {
@@ -1049,14 +1049,6 @@
       "priceInput": 0.8,
       "priceOutput": 3.1,
       "priceCachedRead": 0.05,
-      "priceCachedWrite": null
-    },
-    {
-      "modelId": "mistral/codestral",
-      "model": "Mistral Codestral",
-      "priceInput": 0.3,
-      "priceOutput": 0.9,
-      "priceCachedRead": 0.03,
       "priceCachedWrite": null
     },
     {

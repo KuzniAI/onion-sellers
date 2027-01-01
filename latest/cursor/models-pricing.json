@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://docs.grok.com/build/agents-window/models-and-pricing.md",
-  "fetchedAt": "2026-12-31T13:09:30.535Z",
+  "fetchedAt": "2027-01-01T13:41:51.045Z",
   "notes": "Auto-generated from the Grok Build models-and-pricing docs page (markdown). Grok Build is a subscription; prices are API list rates in USD per 1M tokens that usage is drawn against. Rows come from the per-provider model tables (Grok Build, Anthropic, OpenAI, ...). Fast and long-context variants appear as separate rows, matching the source page.",
   "models": [
     {
@@ -84,6 +84,22 @@
       "priceOutput": 18
     },
     {
+      "model": "Grok 5 Beta",
+      "provider": "SpaceXSI",
+      "priceInput": 1,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.1,
+      "priceOutput": 3
+    },
+    {
+      "model": "Grok 5 Beta 576k",
+      "provider": "SpaceXSI",
+      "priceInput": 2,
+      "priceCacheWrite": null,
+      "priceCacheRead": 0.2,
+      "priceOutput": 6
+    },
+    {
       "model": "Claude Fable 5.2",
       "provider": "Anthropic",
       "priceInput": 8,
@@ -142,10 +158,10 @@
     {
       "model": "Gemini 3.8 Flash",
       "provider": "Google",
-      "priceInput": 0.75,
+      "priceInput": 1.5,
       "priceCacheWrite": null,
-      "priceCacheRead": 0.075,
-      "priceOutput": 3.75
+      "priceCacheRead": 0.15,
+      "priceOutput": 7.5
     },
     {
       "model": "Gemini 4 Argon",

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2026-12-31T13:09:31.191Z",
+  "fetchedAt": "2027-01-01T13:41:52.125Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
     {
@@ -304,6 +304,14 @@
       "priceCachedWrite": null
     },
     {
+      "modelId": "z-ai/glm-5.4:tee",
+      "model": "Z.ai: GLM 5.4 (TEE)",
+      "priceInput": 1.4,
+      "priceOutput": 4.4,
+      "priceCachedRead": 0.25998,
+      "priceCachedWrite": null
+    },
+    {
       "modelId": "amazon/ergo-1.0",
       "model": "Amazon Ergo",
       "priceInput": 1,
@@ -314,8 +322,8 @@
     {
       "modelId": "amazon/ergo-1.0:batch",
       "model": "Amazon Ergo (batch)",
-      "priceInput": 0.468,
-      "priceOutput": 1.403,
+      "priceInput": 0.409,
+      "priceOutput": 1.226,
       "priceCachedRead": 0.015,
       "priceCachedWrite": null
     },
@@ -1341,9 +1349,9 @@
     {
       "modelId": "deepseek/deepseek-v4.1-flash",
       "model": "DeepSeek: DeepSeek V4.1 Flash",
-      "priceInput": 0.05,
-      "priceOutput": 0.24,
-      "priceCachedRead": 0.024,
+      "priceInput": 0.13,
+      "priceOutput": 0.59,
+      "priceCachedRead": 0.002,
       "priceCachedWrite": null
     },
     {
@@ -1413,18 +1421,18 @@
     {
       "modelId": "google/gemini-3.8-flash",
       "model": "Google: Gemini 3.8 Flash",
-      "priceInput": 0.825,
-      "priceOutput": 4.125,
-      "priceCachedRead": 0.0825,
-      "priceCachedWrite": 0.0416666666666667
+      "priceInput": 1.65,
+      "priceOutput": 8.25,
+      "priceCachedRead": 0.165,
+      "priceCachedWrite": 0.0833333333333333
     },
     {
       "modelId": "google/gemini-3.8-flash:batch",
       "model": "Google: Gemini 3.8 Flash (batch)",
-      "priceInput": 0.375,
-      "priceOutput": 1.875,
-      "priceCachedRead": 0.0375,
-      "priceCachedWrite": 0.0416666666666667
+      "priceInput": 0.75,
+      "priceOutput": 3.75,
+      "priceCachedRead": 0.075,
+      "priceCachedWrite": 0.0833333333333333
     },
     {
       "modelId": "anthropic/claude-fable-5.1",
@@ -1543,9 +1551,9 @@
     {
       "modelId": "~z-ai/glm-latest:tee",
       "model": "Z.ai: GLM Latest (TEE)",
-      "priceInput": 1.8,
-      "priceOutput": 5.75,
-      "priceCachedRead": 0.45,
+      "priceInput": 1.4,
+      "priceOutput": 4.4,
+      "priceCachedRead": 0.25998,
       "priceCachedWrite": null
     },
     {
@@ -1615,18 +1623,18 @@
     {
       "modelId": "google/gemini-3.7-flash",
       "model": "Google: Gemini 3.7 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075,
-      "priceCachedWrite": 0.0416666666666667
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15,
+      "priceCachedWrite": 0.0833333333333333
     },
     {
       "modelId": "google/gemini-3.7-flash:batch",
       "model": "Google: Gemini 3.7 Flash (batch)",
-      "priceInput": 0.375,
-      "priceOutput": 1.875,
-      "priceCachedRead": 0.0375,
-      "priceCachedWrite": 0.0416666666666667
+      "priceInput": 0.75,
+      "priceOutput": 3.75,
+      "priceCachedRead": 0.075,
+      "priceCachedWrite": 0.0833333333333333
     },
     {
       "modelId": "bytedance-seed/seed-2-1-turbo",
@@ -1785,18 +1793,18 @@
     {
       "modelId": "google/gemini-3.6-flash",
       "model": "Google: Gemini 3.6 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075,
-      "priceCachedWrite": 0.0416666666666667
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15,
+      "priceCachedWrite": 0.0833333333333333
     },
     {
       "modelId": "google/gemini-3.6-flash:batch",
       "model": "Google: Gemini 3.6 Flash (batch)",
-      "priceInput": 0.375,
-      "priceOutput": 1.875,
-      "priceCachedRead": 0.0375,
-      "priceCachedWrite": 0.0416666666666667
+      "priceInput": 0.75,
+      "priceOutput": 3.75,
+      "priceCachedRead": 0.075,
+      "priceCachedWrite": 0.0833333333333333
     },
     {
       "modelId": "google/gemini-3.5-flash-lite",
@@ -2322,9 +2330,9 @@
     {
       "modelId": "qwen/qwen3.6-27b",
       "model": "Qwen: Qwen3.6 27B",
-      "priceInput": 0.45,
+      "priceInput": 0.32,
       "priceOutput": 3.2,
-      "priceCachedRead": 0.1,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {
@@ -2445,9 +2453,9 @@
     {
       "modelId": "google/gemma-4-26b-a4b-it",
       "model": "Google: Gemma 4 26B A4B ",
-      "priceInput": 0.0455,
-      "priceOutput": 0.221,
-      "priceCachedRead": 0.02275,
+      "priceInput": 0.032878,
+      "priceOutput": 0.120553,
+      "priceCachedRead": 0.009225,
       "priceCachedWrite": null
     },
     {
@@ -2677,8 +2685,8 @@
     {
       "modelId": "qwen/qwen3.5-27b",
       "model": "Qwen: Qwen3.5-27B",
-      "priceInput": 0.26,
-      "priceOutput": 2.6,
+      "priceInput": 0.195,
+      "priceOutput": 1.56,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },
@@ -3107,9 +3115,9 @@
     {
       "modelId": "openai/gpt-oss-safeguard-20b",
       "model": "OpenAI: gpt-oss-safeguard-20b",
-      "priceInput": 0.17,
-      "priceOutput": 0.36,
-      "priceCachedRead": 0.09,
+      "priceInput": 0.07,
+      "priceOutput": 0.2,
+      "priceCachedRead": null,
       "priceCachedWrite": null
     },
     {

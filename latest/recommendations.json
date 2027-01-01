@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:09:31.999Z",
+  "generatedAt": "2027-01-01T13:41:52.690Z",
   "modelsRated": 34,
   "categories": {
     "codingHeavy": {
@@ -2437,20 +2437,20 @@
           "provider": "openrouter",
           "model": "DeepSeek: DeepSeek V4.1 Flash",
           "benchmarkModel": "deepseek-v4.1-flash-1214",
-          "score": 54,
+          "score": 53,
           "breakdown": {
             "quality": 52.2,
-            "costAdjustment": 3,
+            "costAdjustment": 1.99,
             "timeAdjustment": -1.28,
-            "costPerTask": 0.1578,
+            "costPerTask": 0.3994,
             "timePerTaskSeconds": 1459,
             "suites": {
               "long_agentic": 45.8,
               "coding": 67.3
             }
           },
-          "priceInput": 0.05,
-          "priceOutput": 0.24
+          "priceInput": 0.13,
+          "priceOutput": 0.59
         },
         {
           "provider": "openrouter",
@@ -3123,20 +3123,20 @@
           "provider": "radius",
           "model": "Mistral 5 Flash",
           "benchmarkModel": "mistral-5-flash",
-          "score": 52,
+          "score": 50.5,
           "breakdown": {
             "quality": 52.3,
-            "costAdjustment": 0.87,
+            "costAdjustment": -0.63,
             "timeAdjustment": -1.14,
-            "costPerTask": 0.6699,
+            "costPerTask": 1.3399,
             "timePerTaskSeconds": 1320,
             "suites": {
               "long_agentic": 46.3,
               "coding": 66.3
             }
           },
-          "priceInput": 0.105,
-          "priceOutput": 0.3
+          "priceInput": 0.21,
+          "priceOutput": 0.6
         },
         {
           "provider": "radius",
@@ -3161,20 +3161,20 @@
           "provider": "radius",
           "model": "Mistral 5 Nano",
           "benchmarkModel": "mistral-5-nano",
-          "score": 47.2,
+          "score": 45.7,
           "breakdown": {
             "quality": 46.1,
-            "costAdjustment": 1.99,
+            "costAdjustment": 0.49,
             "timeAdjustment": -0.87,
-            "costPerTask": 0.3986,
+            "costPerTask": 0.7972,
             "timePerTaskSeconds": 1095,
             "suites": {
               "long_agentic": 39.5,
               "coding": 61.5
             }
           },
-          "priceInput": 0.0525,
-          "priceOutput": 0.15
+          "priceInput": 0.105,
+          "priceOutput": 0.3
         },
         {
           "provider": "radius",
@@ -5084,14 +5084,14 @@
             "quality": 67.3,
             "costAdjustment": 10,
             "timeAdjustment": 1.95,
-            "costPerTask": 0.0519,
+            "costPerTask": 0.1324,
             "timePerTaskSeconds": 382,
             "suites": {
               "coding": 67.3
             }
           },
-          "priceInput": 0.05,
-          "priceOutput": 0.24
+          "priceInput": 0.13,
+          "priceOutput": 0.59
         },
         {
           "provider": "openrouter",
@@ -5475,24 +5475,6 @@
         },
         {
           "provider": "radius",
-          "model": "Mistral 5 Flash",
-          "benchmarkModel": "mistral-5-flash",
-          "score": 77.9,
-          "breakdown": {
-            "quality": 66.3,
-            "costAdjustment": 10,
-            "timeAdjustment": 1.64,
-            "costPerTask": 0.2162,
-            "timePerTaskSeconds": 411,
-            "suites": {
-              "coding": 66.3
-            }
-          },
-          "priceInput": 0.105,
-          "priceOutput": 0.3
-        },
-        {
-          "provider": "radius",
           "model": "Mistral 5 Nano",
           "benchmarkModel": "mistral-5-nano",
           "score": 74.2,
@@ -5500,14 +5482,32 @@
             "quality": 61.5,
             "costAdjustment": 10,
             "timeAdjustment": 2.69,
-            "costPerTask": 0.1232,
+            "costPerTask": 0.2464,
             "timePerTaskSeconds": 322,
             "suites": {
               "coding": 61.5
             }
           },
-          "priceInput": 0.0525,
-          "priceOutput": 0.15
+          "priceInput": 0.105,
+          "priceOutput": 0.3
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Flash",
+          "benchmarkModel": "mistral-5-flash",
+          "score": 74,
+          "breakdown": {
+            "quality": 66.3,
+            "costAdjustment": 6.05,
+            "timeAdjustment": 1.64,
+            "costPerTask": 0.4323,
+            "timePerTaskSeconds": 411,
+            "suites": {
+              "coding": 66.3
+            }
+          },
+          "priceInput": 0.21,
+          "priceOutput": 0.6
         },
         {
           "provider": "radius",
@@ -7168,15 +7168,15 @@
             "quality": 76.8,
             "costAdjustment": 2,
             "timeAdjustment": 0.32,
-            "costPerTask": 0.0519,
+            "costPerTask": 0.1324,
             "timePerTaskSeconds": 382,
             "suites": {
               "coding": 67.3,
               "reasoning": 91.1
             }
           },
-          "priceInput": 0.05,
-          "priceOutput": 0.24
+          "priceInput": 0.13,
+          "priceOutput": 0.59
         },
         {
           "provider": "openrouter",
@@ -7564,20 +7564,20 @@
           "provider": "radius",
           "model": "Mistral 5 Flash",
           "benchmarkModel": "mistral-5-flash",
-          "score": 78.7,
+          "score": 77.9,
           "breakdown": {
             "quality": 76.4,
-            "costAdjustment": 2,
+            "costAdjustment": 1.21,
             "timeAdjustment": 0.27,
-            "costPerTask": 0.2162,
+            "costPerTask": 0.4323,
             "timePerTaskSeconds": 411,
             "suites": {
               "coding": 66.3,
               "reasoning": 91.6
             }
           },
-          "priceInput": 0.105,
-          "priceOutput": 0.3
+          "priceInput": 0.21,
+          "priceOutput": 0.6
         },
         {
           "provider": "radius",
@@ -7588,15 +7588,15 @@
             "quality": 72.9,
             "costAdjustment": 2,
             "timeAdjustment": 0.45,
-            "costPerTask": 0.1232,
+            "costPerTask": 0.2464,
             "timePerTaskSeconds": 322,
             "suites": {
               "coding": 61.5,
               "reasoning": 90.1
             }
           },
-          "priceInput": 0.0525,
-          "priceOutput": 0.15
+          "priceInput": 0.105,
+          "priceOutput": 0.3
         },
         {
           "provider": "radius",
@@ -9282,15 +9282,15 @@
             "quality": 81.2,
             "costAdjustment": 8,
             "timeAdjustment": 0.35,
-            "costPerTask": 0.059,
+            "costPerTask": 0.15,
             "timePerTaskSeconds": 472,
             "suites": {
               "research": 82.4,
               "data_analysis": 79.4
             }
           },
-          "priceInput": 0.05,
-          "priceOutput": 0.24
+          "priceInput": 0.13,
+          "priceOutput": 0.59
         },
         {
           "provider": "openrouter",
@@ -9676,25 +9676,6 @@
         },
         {
           "provider": "radius",
-          "model": "Mistral 5 Flash",
-          "benchmarkModel": "mistral-5-flash",
-          "score": 86.2,
-          "breakdown": {
-            "quality": 78.5,
-            "costAdjustment": 7.37,
-            "timeAdjustment": 0.27,
-            "costPerTask": 0.2786,
-            "timePerTaskSeconds": 499,
-            "suites": {
-              "research": 76.5,
-              "data_analysis": 81.6
-            }
-          },
-          "priceInput": 0.105,
-          "priceOutput": 0.3
-        },
-        {
-          "provider": "radius",
           "model": "GLM-5.3 Flash",
           "benchmarkModel": "glm-5.3-flash",
           "score": 82.5,
@@ -9714,22 +9695,22 @@
         },
         {
           "provider": "radius",
-          "model": "Mistral 5 Nano",
-          "benchmarkModel": "mistral-5-nano",
-          "score": 81,
+          "model": "Mistral 5 Flash",
+          "benchmarkModel": "mistral-5-flash",
+          "score": 82.2,
           "breakdown": {
-            "quality": 72.5,
-            "costAdjustment": 8,
-            "timeAdjustment": 0.51,
-            "costPerTask": 0.1816,
-            "timePerTaskSeconds": 422,
+            "quality": 78.5,
+            "costAdjustment": 3.37,
+            "timeAdjustment": 0.27,
+            "costPerTask": 0.5573,
+            "timePerTaskSeconds": 499,
             "suites": {
-              "research": 68.4,
-              "data_analysis": 78.6
+              "research": 76.5,
+              "data_analysis": 81.6
             }
           },
-          "priceInput": 0.0525,
-          "priceOutput": 0.15
+          "priceInput": 0.21,
+          "priceOutput": 0.6
         },
         {
           "provider": "radius",
@@ -9749,6 +9730,25 @@
           },
           "priceInput": 0.15,
           "priceOutput": 0.6
+        },
+        {
+          "provider": "radius",
+          "model": "Mistral 5 Nano",
+          "benchmarkModel": "mistral-5-nano",
+          "score": 78.8,
+          "breakdown": {
+            "quality": 72.5,
+            "costAdjustment": 5.84,
+            "timeAdjustment": 0.51,
+            "costPerTask": 0.3632,
+            "timePerTaskSeconds": 422,
+            "suites": {
+              "research": 68.4,
+              "data_analysis": 78.6
+            }
+          },
+          "priceInput": 0.105,
+          "priceOutput": 0.3
         },
         {
           "provider": "radius",

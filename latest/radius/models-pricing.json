@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://radius.earendil.com/v1/model-pricing",
-  "fetchedAt": "2026-12-31T13:09:31.624Z",
+  "fetchedAt": "2027-01-01T13:41:52.267Z",
   "notes": "Auto-generated from the Radius /v1/model-pricing JSON endpoint (linked from https://radius.earendil.com/pricing). Prices are USD per 1M tokens charged against Radius membership or pay-as-you-go inference credits; active promotional discounts are reflected in cost and noted. Free models have 0 prices and are not scored. Context-threshold variants (e.g. \"(≤ 272K tokens)\") appear as separate rows.",
   "models": [
     {
@@ -632,26 +632,24 @@
       "model": "Mistral 5 Flash",
       "lab": "Mistral AI",
       "free": false,
-      "priceInput": 0.105,
-      "priceOutput": 0.3,
-      "priceCachedRead": 0.0125,
+      "priceInput": 0.21,
+      "priceOutput": 0.6,
+      "priceCachedRead": 0.025,
       "priceCachedWrite": 0,
       "usedForTraining": false,
-      "maxRetentionDays": 0,
-      "notes": "50% discount until 2027-01-01T00:00:00Z (list $0.21/$0.6 per 1M)"
+      "maxRetentionDays": 0
     },
     {
       "modelId": "mistral-5-nano",
       "model": "Mistral 5 Nano",
       "lab": "Mistral AI",
       "free": false,
-      "priceInput": 0.0525,
-      "priceOutput": 0.15,
-      "priceCachedRead": 0.00625,
+      "priceInput": 0.105,
+      "priceOutput": 0.3,
+      "priceCachedRead": 0.0125,
       "priceCachedWrite": 0,
       "usedForTraining": false,
-      "maxRetentionDays": 0,
-      "notes": "50% discount until 2027-01-01T00:00:00Z (list $0.105/$0.3 per 1M)"
+      "maxRetentionDays": 0
     },
     {
       "modelId": "mistral-large-4",

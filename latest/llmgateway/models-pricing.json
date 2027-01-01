@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://api.llmgateway.io/v1/models",
-  "fetchedAt": "2026-12-31T13:09:30.818Z",
+  "fetchedAt": "2027-01-01T13:41:51.511Z",
   "notes": "Auto-generated from the LLM Gateway /v1/models JSON endpoint. Prices are USD per 1M tokens from the cheapest provider per model, after its discount; routing may pick a pricier one. Time-of-day peak rates and higher context tiers are not included. Neither the 5% pay-as-you-go platform fee nor the DevPass subscription allowance is applied.",
   "models": [
     {
@@ -461,23 +461,23 @@
     {
       "modelId": "gemini-3.6-flash",
       "model": "Gemini 3.6 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15
     },
     {
       "modelId": "gemini-3.7-flash",
       "model": "Gemini 3.7 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15
     },
     {
       "modelId": "gemini-3.8-flash",
       "model": "Gemini 3.8 Flash",
-      "priceInput": 0.75,
-      "priceOutput": 3.75,
-      "priceCachedRead": 0.075
+      "priceInput": 1.5,
+      "priceOutput": 7.5,
+      "priceCachedRead": 0.15
     },
     {
       "modelId": "gemini-4-argon",
@@ -1201,13 +1201,6 @@
       "priceCachedRead": 0.01
     },
     {
-      "modelId": "qwen3-14b",
-      "model": "Qwen3 14B",
-      "priceInput": 0.0608,
-      "priceOutput": 0.1824,
-      "priceCachedRead": 0
-    },
-    {
       "modelId": "qwen3.5-9b",
       "model": "Qwen3.5 9B",
       "priceInput": 0.085,
@@ -1219,13 +1212,6 @@
       "model": "Qwen3 32B",
       "priceInput": 0.36,
       "priceOutput": 0.87,
-      "priceCachedRead": 0
-    },
-    {
-      "modelId": "qwen3-30b-a3b",
-      "model": "Qwen3 30B A3B",
-      "priceInput": 0.076,
-      "priceOutput": 0.228,
       "priceCachedRead": 0
     },
     {
@@ -1411,6 +1397,13 @@
       "priceCachedRead": 0
     },
     {
+      "modelId": "qwen3.6-27b",
+      "model": "Qwen3.6 27B",
+      "priceInput": 0.6,
+      "priceOutput": 3.6,
+      "priceCachedRead": 0
+    },
+    {
       "modelId": "qwen3.6-35b-a3b",
       "model": "Qwen3.6 35B A3B",
       "priceInput": 0.1,
@@ -1423,6 +1416,13 @@
       "priceInput": 0.25,
       "priceOutput": 1.5,
       "priceCachedRead": 0.05
+    },
+    {
+      "modelId": "qwen-audio-4-live",
+      "model": "Qwen-Audio-4-Live",
+      "priceInput": 0,
+      "priceOutput": 0,
+      "priceCachedRead": 0
     },
     {
       "modelId": "kolibri-1",
@@ -1871,13 +1871,6 @@
       "priceInput": 2.8,
       "priceOutput": 8.8,
       "priceCachedRead": 0.56
-    },
-    {
-      "modelId": "qwen3.6-27b",
-      "model": "Qwen3.6 27B",
-      "priceInput": 0.12,
-      "priceOutput": 1.08,
-      "priceCachedRead": 0
     },
     {
       "modelId": "ergo-1.0-abliterated",
