@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://radius.earendil.com/v1/model-pricing",
-  "fetchedAt": "2027-01-01T13:41:52.267Z",
+  "fetchedAt": "2027-01-02T12:16:42.981Z",
   "notes": "Auto-generated from the Radius /v1/model-pricing JSON endpoint (linked from https://radius.earendil.com/pricing). Prices are USD per 1M tokens charged against Radius membership or pay-as-you-go inference credits; active promotional discounts are reflected in cost and noted. Free models have 0 prices and are not scored. Context-threshold variants (e.g. \"(≤ 272K tokens)\") appear as separate rows.",
   "models": [
     {

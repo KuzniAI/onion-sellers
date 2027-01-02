@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://api.llmgateway.io/v1/models",
-  "fetchedAt": "2027-01-01T13:41:51.511Z",
+  "fetchedAt": "2027-01-02T12:16:42.533Z",
   "notes": "Auto-generated from the LLM Gateway /v1/models JSON endpoint. Prices are USD per 1M tokens from the cheapest provider per model, after its discount; routing may pick a pricier one. Time-of-day peak rates and higher context tiers are not included. Neither the 5% pay-as-you-go platform fee nor the DevPass subscription allowance is applied.",
   "models": [
     {

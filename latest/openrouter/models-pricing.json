@@ -1,8 +1,16 @@
 {
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "fetchedAt": "2027-01-01T13:41:52.125Z",
+  "fetchedAt": "2027-01-02T12:16:42.902Z",
   "notes": "Auto-generated from the OpenRouter /api/v1/models JSON endpoint. OpenRouter is pay-as-you-go; prices are converted from USD per token to USD per 1M tokens. Reference a model by its modelId (e.g. \"openrouter/<modelId>\"). Free models have 0 prices.",
   "models": [
+    {
+      "modelId": "river/river-1-base",
+      "model": "River: River-1 Base",
+      "priceInput": 0.5,
+      "priceOutput": 2.5,
+      "priceCachedRead": 0.05,
+      "priceCachedWrite": null
+    },
     {
       "modelId": "moonshotai/kimi-k3.2-flash",
       "model": "MoonshotAI: Kimi K3.2 Flash",
@@ -138,17 +146,17 @@
     {
       "modelId": "mistralai/mistral-5-flash",
       "model": "Mistral: Mistral 5 Flash",
-      "priceInput": 0.084,
-      "priceOutput": 0.24,
-      "priceCachedRead": 0.01,
+      "priceInput": 0.168,
+      "priceOutput": 0.48,
+      "priceCachedRead": 0.02,
       "priceCachedWrite": null
     },
     {
       "modelId": "mistralai/mistral-5-nano",
       "model": "Mistral: Mistral 5 Nano",
-      "priceInput": 0.042,
-      "priceOutput": 0.12,
-      "priceCachedRead": 0.005,
+      "priceInput": 0.084,
+      "priceOutput": 0.24,
+      "priceCachedRead": 0.01,
       "priceCachedWrite": null
     },
     {
@@ -1102,6 +1110,14 @@
       "priceInput": 3,
       "priceOutput": 6,
       "priceCachedRead": 0.75,
+      "priceCachedWrite": null
+    },
+    {
+      "modelId": "upstage/solar-mini4",
+      "model": "Upstage: Solar Mini 4",
+      "priceInput": 0.05,
+      "priceOutput": 0.2,
+      "priceCachedRead": 0.005,
       "priceCachedWrite": null
     },
     {
@@ -2234,7 +2250,7 @@
       "model": "Mistral: Mistral Medium 3.5",
       "priceInput": 1.5,
       "priceOutput": 7.5,
-      "priceCachedRead": null,
+      "priceCachedRead": 0.15,
       "priceCachedWrite": null
     },
     {
@@ -2242,7 +2258,7 @@
       "model": "Mistral: Mistral Medium 3.5 (batch)",
       "priceInput": 0.75,
       "priceOutput": 3.75,
-      "priceCachedRead": null,
+      "priceCachedRead": 0.075,
       "priceCachedWrite": null
     },
     {
@@ -2437,9 +2453,9 @@
     {
       "modelId": "z-ai/glm-5.1",
       "model": "Z.ai: GLM 5.1",
-      "priceInput": 1.95,
-      "priceOutput": 6.2,
-      "priceCachedRead": 0.312,
+      "priceInput": 1.19,
+      "priceOutput": 3.74,
+      "priceCachedRead": 0.6,
       "priceCachedWrite": null
     },
     {
@@ -2477,9 +2493,9 @@
     {
       "modelId": "google/gemma-4-31b-it",
       "model": "Google: Gemma 4 31B",
-      "priceInput": 0.059,
-      "priceOutput": 0.098,
-      "priceCachedRead": 0.029,
+      "priceInput": 0.083,
+      "priceOutput": 0.14,
+      "priceCachedRead": 0.042,
       "priceCachedWrite": null
     },
     {
@@ -3019,7 +3035,7 @@
       "model": "Mistral: Mistral Large 3 2512",
       "priceInput": 0.5,
       "priceOutput": 1.5,
-      "priceCachedRead": null,
+      "priceCachedRead": 0.05,
       "priceCachedWrite": null
     },
     {
@@ -3327,8 +3343,8 @@
     {
       "modelId": "qwen/qwen3-coder-30b-a3b-instruct",
       "model": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "priceInput": 0.07,
-      "priceOutput": 0.28,
+      "priceInput": 0.15,
+      "priceOutput": 0.6,
       "priceCachedRead": null,
       "priceCachedWrite": null
     },
@@ -3791,9 +3807,9 @@
     {
       "modelId": "meta-llama/llama-3.1-8b-instruct",
       "model": "Meta: Llama 3.1 8B Instruct",
-      "priceInput": 0.02,
-      "priceOutput": 0.04,
-      "priceCachedRead": null,
+      "priceInput": 0.05,
+      "priceOutput": 0.08,
+      "priceCachedRead": 0.025,
       "priceCachedWrite": null
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:41:52.690Z",
+  "generatedAt": "2027-01-02T12:16:43.259Z",
   "modelsRated": 34,
   "categories": {
     "codingHeavy": {
@@ -2475,20 +2475,20 @@
           "provider": "openrouter",
           "model": "Mistral: Mistral 5 Flash",
           "benchmarkModel": "mistral-5-flash",
-          "score": 52.5,
+          "score": 51,
           "breakdown": {
             "quality": 52.3,
-            "costAdjustment": 1.35,
+            "costAdjustment": -0.15,
             "timeAdjustment": -1.14,
-            "costPerTask": 0.5359,
+            "costPerTask": 1.0719,
             "timePerTaskSeconds": 1320,
             "suites": {
               "long_agentic": 46.3,
               "coding": 66.3
             }
           },
-          "priceInput": 0.084,
-          "priceOutput": 0.24
+          "priceInput": 0.168,
+          "priceOutput": 0.48
         },
         {
           "provider": "openrouter",
@@ -2530,25 +2530,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "Mistral: Mistral 5 Nano",
-          "benchmarkModel": "mistral-5-nano",
-          "score": 47.7,
-          "breakdown": {
-            "quality": 46.1,
-            "costAdjustment": 2.47,
-            "timeAdjustment": -0.87,
-            "costPerTask": 0.3189,
-            "timePerTaskSeconds": 1095,
-            "suites": {
-              "long_agentic": 39.5,
-              "coding": 61.5
-            }
-          },
-          "priceInput": 0.042,
-          "priceOutput": 0.12
-        },
-        {
-          "provider": "openrouter",
           "model": "Meta: Muse Ember 1.1",
           "benchmarkModel": "muse-ember-1.1",
           "score": 47.5,
@@ -2584,6 +2565,25 @@
           },
           "priceInput": 0.04,
           "priceOutput": 0.3
+        },
+        {
+          "provider": "openrouter",
+          "model": "Mistral: Mistral 5 Nano",
+          "benchmarkModel": "mistral-5-nano",
+          "score": 46.2,
+          "breakdown": {
+            "quality": 46.1,
+            "costAdjustment": 0.97,
+            "timeAdjustment": -0.87,
+            "costPerTask": 0.6378,
+            "timePerTaskSeconds": 1095,
+            "suites": {
+              "long_agentic": 39.5,
+              "coding": 61.5
+            }
+          },
+          "priceInput": 0.084,
+          "priceOutput": 0.24
         },
         {
           "provider": "openrouter",
@@ -5113,24 +5113,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "Mistral: Mistral 5 Flash",
-          "benchmarkModel": "mistral-5-flash",
-          "score": 77.9,
-          "breakdown": {
-            "quality": 66.3,
-            "costAdjustment": 10,
-            "timeAdjustment": 1.64,
-            "costPerTask": 0.1729,
-            "timePerTaskSeconds": 411,
-            "suites": {
-              "coding": 66.3
-            }
-          },
-          "priceInput": 0.084,
-          "priceOutput": 0.24
-        },
-        {
-          "provider": "openrouter",
           "model": "MoonshotAI: Kimi K3.2 Flash",
           "benchmarkModel": "kimi-k3.2-flash",
           "score": 76.5,
@@ -5149,6 +5131,24 @@
         },
         {
           "provider": "openrouter",
+          "model": "Mistral: Mistral 5 Flash",
+          "benchmarkModel": "mistral-5-flash",
+          "score": 75.6,
+          "breakdown": {
+            "quality": 66.3,
+            "costAdjustment": 7.66,
+            "timeAdjustment": 1.64,
+            "costPerTask": 0.3459,
+            "timePerTaskSeconds": 411,
+            "suites": {
+              "coding": 66.3
+            }
+          },
+          "priceInput": 0.168,
+          "priceOutput": 0.48
+        },
+        {
+          "provider": "openrouter",
           "model": "Mistral: Mistral 5 Nano",
           "benchmarkModel": "mistral-5-nano",
           "score": 74.2,
@@ -5156,14 +5156,14 @@
             "quality": 61.5,
             "costAdjustment": 10,
             "timeAdjustment": 2.69,
-            "costPerTask": 0.0986,
+            "costPerTask": 0.1971,
             "timePerTaskSeconds": 322,
             "suites": {
               "coding": 61.5
             }
           },
-          "priceInput": 0.042,
-          "priceOutput": 0.12
+          "priceInput": 0.084,
+          "priceOutput": 0.24
         },
         {
           "provider": "openrouter",
@@ -7201,20 +7201,20 @@
           "provider": "openrouter",
           "model": "Mistral: Mistral 5 Flash",
           "benchmarkModel": "mistral-5-flash",
-          "score": 78.7,
+          "score": 78.2,
           "breakdown": {
             "quality": 76.4,
-            "costAdjustment": 2,
+            "costAdjustment": 1.53,
             "timeAdjustment": 0.27,
-            "costPerTask": 0.1729,
+            "costPerTask": 0.3459,
             "timePerTaskSeconds": 411,
             "suites": {
               "coding": 66.3,
               "reasoning": 91.6
             }
           },
-          "priceInput": 0.084,
-          "priceOutput": 0.24
+          "priceInput": 0.168,
+          "priceOutput": 0.48
         },
         {
           "provider": "openrouter",
@@ -7263,15 +7263,15 @@
             "quality": 72.9,
             "costAdjustment": 2,
             "timeAdjustment": 0.45,
-            "costPerTask": 0.0986,
+            "costPerTask": 0.1971,
             "timePerTaskSeconds": 322,
             "suites": {
               "coding": 61.5,
               "reasoning": 90.1
             }
           },
-          "priceInput": 0.042,
-          "priceOutput": 0.12
+          "priceInput": 0.084,
+          "priceOutput": 0.24
         },
         {
           "provider": "openrouter",
@@ -9332,25 +9332,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "Mistral: Mistral 5 Flash",
-          "benchmarkModel": "mistral-5-flash",
-          "score": 86.8,
-          "breakdown": {
-            "quality": 78.5,
-            "costAdjustment": 8,
-            "timeAdjustment": 0.27,
-            "costPerTask": 0.2229,
-            "timePerTaskSeconds": 499,
-            "suites": {
-              "research": 76.5,
-              "data_analysis": 81.6
-            }
-          },
-          "priceInput": 0.084,
-          "priceOutput": 0.24
-        },
-        {
-          "provider": "openrouter",
           "model": "DeepSeek: DeepSeek V4.1 Flash 1017",
           "benchmarkModel": "deepseek-v4.1-flash-1017",
           "score": 86.6,
@@ -9424,6 +9405,25 @@
           },
           "priceInput": 0.02,
           "priceOutput": 0.15
+        },
+        {
+          "provider": "openrouter",
+          "model": "Mistral: Mistral 5 Flash",
+          "benchmarkModel": "mistral-5-flash",
+          "score": 83.5,
+          "breakdown": {
+            "quality": 78.5,
+            "costAdjustment": 4.66,
+            "timeAdjustment": 0.27,
+            "costPerTask": 0.4458,
+            "timePerTaskSeconds": 499,
+            "suites": {
+              "research": 76.5,
+              "data_analysis": 81.6
+            }
+          },
+          "priceInput": 0.168,
+          "priceOutput": 0.48
         },
         {
           "provider": "openrouter",
@@ -9503,25 +9503,6 @@
         },
         {
           "provider": "openrouter",
-          "model": "Mistral: Mistral 5 Nano",
-          "benchmarkModel": "mistral-5-nano",
-          "score": 81,
-          "breakdown": {
-            "quality": 72.5,
-            "costAdjustment": 8,
-            "timeAdjustment": 0.51,
-            "costPerTask": 0.1453,
-            "timePerTaskSeconds": 422,
-            "suites": {
-              "research": 68.4,
-              "data_analysis": 78.6
-            }
-          },
-          "priceInput": 0.042,
-          "priceOutput": 0.12
-        },
-        {
-          "provider": "openrouter",
           "model": "MiniMax: MiniMax M3.1 Flash",
           "benchmarkModel": "minimax-m3.1-flash",
           "score": 81,
@@ -9557,6 +9538,25 @@
           },
           "priceInput": 1.425,
           "priceOutput": 4.275
+        },
+        {
+          "provider": "openrouter",
+          "model": "Mistral: Mistral 5 Nano",
+          "benchmarkModel": "mistral-5-nano",
+          "score": 80.1,
+          "breakdown": {
+            "quality": 72.5,
+            "costAdjustment": 7.13,
+            "timeAdjustment": 0.51,
+            "costPerTask": 0.2905,
+            "timePerTaskSeconds": 422,
+            "suites": {
+              "research": 68.4,
+              "data_analysis": 78.6
+            }
+          },
+          "priceInput": 0.084,
+          "priceOutput": 0.24
         },
         {
           "provider": "openrouter",
